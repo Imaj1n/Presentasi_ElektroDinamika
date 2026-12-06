@@ -151,11 +151,12 @@ Kuliah Elektrodinamika Pascasarjana
 <h2>Kerangka Pembahasan</h2>
 <ol type="1">
 <li class="fragment"><strong>Krisis Elektrodinamika Klasik</strong>: Mengapa Transformasi Galilei merusak kovariansi persamaan gelombang Maxwell?</li>
-<li class="fragment"><strong>Postulat Einstein &amp; Transformasi Lorentz</strong>: Penurunan aljabar <span class="math inline">\(x'\)</span>, <span class="math inline">\(t'\)</span>, faktor Lorentz <span class="math inline">\(\gamma\)</span>, serta matriks <em>boost</em> <span class="math inline">\(\Lambda^\alpha{}_\beta\)</span>.</li>
-<li class="fragment"><strong>Geometri Ruang-Waktu Minkowski</strong>: Metrik <span class="math inline">\(g_{\alpha\beta}\)</span>, aljabar 4-vektor, operator turunan <span class="math inline">\(\partial_\alpha\)</span>, dan invariansi <em>d’Alembertian</em> <span class="math inline">\(\square\)</span>.</li>
-<li class="fragment"><strong>Kovariansi Sumber, Potensial, dan Tera Lorenz</strong>: Mengapa syarat <span class="math inline">\(\partial_\alpha A^\alpha = 0\)</span> esensial bagi pemisahan persamaan gelombang?</li>
-<li class="fragment"><strong>Unifikasi <span class="math inline">\(\mathbf{E}\)</span> dan <span class="math inline">\(\mathbf{B}\)</span> dalam Tensor <span class="math inline">\(F^{\alpha\beta}\)</span> dan <span class="math inline">\(\tilde{F}^{\alpha\beta}\)</span></strong>: Argumen derajat kebebasan, konstruksi tensor, dan peran dualitas.</li>
+<li class="fragment"><strong>Postulat Einstein &amp; Transformasi Lorentz</strong>: Penurunan aljabar <span class="math inline">\(x'\)</span>, <span class="math inline">\(t'\)</span>, faktor Lorentz <span class="math inline">\(\gamma = (1-v^2/c^2)^{1/2}\)</span>, serta matriks <em>boost</em> <span class="math inline">\(\Lambda^\mu{}_\mu\)</span>.</li>
+<li class="fragment"><strong>Geometri Ruang-Waktu Minkowski</strong>: Metrik <span class="math inline">\(g_{\mu\nu}\)</span>, aljabar 4-vektor, operator turunan <span class="math inline">\(\partial_\mu\)</span>, dan invariansi <em>d’Alembertian</em> <span class="math inline">\(\partial^2 = \partial_\mu\partial^\mu=\square\)</span>.</li>
+<li class="fragment"><strong>Kovariansi Sumber, Potensial, dan <em>Gauge</em> Lorentz</strong>: Mengapa syarat <span class="math inline">\(\partial_\mu A^\mu = 0\)</span> esensial bagi separasi persamaan gelombang?</li>
+<li class="fragment"><strong>Unifikasi</strong> <span class="math inline">\(\mathbf{E}\)</span> dan <span class="math inline">\(\mathbf{B}\)</span> dalam Tensor <span class="math inline">\(F^{\alpha\beta}\)</span> dan <span class="math inline">\(\tilde{F}^{\alpha\beta}\)</span>: Argumen derajat kebebasan, konstruksi tensor, dan peran dualitas.</li>
 <li class="fragment"><strong>Transformasi Medan, Aplikasi Relativistik, dan Invarian Lorentz</strong>: Muatan bergerak relativistik, Presesi Thomas, Persamaan BMT, serta besaran invarian.</li>
+<li class="fragment"><strong>Generator Grup Lorentz untuk Spinor Dirac pada Ruangwaktu Melengkung</strong>: Aljabar Lie <span class="math inline">\(\mathfrak{so}(1,3)\)</span>, <em>spin connection</em>, koefisien Fock–Ivanenko, representasi matriks <span class="math inline">\(4\times 4\)</span>, dan verifikasi komutasi.</li>
 </ol>
 </section>
 <section id="krisis-klasik-kegagalan-transformasi-galilei" class="slide level2 center">
@@ -164,11 +165,11 @@ Kuliah Elektrodinamika Pascasarjana
 <p><strong>Mekanika Newton (Kovarian Galilei):</strong> Di bawah Transformasi Galilei (<span class="math inline">\(\mathbf{x}' = \mathbf{x} - \mathbf{v}t, \; t' = t\)</span>), percepatan bersifat invarian (<span class="math inline">\(\ddot{\mathbf{x}}' = \ddot{\mathbf{x}}\)</span>), sehingga hukum kedua Newton <span class="math inline">\(m\frac{d^2\mathbf{x}}{dt^2} = \mathbf{F}\)</span> mempertahankan bentuknya di seluruh kerangka acuan inersial.</p>
 </div>
 <div class="fragment">
-<p><strong>Persamaan Gelombang Elektromagnetik pada Kerangka <span class="math inline">\(K'\)</span>:</strong></p>
+<p><strong>Persamaan Gelombang Elektromagnetik pada Kerangka</strong> <span class="math inline">\(K'\)</span>:</p>
 <p><span class="math display">\[\left( \nabla'^2 - \frac{1}{c^2}\frac{\partial^2}{\partial t'^2} \right) \psi = 0\]</span></p>
 </div>
 <div class="fragment">
-<p><strong>Transformasi Operator Turunan (Aturan Rantai untuk <span class="math inline">\(x'_i = x_i - v_i t, \; t' = t\)</span>):</strong></p>
+<p><strong>Transformasi Operator Turunan (Aturan Rantai untuk</strong> <span class="math inline">\(x'_i = x_i - v_i t, \; t' = t\)</span>):</p>
 <p><span class="math display">\[\begin{aligned}
 \frac{\partial}{\partial x_i} &amp;= \frac{\partial x'_j}{\partial x_i}\frac{\partial}{\partial x'_j} + \frac{\partial t'}{\partial x_i}\frac{\partial}{\partial t'} = \delta_{ij}\frac{\partial}{\partial x'_j} \implies \nabla = \nabla' \\
 \frac{\partial}{\partial t} &amp;= \frac{\partial x'_j}{\partial t}\frac{\partial}{\partial x'_j} + \frac{\partial t'}{\partial t}\frac{\partial}{\partial t'} = -\mathbf{v}\cdot\nabla' + \frac{\partial}{\partial t'} \implies \frac{\partial}{\partial t'} = \frac{\partial}{\partial t} + \mathbf{v} \cdot \nabla
@@ -181,7 +182,7 @@ Kuliah Elektrodinamika Pascasarjana
 <p><span class="math display">\[\frac{\partial^2}{\partial t'^2} = \left(\frac{\partial}{\partial t} + \mathbf{v} \cdot \nabla\right)\left(\frac{\partial}{\partial t} + \mathbf{v} \cdot \nabla\right) = \frac{\partial^2}{\partial t^2} + 2(\mathbf{v}\cdot\nabla)\frac{\partial}{\partial t} + (\mathbf{v}\cdot\nabla)^2\]</span></p>
 <div class="fragment">
 <div class="box-red">
-<p><strong>Persamaan Gelombang di Kerangka <span class="math inline">\(K\)</span> (Kehilangan Kovariansi):</strong></p>
+<p><strong>Persamaan Gelombang di Kerangka</strong> <span class="math inline">\(K\)</span> (Kehilangan Kovariansi):</p>
 <p><span class="math display">\[\left[ \nabla^2 - \frac{1}{c^2}\frac{\partial^2}{\partial t^2} {\color{#dc2626}- \frac{2}{c^2}(\mathbf{v}\cdot\nabla)\frac{\partial}{\partial t} - \frac{1}{c^2}(\mathbf{v}\cdot\nabla)^2} \right] \psi = 0\]</span></p>
 </div>
 </div>
@@ -193,7 +194,7 @@ Kuliah Elektrodinamika Pascasarjana
 </section>
 <section id="penurunan-transformasi-lorentz-12-aljabar-x-dan-t" class="slide level2 center">
 <h2>2. Penurunan Transformasi Lorentz (1/2): Aljabar <span class="math inline">\(x'\)</span> dan <span class="math inline">\(t'\)</span></h2>
-<p><strong>Landasan Postulat Kedua:</strong> Laju rambat cahaya <span class="math inline">\(c\)</span> dalam ruang hampa bersifat invarian di seluruh kerangka acuan inersial, sehingga <strong>interval ruang-waktu (<span class="math inline">\(s^2\)</span>)</strong> harus bernilai sama:</p>
+<p><strong>Landasan Postulat Kedua:</strong> Laju rambat cahaya <span class="math inline">\(c\)</span> dalam ruang hampa bersifat invarian di seluruh kerangka acuan inersial, sehingga <strong>interval ruang-waktu (</strong><span class="math inline">\(s^2\)</span>) harus bernilai sama:</p>
 <p><span class="math display">\[s^2 = c^2 t^2 - x^2 - y^2 - z^2 = c^2 t'^2 - x'^2 - y'^2 - z'^2\]</span></p>
 <div class="columns">
 <div class="column" style="width:50%;">
@@ -206,7 +207,7 @@ Kuliah Elektrodinamika Pascasarjana
 </div>
 </div><div class="column" style="width:50%;">
 <div class="fragment">
-<p><strong>Langkah 2: Eliminasi untuk Memperoleh <span class="math inline">\(t'\)</span></strong></p>
+<p><strong>Langkah 2: Eliminasi untuk Memperoleh</strong> <span class="math inline">\(t'\)</span></p>
 <p>Substitusikan <span class="math inline">\(x'\)</span> ke dalam persamaan balik <span class="math inline">\(x\)</span>:</p>
 <p><span class="math display">\[\begin{aligned}
 x &amp;= \gamma\big[\gamma(x - vt) + vt'\big] \\
@@ -228,7 +229,7 @@ t' &amp;= \gamma \left[ t - \frac{x}{v}\left(1 - \frac{1}{\gamma^2}\right) \righ
 <div class="column" style="width:52%;">
 <div class="fragment">
 <div class="box-green">
-<p><strong>Transformasi Lorentz Baku:</strong></p>
+<p><strong>Transformasi Lorentz:</strong></p>
 <p><span class="math display">\[\begin{aligned}
 ct' &amp;= \gamma(ct - \beta x), &amp; y' &amp;= y \\
 x' &amp;= \gamma(x - \beta ct), &amp; z' &amp;= z
@@ -237,7 +238,7 @@ x' &amp;= \gamma(x - \beta ct), &amp; z' &amp;= z
 </div>
 </div><div class="column" style="width:48%;">
 <div class="fragment">
-<p><strong>Representasi Matriks (<span class="math inline">\(x'^\alpha = \Lambda^\alpha{}_\beta x^\beta\)</span>):</strong></p>
+<p><strong>Representasi Matriks (</strong><span class="math inline">\(x'^\alpha = \Lambda^\alpha{}_\beta x^\beta\)</span>):</p>
 <p><span class="math display">\[\Lambda^\alpha{}_\beta = \begin{pmatrix}
 \gamma &amp; -\gamma\beta &amp; 0 &amp; 0 \\
 -\gamma\beta &amp; \gamma &amp; 0 &amp; 0 \\
@@ -282,7 +283,7 @@ x' &amp;= \gamma(x - \beta ct), &amp; z' &amp;= z
 </div>
 <div class="fragment">
 <div class="box-green">
-<p><strong>Operator <em>d’Alembertian</em> (<span class="math inline">\(\square\)</span>) sebagai Skalar Lorentz:</strong></p>
+<p><strong>Operator <em>d’Alembertian</em> (</strong><span class="math inline">\(\square\)</span>) sebagai Skalar Lorentz:</p>
 <p><span class="math display">\[\square \equiv \partial_\alpha \partial^\alpha = g^{\alpha\beta}\partial_\alpha \partial_\beta = \left(\frac{1}{c}\frac{\partial}{\partial t}\right)^2 - \nabla\cdot\nabla = \frac{1}{c^2}\frac{\partial^2}{\partial t^2} - \nabla^2\]</span></p>
 <p>Karena <span class="math inline">\(\square\)</span> merupakan kontraksi penuh antara 4-vektor kovarian dan kontravarian, maka <span class="math inline">\(\square' = \square\)</span> di seluruh kerangka acuan inersial. Dengan demikian, persamaan gelombang elektromagnetik secara alami bersifat invarian di bawah Transformasi Lorentz.</p>
 </div>
@@ -293,13 +294,13 @@ x' &amp;= \gamma(x - \beta ct), &amp; z' &amp;= z
 <div class="columns">
 <div class="column" style="width:45%;">
 <div class="fragment">
-<p><strong>A. 4-Vektor Rapat Arus (<span class="math inline">\(J^\alpha\)</span>)</strong></p>
+<p><strong>A. 4-Vektor Rapat Arus (</strong><span class="math inline">\(J^\alpha\)</span>)</p>
 <p>Karena muatan listrik <span class="math inline">\(\delta q = \rho d^3x\)</span> bersifat invarian, <span class="math inline">\(\rho\)</span> dan <span class="math inline">\(\mathbf{J}\)</span> menyatu menjadi <span class="math inline">\(J^\alpha = (c\rho, \mathbf{J})\)</span> dengan persamaan kontinuitas:</p>
 <p><span class="math display">\[\partial_\alpha J^\alpha = \frac{\partial \rho}{\partial t} + \nabla \cdot \mathbf{J} = 0\]</span></p>
 </div>
 </div><div class="column" style="width:55%;">
 <div class="fragment">
-<p><strong>B. Persamaan Maxwell dalam Potensial (<span class="math inline">\(A^\alpha\)</span>)</strong></p>
+<p><strong>B. Persamaan Maxwell dalam Potensial (</strong><span class="math inline">\(A^\alpha\)</span>)</p>
 <p>Substitusi <span class="math inline">\(\mathbf{B} = \nabla \times \mathbf{A}\)</span> dan <span class="math inline">\(\mathbf{E} = -\nabla\Phi - \frac{1}{c}\frac{\partial \mathbf{A}}{\partial t}\)</span> ke dalam Hukum Gauss dan Ampère–Maxwell (dengan identitas <span class="math inline">\(\nabla\times(\nabla\times\mathbf{A}) = \nabla(\nabla\cdot\mathbf{A}) - \nabla^2\mathbf{A}\)</span>) menghasilkan:</p>
 <p><span class="math display">\[\begin{aligned}
 \nabla^2 \Phi + \frac{1}{c}\frac{\partial}{\partial t}(\nabla \cdot \mathbf{A}) &amp;= -4\pi \rho \\
@@ -312,17 +313,17 @@ x' &amp;= \gamma(x - \beta ct), &amp; z' &amp;= z
 <p><strong>Dua Permasalahan Matematis yang Muncul:</strong></p>
 <ol type="1">
 <li><strong>Persamaan Terkopel:</strong> Potensial <span class="math inline">\(\Phi\)</span> dan <span class="math inline">\(\mathbf{A}\)</span> masih saling bergandeng melalui suku <span class="math inline">\(\nabla\cdot\mathbf{A} + \frac{1}{c}\frac{\partial \Phi}{\partial t}\)</span> sehingga menyulitkan solusi analitik.</li>
-<li><strong>Ketidakunikan (Invariansi Tera/<em>Gauge</em>):</strong> Medan fisis <span class="math inline">\((\mathbf{E}, \mathbf{B})\)</span> tetap tidak berubah di bawah transformasi tera <span class="math inline">\(A'^\alpha = A^\alpha - \partial^\alpha \chi\)</span> (<span class="math inline">\(\Phi' = \Phi - \frac{1}{c}\partial_t\chi\)</span>, <span class="math inline">\(\mathbf{A}' = \mathbf{A} + \nabla\chi\)</span>).</li>
+<li><strong>Ketidakunikan (Invariansi Ga<em>uge</em>):</strong> Medan fisis <span class="math inline">\((\mathbf{E}, \mathbf{B})\)</span> tetap tidak berubah di bawah transformasi gauge <span class="math inline">\(A'^\alpha = A^\alpha - \partial^\alpha \chi\)</span> (<span class="math inline">\(\Phi' = \Phi - \frac{1}{c}\partial_t\chi\)</span>, <span class="math inline">\(\mathbf{A}' = \mathbf{A} + \nabla\chi\)</span>).</li>
 </ol>
 </div>
 </div>
 </section>
-<section id="solusi-syarat-tera-lorenz-partial_alpha-aalpha-0" class="slide level2 center">
-<h2>4. Solusi: Syarat Tera Lorenz (<span class="math inline">\(\partial_\alpha A^\alpha = 0\)</span>)</h2>
+<section id="solusi-syarat-gauge-lorenz-partial_alpha-aalpha-0" class="slide level2 center">
+<h2>4. Solusi: Syarat Gauge Lorenz (<span class="math inline">\(\partial_\alpha A^\alpha = 0\)</span>)</h2>
 <p>Mengingat fungsi skalar <span class="math inline">\(\chi\)</span> tidak mengubah medan fisis <span class="math inline">\((\mathbf{E}, \mathbf{B})\)</span>, kebebasan tera tersebut dapat dimanfaatkan untuk melenyapkan suku penggandeng pada persamaan potensial:</p>
 <div class="fragment">
 <div class="box-green">
-<p><strong>Dekoupling melalui Syarat Tera Lorenz:</strong></p>
+<p><strong>Dekoupling melalui Syarat Gauge Lorenz:</strong></p>
 <p><span class="math display">\[\partial_\alpha A^\alpha = \frac{1}{c}\frac{\partial \Phi}{\partial t} + \nabla \cdot \mathbf{A} = 0 \implies \begin{cases} \left(\frac{1}{c^2}\partial_t^2 - \nabla^2\right)\Phi = 4\pi \rho \\ \left(\frac{1}{c^2}\partial_t^2 - \nabla^2\right)\mathbf{A} = \frac{4\pi}{c}\mathbf{J} \end{cases} \iff \square A^\alpha = \frac{4\pi}{c} J^\alpha\]</span></p>
 </div>
 </div>
@@ -330,7 +331,7 @@ x' &amp;= \gamma(x - \beta ct), &amp; z' &amp;= z
 <div class="column" style="width:54%;">
 <div class="fragment">
 <div class="box-blue">
-<p><strong>Keunggulan Syarat Tera Lorenz:</strong></p>
+<p><strong>Keunggulan Syarat Gauge Lorenz:</strong></p>
 <ul>
 <li><strong>Pemisahan Sempurna:</strong> <span class="math inline">\(\Phi\)</span> dan <span class="math inline">\(\mathbf{A}\)</span> terurai menjadi satu persamaan gelombang non-homogen yang simetris dan kovarian: <span class="math inline">\(\square A^\alpha = \frac{4\pi}{c}J^\alpha\)</span>.</li>
 <li><strong>Invarian Lorentz:</strong> <span class="math inline">\(\partial_\alpha A^\alpha = 0\)</span> merupakan <strong>skalar Lorentz</strong> (berlaku di semua kerangka inersial), berbeda dengan Tera Coulomb (<span class="math inline">\(\nabla\cdot\mathbf{A}=0\)</span>) yang bergantung pada kerangka acuan.</li>
@@ -340,7 +341,7 @@ x' &amp;= \gamma(x - \beta ct), &amp; z' &amp;= z
 </div><div class="column" style="width:46%;">
 <div class="fragment">
 <div class="box-amber">
-<p><strong>Jaminan Eksistensi Tera:</strong></p>
+<p><strong>Jaminan Eksistensi Gauge:</strong></p>
 <p>Apabila <span class="math inline">\(A^\alpha\)</span> awal belum memenuhi <span class="math inline">\(\partial_\alpha A^\alpha = 0\)</span>, selalu dapat dipilih fungsi <span class="math inline">\(\chi\)</span> yang memenuhi persamaan gelombang:</p>
 <p><span class="math display">\[\square \chi = \partial_\alpha A^\alpha \implies \partial_\alpha A'^\alpha = \partial_\alpha A^\alpha - \square\chi = 0\]</span></p>
 </div>
@@ -369,8 +370,8 @@ x' &amp;= \gamma(x - \beta ct), &amp; z' &amp;= z
 <p>Mengambil turunan antisimetris dari <span class="math inline">\(A^\alpha = (\Phi, \mathbf{A})\)</span>:</p>
 <p><span class="math display">\[F^{\alpha\beta} \equiv \partial^\alpha A^\beta - \partial^\beta A^\alpha\]</span></p>
 <ul>
-<li><strong>Komponen Ruang–Waktu (<span class="math inline">\(F^{i0}\)</span>):</strong> <span class="math display">\[F^{i0} = \partial^i A^0 - \partial^0 A^i = -\frac{\partial \Phi}{\partial x_i} - \frac{1}{c}\frac{\partial A_i}{\partial t} = E_i\]</span></li>
-<li><strong>Komponen Ruang–Ruang (<span class="math inline">\(F^{ij}\)</span>):</strong> <span class="math display">\[F^{ij} = -\frac{\partial A_j}{\partial x_i} + \frac{\partial A_i}{\partial x_j} = -\epsilon_{ijk}(\nabla \times \mathbf{A})_k = -\epsilon_{ijk} B_k\]</span></li>
+<li><strong>Komponen Ruang–Waktu (</strong><span class="math inline">\(F^{i0}\)</span>): <span class="math display">\[F^{i0} = \partial^i A^0 - \partial^0 A^i = -\frac{\partial \Phi}{\partial x_i} - \frac{1}{c}\frac{\partial A_i}{\partial t} = E_i\]</span></li>
+<li><strong>Komponen Ruang–Ruang (</strong><span class="math inline">\(F^{ij}\)</span>): <span class="math display">\[F^{ij} = -\frac{\partial A_j}{\partial x_i} + \frac{\partial A_i}{\partial x_j} = -\epsilon_{ijk}(\nabla \times \mathbf{A})_k = -\epsilon_{ijk} B_k\]</span></li>
 </ul>
 </div>
 </div>
@@ -385,19 +386,19 @@ x' &amp;= \gamma(x - \beta ct), &amp; z' &amp;= z
 <div class="columns">
 <div class="column" style="width:50%;">
 <div class="fragment">
-<p><strong>Tensor Medan Elektromagnetik (<span class="math inline">\(F^{\alpha\beta}\)</span>):</strong></p>
+<p><strong>Tensor Medan Elektromagnetik (</strong><span class="math inline">\(F^{\alpha\beta}\)</span>):</p>
 <div class="small-math">
 <p><span class="math display">\[F^{\alpha\beta} = \begin{pmatrix} 0 &amp; -E_x &amp; -E_y &amp; -E_z \\ E_x &amp; 0 &amp; -B_z &amp; B_y \\ E_y &amp; B_z &amp; 0 &amp; -B_x \\ E_z &amp; -B_y &amp; B_x &amp; 0 \end{pmatrix}\]</span></p>
 </div>
-<p><em>(Bentuk kovarian <span class="math inline">\(F_{\alpha\beta} = g_{\alpha\mu}g_{\beta\nu}F^{\mu\nu}\)</span> membalik tanda komponen ruang–waktu: <span class="math inline">\(\mathbf{E} \to -\mathbf{E}\)</span>)</em></p>
+<p><em>(Bentuk kovarian</em> <span class="math inline">\(F_{\alpha\beta} = g_{\alpha\mu}g_{\beta\nu}F^{\mu\nu}\)</span> membalik tanda komponen ruang–waktu: <span class="math inline">\(\mathbf{E} \to -\mathbf{E}\)</span>)</p>
 </div>
 </div><div class="column" style="width:50%;">
 <div class="fragment">
-<p><strong>Tensor Dual (<span class="math inline">\(\tilde{F}^{\alpha\beta} = \frac{1}{2}\epsilon^{\alpha\beta\gamma\delta}F_{\gamma\delta}\)</span>):</strong></p>
+<p><strong>Tensor Dual (</strong><span class="math inline">\(\tilde{F}^{\alpha\beta} = \frac{1}{2}\epsilon^{\alpha\beta\gamma\delta}F_{\gamma\delta}\)</span>):</p>
 <div class="small-math">
 <p><span class="math display">\[\tilde{F}^{\alpha\beta} = \begin{pmatrix} 0 &amp; -B_x &amp; -B_y &amp; -B_z \\ B_x &amp; 0 &amp; E_z &amp; -E_y \\ B_y &amp; -E_z &amp; 0 &amp; E_x \\ B_z &amp; E_y &amp; -E_x &amp; 0 \end{pmatrix}\]</span></p>
 </div>
-<p><em>(Mengikuti transformasi dualitas elektromagnetik: <span class="math inline">\(\mathbf{E} \to \mathbf{B}, \; \mathbf{B} \to -\mathbf{E}\)</span>)</em></p>
+<p><em>(Mengikuti transformasi dualitas elektromagnetik:</em> <span class="math inline">\(\mathbf{E} \to \mathbf{B}, \; \mathbf{B} \to -\mathbf{E}\)</span>)</p>
 </div>
 </div></div>
 </section>
@@ -411,7 +412,7 @@ x' &amp;= \gamma(x - \beta ct), &amp; z' &amp;= z
 <div class="column" style="width:48%;">
 <div class="fragment">
 <div class="box-blue">
-<p><strong>Pembuktian Identitas dari Potensial <span class="math inline">\(A_\alpha\)</span>:</strong></p>
+<p><strong>Pembuktian Identitas dari Potensial</strong> <span class="math inline">\(A_\alpha\)</span>:</p>
 <p>Substitusi <span class="math inline">\(F_{\alpha\beta} = \partial_\alpha A_\beta - \partial_\beta A_\alpha\)</span> menghasilkan:</p>
 <p><span class="math display">\[\begin{aligned}
 &amp;\partial_\alpha(\partial_\beta A_\gamma - \partial_\gamma A_\beta) \\
@@ -426,8 +427,8 @@ x' &amp;= \gamma(x - \beta ct), &amp; z' &amp;= z
 <div class="box-green">
 <p><strong>Ekstraksi Persamaan Maxwell Homogen:</strong></p>
 <ul>
-<li><strong>Untuk <span class="math inline">\((\alpha,\beta,\gamma) = (1,2,3)\)</span>:</strong> <span class="math display">\[\partial_1 F_{23} + \partial_2 F_{31} + \partial_3 F_{12} = -\left(\frac{\partial B_x}{\partial x} + \frac{\partial B_y}{\partial y} + \frac{\partial B_z}{\partial z}\right) = 0\]</span> <span class="math inline">\(\implies \nabla \cdot \mathbf{B} = 0\)</span> <em>(Hukum Gauss Magnetik)</em>.</li>
-<li><strong>Untuk <span class="math inline">\((\alpha,\beta,\gamma) = (0,1,2)\)</span>:</strong> <span class="math display">\[\partial_0 F_{12} + \partial_1 F_{20} + \partial_2 F_{01} = -\frac{1}{c}\frac{\partial B_z}{\partial t} - \frac{\partial E_y}{\partial x} + \frac{\partial E_x}{\partial y} = 0\]</span> <span class="math inline">\(\implies \nabla \times \mathbf{E} + \frac{1}{c}\frac{\partial\mathbf{B}}{\partial t} = 0\)</span> <em>(Hukum Induksi Faraday)</em>.</li>
+<li><strong>Untuk</strong> <span class="math inline">\((\alpha,\beta,\gamma) = (1,2,3)\)</span>: <span class="math display">\[\partial_1 F_{23} + \partial_2 F_{31} + \partial_3 F_{12} = -\left(\frac{\partial B_x}{\partial x} + \frac{\partial B_y}{\partial y} + \frac{\partial B_z}{\partial z}\right) = 0\]</span> <span class="math inline">\(\implies \nabla \cdot \mathbf{B} = 0\)</span> <em>(Hukum Gauss Magnetik)</em>.</li>
+<li><strong>Untuk</strong> <span class="math inline">\((\alpha,\beta,\gamma) = (0,1,2)\)</span>: <span class="math display">\[\partial_0 F_{12} + \partial_1 F_{20} + \partial_2 F_{01} = -\frac{1}{c}\frac{\partial B_z}{\partial t} - \frac{\partial E_y}{\partial x} + \frac{\partial E_x}{\partial y} = 0\]</span> <span class="math inline">\(\implies \nabla \times \mathbf{E} + \frac{1}{c}\frac{\partial\mathbf{B}}{\partial t} = 0\)</span> <em>(Hukum Induksi Faraday)</em>.</li>
 </ul>
 </div>
 </div>
@@ -441,7 +442,7 @@ x' &amp;= \gamma(x - \beta ct), &amp; z' &amp;= z
 </div>
 <div class="fragment">
 <div class="box-amber">
-<p><strong>Signifikansi Penggunaan <span class="math inline">\(\tilde{F}^{\alpha\beta}\)</span> dalam Formulasi Kovarian:</strong></p>
+<p><strong>Signifikansi Penggunaan</strong> <span class="math inline">\(\tilde{F}^{\alpha\beta}\)</span> dalam Formulasi Kovarian:</p>
 <ol type="1">
 <li><strong>Simetri dan Kerapian Notasi:</strong> Mengubah persamaan tensor orde-3 tiga suku (<span class="math inline">\(\partial_{[\alpha}F_{\beta\gamma]}=0\)</span>) menjadi divergensi 4-vektor yang simetris sempurna dengan persamaan inhomogen: <span class="math display">\[\partial_\alpha F^{\alpha\beta} = \frac{4\pi}{c}J^\beta \qquad \longleftrightarrow \qquad \partial_\alpha \tilde{F}^{\alpha\beta} = 0\]</span></li>
 <li><strong>Dualitas Elektromagnetik &amp; Monopol Magnetik:</strong> Memperjelas simetri pertukaran <span class="math inline">\(\mathbf{E} \leftrightarrow \mathbf{B}\)</span>. Jika arus monopol magnetik (<span class="math inline">\(J_m^\beta\)</span>) eksis, persamaan homogen langsung termodifikasi menjadi <span class="math inline">\(\partial_\alpha \tilde{F}^{\alpha\beta} = \frac{4\pi}{c}J_m^\beta\)</span>.</li>
@@ -502,7 +503,7 @@ x' &amp;= \gamma(x - \beta ct), &amp; z' &amp;= z
 </div>
 <div class="fragment">
 <div class="box-blue">
-<p><strong>Himpunan Lengkap Komponen Medan untuk <em>Boost</em> Sejajar Sumbu-<span class="math inline">\(x_1\)</span>:</strong></p>
+<p><strong>Himpunan Lengkap Komponen Medan untuk <em>Boost</em> Sejajar Sumbu-</strong><span class="math inline">\(x_1\)</span>:</p>
 <p><span class="math display">\[\begin{aligned}
 E'_1 &amp;= E_1, &amp; E'_2 &amp;= \gamma(E_2 - \beta B_3), &amp; E'_3 &amp;= \gamma(E_3 + \beta B_2) \\
 B'_1 &amp;= B_1, &amp; B'_2 &amp;= \gamma(B_2 + \beta E_3), &amp; B'_3 &amp;= \gamma(B_3 - \beta E_2)
@@ -535,7 +536,7 @@ B'_1 &amp;= B_1, &amp; B'_2 &amp;= \gamma(B_2 + \beta E_3), &amp; B'_3 &amp;= \g
 <div class="columns">
 <div class="column" style="width:50%;">
 <div class="fragment">
-<p><strong>Medan di Kerangka Pengamat <span class="math inline">\(K\)</span>:</strong></p>
+<p><strong>Medan di Kerangka Pengamat</strong> <span class="math inline">\(K\)</span>:</p>
 <p><span class="math display">\[\begin{aligned}
 E_1 &amp;= E'_1 = -\frac{q \gamma v t}{(b^2 + \gamma^2 v^2 t^2)^{3/2}} \\
 E_2 &amp;= \gamma E'_2 = \frac{\gamma q b}{(b^2 + \gamma^2 v^2 t^2)^{3/2}} \\
@@ -547,28 +548,28 @@ B_3 &amp;= \gamma \beta E'_2 = \beta E_2
 <p><strong>Distribusi Spasial (<em>Whiskbroom</em>):</strong></p>
 <p>Pada <span class="math inline">\(t=0\)</span>, dengan <span class="math inline">\(x'_1 = \gamma r \cos\psi\)</span> dan <span class="math inline">\(x'_\perp = r \sin\psi\)</span>, diperoleh <span class="math inline">\(r' = \gamma r \sqrt{1 - \beta^2 \sin^2\psi}\)</span>, sehingga:</p>
 <p><span class="math display">\[\mathbf{E}(\mathbf{r}, \psi) = \frac{q \mathbf{r}}{r^3 \gamma^2 (1 - \beta^2 \sin^2 \psi)^{3/2}}\]</span></p>
-<p><em>(dengan <span class="math inline">\(\psi\)</span> menyatakan sudut antara <span class="math inline">\(\mathbf{v}\)</span> dan <span class="math inline">\(\mathbf{r}\)</span>)</em></p>
+<p><em>(dengan</em> <span class="math inline">\(\psi\)</span> menyatakan sudut antara <span class="math inline">\(\mathbf{v}\)</span> dan <span class="math inline">\(\mathbf{r}\)</span>)</p>
 </div>
 </div></div>
 <ul>
-<li class="fragment"><strong>Kompresi Transversal (<span class="math inline">\(\psi = \pi/2\)</span>):</strong> Intensitas medan listrik menguat sebesar faktor <span class="math inline">\(\gamma\)</span>, sedangkan lebar durasi pulsa menyempit menjadi <span class="math inline">\(\Delta t \sim \frac{b}{\gamma v}\)</span>.</li>
-<li class="fragment"><strong>Limit Ultrarelativistik (<span class="math inline">\(\beta \to 1\)</span>):</strong> Garis medan terkompresi tajam pada bidang tegak lurus arah gerak, menyerupai pulsa radiasi gelombang datar terpolarisasi (<em>Metode Kuanta Virtual Weizsäcker–Williams</em>).</li>
+<li class="fragment"><strong>Kompresi Transversal (</strong><span class="math inline">\(\psi = \pi/2\)</span>): Intensitas medan listrik menguat sebesar faktor <span class="math inline">\(\gamma\)</span>, sedangkan lebar durasi pulsa menyempit menjadi <span class="math inline">\(\Delta t \sim \frac{b}{\gamma v}\)</span>.</li>
+<li class="fragment"><strong>Limit Ultrarelativistik (</strong><span class="math inline">\(\beta \to 1\)</span>): Garis medan terkompresi tajam pada bidang tegak lurus arah gerak, menyerupai pulsa radiasi gelombang datar terpolarisasi (<em>Metode Kuanta Virtual Weizsäcker–Williams</em>).</li>
 </ul>
 </section>
 <section id="aplikasi-2-presesi-thomas-persamaan-bmt" class="slide level2 center">
 <h2>9. Aplikasi 2: Presesi Thomas &amp; Persamaan BMT</h2>
 <div class="fragment">
 <div class="box-amber">
-<p><strong>Presesi Thomas (<span class="math inline">\(\boldsymbol{\omega}_T\)</span>):</strong> Dua <em>Lorentz boost</em> berturut-turut pada arah yang tidak kolinear tidak bersifat komutatif (<span class="math inline">\([K_i, K_j] = -\epsilon_{ijk}S_k\)</span>), sehingga memunculkan rotasi kinematik murni (<em>Rotasi Wigner</em>) dengan laju sudut:</p>
+<p><strong>Presesi Thomas (</strong><span class="math inline">\(\boldsymbol{\omega}_T\)</span>): Dua <em>Lorentz boost</em> berturut-turut pada arah yang tidak kolinear tidak bersifat komutatif (<span class="math inline">\([K_i, K_j] = -\epsilon_{ijk}S_k\)</span>), sehingga memunculkan rotasi kinematik murni (<em>Rotasi Wigner</em>) dengan laju sudut:</p>
 <p><span class="math display">\[\boldsymbol{\omega}_T = \frac{\gamma^2}{\gamma+1} \frac{\mathbf{a} \times \mathbf{v}}{c^2} \approx \frac{1}{2c^2} (\mathbf{a} \times \mathbf{v})\]</span></p>
-<p>Efek kinematik ini mengoreksi energi interaksi <em>spin–orbit</em> pada atom hidrogen tepat sebesar <strong>faktor <span class="math inline">\(\frac{1}{2}\)</span></strong> (<em>Faktor Thomas</em>).</p>
+<p>Efek kinematik ini mengoreksi energi interaksi <em>spin–orbit</em> pada atom hidrogen tepat sebesar <strong>faktor</strong> <span class="math inline">\(\frac{1}{2}\)</span> (<em>Faktor Thomas</em>).</p>
 </div>
 </div>
 <div class="fragment">
-<p><strong>Persamaan Bargmann–Michel–Telegdi (BMT) untuk 4-Vektor Spin (<span class="math inline">\(S^\alpha\)</span>):</strong></p>
+<p><strong>Persamaan Bargmann–Michel–Telegdi (BMT) untuk 4-Vektor Spin (</strong><span class="math inline">\(S^\alpha\)</span>):</p>
 <p>Dengan syarat ortogonalitas di kerangka diam partikel (<span class="math inline">\(S^\alpha U_\alpha = 0 \implies \frac{dS^\alpha}{d\tau}U_\alpha = -S^\alpha\frac{dU_\alpha}{d\tau}\)</span>), evolusi relativistik spin dalam medan elektromagnetik homogen memenuhi:</p>
 <p><span class="math display">\[\frac{dS^\alpha}{d\tau} = \frac{e}{mc} \left[ \frac{g}{2} F^{\alpha\beta} S_\beta + \frac{1}{c^2} \left(\frac{g}{2} - 1\right) U^\alpha \left(S_\lambda F^{\lambda\mu} U_\mu\right) \right]\]</span></p>
-<p><em>(Suku kedua sebanding dengan anomali momen magnetik <span class="math inline">\(a = \frac{g-2}{2}\)</span> yang menjadi landasan teoretis eksperimen presisi <span class="math inline">\(g-2\)</span> muon dan elektron).</em></p>
+<p><em>(Suku kedua sebanding dengan anomali momen magnetik</em> <span class="math inline">\(a = \frac{g-2}{2}\)</span> yang menjadi landasan teoretis eksperimen presisi <span class="math inline">\(g-2\)</span> muon dan elektron).</p>
 </div>
 </section>
 <section id="invarian-lorentz-medan-elektromagnetik" class="slide level2 center">
@@ -598,6 +599,252 @@ B_3 &amp;= \gamma \beta E'_2 = \beta E_2
 </div>
 </div>
 </div></div>
+</section>
+<section id="generator-grup-lorentz-untuk-spinor-dirac-pada-ruangwaktu-melengkung" class="slide level2 center">
+<h2>11. Generator Grup Lorentz untuk Spinor Dirac pada Ruangwaktu Melengkung</h2>
+<div class="box-blue">
+<p><strong>Prinsip Dasar:</strong> Persamaan Dirac harus bersifat invarian bentuk (<em>form-invariant</em>) di bawah <strong>transformasi Lorentz <em>proper orthochronous</em></strong>. Dengan metrik Minkowski <span class="math inline">\(\eta^{ab} = \operatorname{diag}(+1, -1, -1, -1)\)</span>, aljabar Clifford didefinisikan melalui antikomutator keempat matriks gamma Dirac <span class="math inline">\(4 \times 4\)</span>:</p>
+<p><span class="math display">\[\{\gamma^a, \gamma^b\} = \gamma^a\gamma^b+\gamma^b\gamma^a=2\eta^{ab}\mathbb{I}\]</span></p>
+</div>
+<div class="fragment">
+<p>Untuk transformasi Lorentz berhingga, representasi uniter grup Lorentz <span class="math inline">\(SO(1,3)\)</span> adalah <span class="math inline">\(\hat{S}(\Lambda(x))=\exp\left(\mathrm{i}\delta\varepsilon^{ab}\Sigma_{ab}\right)\)</span>. Untuk parameter infinitesimal <span class="math inline">\(\delta\varepsilon^{ab}\)</span>, ekspansi Taylor memberikan:</p>
+<p><span class="math display">\[
+\begin{aligned}
+\hat{S}(\Lambda)=\exp \left(\mathrm i \delta\varepsilon^{a b} \Sigma_{a b}\right)&amp;\cong\mathbb I+\mathrm i \delta \varepsilon_{a b} \Sigma^{a b}\\
+\hat{S}^{-1}(\Lambda)=\exp \left(-\mathrm i \delta\varepsilon^{a b} \Sigma_{a b}\right)&amp;\cong\mathbb I-\mathrm i \delta \varepsilon_{a b} \Sigma^{a b}
+\end{aligned}
+\tag{5.258}
+\]</span></p>
+</div>
+<div class="fragment">
+<ul>
+<li><span class="math inline">\(\Sigma^{ab}=-\Sigma^{ba}\)</span> merupakan matriks <span class="math inline">\(4\times 4\)</span> generator grup Lorentz <span class="math inline">\(SO(1,3)\)</span> pada aljabar Lie (terdapat <span class="math inline">\(4(4-1)/2=6\)</span> generator independen).</li>
+<li>Keuniteran terpenuhi hingga orde pertama: <span class="math inline">\(\hat{S}^{-1}\hat{S} = (\mathbb{I}-\mathrm{i}\delta\varepsilon_{ab}\Sigma^{ab})(\mathbb{I}+\mathrm{i}\delta\varepsilon_{ab}\Sigma^{ab}) \approx \mathbb{I}\)</span>, dengan mengabaikan suku <span class="math inline">\(\mathcal{O}(\delta\varepsilon^2)\)</span>.</li>
+</ul>
+</div>
+</section>
+<section id="aturan-transformasi-generator-sigma_ab" class="slide level2 center">
+<h2>11. Aturan Transformasi Generator <span class="math inline">\(\Sigma_{ab}\)</span></h2>
+<p>Karena <span class="math inline">\(\hat{S}(\Lambda)\)</span> membentuk representasi grup Lorentz, relasi fundamental grup harus dipenuhi:</p>
+<p><span class="math display">\[\hat{S}(\Lambda) \hat{S}\left(\Lambda^{\prime}\right) \hat{S}\left(\Lambda^{-1}\right)=\hat{S}\left(\Lambda \Lambda^{\prime} \Lambda^{-1}\right) \tag{5.259}\]</span></p>
+<div class="columns">
+<div class="column" style="width:50%;">
+<div class="fragment">
+<p><strong>Ruas Kiri</strong> (ambil <span class="math inline">\(\Lambda^{\prime c}{}_{d} = \delta^{c}{}_{d} + \delta\varepsilon^{c}{}_{d}\)</span>):</p>
+<p><span class="math display">\[\hat{S}(\Lambda) \left( \mathbb{I} + \mathrm{i} \delta \varepsilon_{a b} \Sigma^{a b} \right) \hat{S}(\Lambda^{-1}) = \mathbb{I} + \mathrm{i} \delta \varepsilon_{a b} \hat{S}(\Lambda) \Sigma^{a b} \hat{S}(\Lambda^{-1})\]</span></p>
+</div>
+</div><div class="column" style="width:50%;">
+<div class="fragment">
+<p><strong>Ruas Kanan</strong> (dengan <span class="math inline">\((\Lambda^{-1})^b{}_d = \Lambda_d{}^b\)</span>):</p>
+<p><span class="math display">\[\left( \Lambda \Lambda^{\prime} \Lambda^{-1} \right)^{c}{}_{d} = \delta^{c}{}_{d} + \Lambda^{c}{}_{a} \delta \varepsilon^{a}{}_{b} \Lambda_{d}{}^{b}\]</span></p>
+<p><span class="math display">\[\hat{S}\left(\Lambda \Lambda^{\prime} \Lambda^{-1}\right) = \mathbb{I} + \mathrm{i} \left( \Lambda^{c}{}_{a} \Lambda_{b}{}^{d} \delta \varepsilon^{a b} \right) \Sigma_{c d}\]</span></p>
+</div>
+</div></div>
+<div class="fragment">
+<p>Menyamakan suku orde pertama <span class="math inline">\(\delta\varepsilon^{ab}\)</span> dan melakukan antisimetrisasi terhadap indeks <span class="math inline">\(a, b\)</span> (karena <span class="math inline">\(\delta\varepsilon^{ab}=-\delta\varepsilon^{ba}\)</span>) menghasilkan:</p>
+<div class="box-green">
+<p><span class="math display">\[\hat{S}(\Lambda) \Sigma_{a b} \hat{S}\left(\Lambda^{-1}\right)=\frac{1}{2}\left[\Lambda^{c}{}_{a}\Lambda_{b}{}^{d}-\Lambda^{c}{}_{b}\Lambda_{a}{}^{d}\right] \Sigma_{cd} \tag{5.260}\]</span></p>
+</div>
+</div>
+</section>
+<section id="aljabar-lie-mathfrakso13-untuk-representasi-spinor" class="slide level2 center">
+<h2>11. Aljabar Lie <span class="math inline">\(\mathfrak{so}(1,3)\)</span> untuk Representasi Spinor</h2>
+<p>Terapkan kembali Persamaan (5.260) untuk transformasi <span class="math inline">\(\Lambda\)</span> infinitesimal (<span class="math inline">\(\Lambda^c{}_a = \delta^c{}_a + \delta\varepsilon^c{}_a\)</span>, <span class="math inline">\(\hat{S}(\Lambda) = \mathbb{I} + \mathrm{i}\delta\varepsilon_{ef}\Sigma^{ef}\)</span>):</p>
+<div class="fragment">
+<p><strong>Ruas Kiri</strong> (hingga orde pertama <span class="math inline">\(\delta\varepsilon\)</span>):</p>
+<p><span class="math display">\[\left( \mathbb{I} + \mathrm{i} \delta \varepsilon_{e f} \Sigma^{e f} \right) \Sigma_{a b} \left( \mathbb{I} - \mathrm{i} \delta \varepsilon_{g h} \Sigma^{g h} \right) \approx \Sigma_{a b} + \mathrm{i} \delta \varepsilon_{e f} \left[ \Sigma^{e f}, \Sigma_{a b} \right] \tag{lhsSigma}\]</span></p>
+</div>
+<div class="fragment">
+<p><strong>Ruas Kanan</strong> (setelah kontraksi delta Kronecker dan pemfaktoran <span class="math inline">\(\delta\varepsilon^{cd}\)</span>):</p>
+<p><span class="math display">\[\frac{1}{2}\left[\Lambda^{c}{}_{a}\Lambda_{b}{}^{d}-\Lambda^{c}{}_{b}\Lambda_{a}{}^{d}\right] \Sigma_{c d} \approx \Sigma_{a b} + \frac{1}{2}\left(\eta_{ac}\Sigma_{bd}-\eta_{ad}\Sigma_{bc}-\eta_{bc}\Sigma_{ad}+\eta_{bd}\Sigma_{ac}\right)\delta\varepsilon^{cd} \tag{rhsSigma}\]</span></p>
+</div>
+<div class="fragment">
+<div class="box-blue">
+<p><strong>Aljabar Lie</strong> <span class="math inline">\(\mathfrak{so}(1,3)\)</span>: Mengeliminasi suku orde nol dan parameter sembarang <span class="math inline">\(\delta\varepsilon_{cd}\)</span>, lalu menurunkan indeks menghasilkan:</p>
+<p><span class="math display">\[\left[\Sigma_{a b}, \Sigma_{c d}\right]=\frac{\mathrm i}{2}\left(\eta_{a c} \Sigma_{b d}-\eta_{a d} \Sigma_{b c}-\eta_{b c} \Sigma_{a d}+\eta_{b d} \Sigma_{a c}\right) \tag{5.261}\]</span></p>
+<p>Struktur <span class="math inline">\(\Sigma^{ab}\)</span> ini merupakan koreksi <em>spin</em> intrinsik pada momentum sudut total <span class="math inline">\(J_{ab} = -\mathrm{i}(x_a\partial_b - x_b\partial_a) + \Sigma_{ab}\)</span> <em>(Ryder, 1996/2009; Jones, 1998; Greiner, 2000; Parker &amp; Toms, 2009)</em>.</p>
+</div>
+</div>
+</section>
+<section id="turunan-kovarian-spinor-spin-connection" class="slide level2 center">
+<h2>12. Turunan Kovarian Spinor &amp; <em>Spin Connection</em></h2>
+<p>Karena transformasi <span class="math inline">\(\hat{S}(\Lambda(x))\)</span> bersifat <strong>lokal</strong>, turunan parsial <span class="math inline">\(\partial_\mu\Psi(x)\)</span> tidak kovarian. Didefinisikan <strong>turunan kovarian spinor</strong>:</p>
+<p><span class="math display">\[\nabla_{\mu} \Psi(x)=\partial_{\mu} \Psi(x)+D_{\mu}(x) \Psi(x), \qquad \nabla_{\mu}^{\prime} \Psi^{\prime}(x)=\hat{S}(\Lambda) \nabla_{\mu} \Psi(x) \tag{5.262–5.263}\]</span></p>
+<div class="fragment">
+<p>Agar kovarian, <em>spin connection</em> <span class="math inline">\(D_\mu(x) = D_\mu{}^{ab}(x)\Sigma_{ab}\)</span> (bernilai dalam aljabar Lie <span class="math inline">\(\mathfrak{so}(1,3)\)</span>) harus bertransformasi sebagai:</p>
+<p><span class="math display">\[D_{\mu}^{\prime}(x)=\hat{S}(\Lambda) D_{\mu}(x) S^{-1}(\Lambda)-[\partial_{\mu} \hat{S}(\Lambda) ]S^{-1}(\Lambda) \tag{5.264}\]</span></p>
+</div>
+<div class="fragment">
+<p><strong>Ekspansi Infinitesimal hingga Orde Pertama dalam</strong> <span class="math inline">\(\delta\varepsilon^{ab}\)</span>:</p>
+<p><span class="math display">\[D_{\mu}^{\prime}(x) = D_{\mu}+\mathrm i \delta \varepsilon^{a b}\left[\Sigma_{a b}, D_{\mu}\right]-\mathrm i \partial_{\mu} \delta \varepsilon^{a b} \Sigma_{a b} \implies D_{\mu}{}^{\prime a b}=D_{\mu}{}^{a b}+D_{\mu}{}^{b}{}_{c} \delta \varepsilon^{c a}-D_{\mu}{}^{a}{}_{c} \delta \varepsilon^{c b}-\mathrm i \partial_{\mu} \delta \varepsilon^{a b} \tag{5.265–5.267}\]</span></p>
+</div>
+<div class="fragment">
+<div class="box-green">
+<p>Membandingkan dengan transformasi koneksi <em>affine</em> spinor <span class="math inline">\(\omega_\mu{}^{\prime ab} = \omega_\mu{}^{ab} + \omega_\mu{}^b{}_c \delta\varepsilon^{ca} - \omega_\mu{}^a{}_c \delta\varepsilon^{cb} - \partial_\mu \delta\varepsilon^{ab}\)</span> <em>(5.268)</em>, diperoleh <span class="math inline">\(D_\mu^{ab} = \mathrm{i}\omega_\mu{}^{ab}\)</span> <em>(5.269)</em>, sehingga:</p>
+<p><span class="math display">\[\boxed{\nabla_{\mu} \Psi=\partial_{\mu} \Psi+\mathrm i \omega_{\mu}{}^{a b} \Sigma_{a b} \Psi} \tag{5.270}\]</span></p>
+</div>
+</div>
+</section>
+<section id="pemeriksaan-konsistensi-pada-representasi-vektor" class="slide level2 center">
+<h2>12. Pemeriksaan Konsistensi pada Representasi Vektor</h2>
+<p>Sebagai pemeriksaan terhadap Persamaan (5.270), tinjau kasus ketika <span class="math inline">\(\Psi\)</span> adalah <strong>medan vektor</strong> dalam <em>frame</em> ortonormal lokal:</p>
+<p><span class="math display">\[\nabla_{\mu} \Psi^{a}=\partial_{\mu} \Psi^{a}+\mathrm i \omega_{\mu}{}^{c d}\left(\Sigma_{c d}\right)^{a}{}_{b} \Psi^{b} \tag{5.272}\]</span></p>
+<div class="columns">
+<div class="column" style="width:50%;">
+<div class="fragment">
+<p><strong>Dari Representasi Operator</strong> <span class="math inline">\(\hat{S}(\Lambda)\)</span>:</p>
+<p><span class="math display">\[\Psi^{\prime a}=\left[\delta_{b}^{a}+\mathrm i \delta \varepsilon^{c d}\left(\Sigma_{c d}\right)^{a}{}_{b}\right] \Psi^{b} \tag{5.273}\]</span></p>
+</div>
+</div><div class="column" style="width:50%;">
+<div class="fragment">
+<p><strong>Dari Transformasi Vektor Lokal:</strong></p>
+<p><span class="math display">\[\Psi^{\prime a}=\left(\delta^{a}{}_{b}+\delta \varepsilon^{a}{}_{b}\right) \Psi^{b} \tag{5.274}\]</span></p>
+</div>
+</div></div>
+<div class="fragment">
+<p>Perbandingan Persamaan (5.273) dan (5.274) memberikan elemen matriks generator untuk representasi vektor:</p>
+<p><span class="math display">\[\left(\Sigma_{c d}\right)^{a}{}_{b}=-\frac{\mathrm i}{2}\left(\delta^{a}{}_{c} \eta_{b d}-\delta^{a}{}_{d} \eta_{b c}\right) \tag{5.275}\]</span></p>
+</div>
+<div class="fragment">
+<div class="box-blue">
+<p>Substitusi (5.275) ke dalam (5.272) mereproduksi turunan kovarian anholonomik standar:</p>
+<p><span class="math display">\[\nabla_{\mu} \Psi^{a}=\partial_{\mu} \Psi^{a}+\omega_{\mu}{}^{a}{}_{b} \Psi^{b}\]</span></p>
+</div>
+</div>
+</section>
+<section id="persamaan-dirac-pada-ruangwaktu-melengkung" class="slide level2 center">
+<h2>13. Persamaan Dirac pada Ruangwaktu Melengkung</h2>
+<p>Dalam ruangwaktu datar lokal dengan basis ortonormal (anholonomik) <span class="math inline">\(\boldsymbol{e}_a = \mathrm{e}_a{}^\mu\partial_\mu\)</span>, persamaan Dirac berbentuk:</p>
+<p><span class="math display">\[\left[\mathrm i\hbar \gamma^{a} \boldsymbol{e}_{a}-m_0c\right] \Psi(x)=0, \qquad \{\gamma^a, \gamma^b\} = 2\eta^{ab} \tag{5.276}\]</span></p>
+<div class="fragment">
+<p>Generalisasi ke <strong>ruangwaktu lengkung</strong> dilakukan dengan mengganti <span class="math inline">\(\partial_\mu \rightarrow \mathrm{e}_a{}^\mu \nabla_\mu\)</span> (turunan kovarian spinor):</p>
+<div class="box-amber">
+<p><span class="math display">\[\boxed{\left[\mathrm{i}\hbar \gamma^{a} \mathrm{e}_{a}{}^{\mu} \nabla_{\mu}-m_0c\right] \Psi(x)=0} \tag{5.278}\]</span></p>
+</div>
+</div>
+<div class="fragment">
+<p>Dengan mendefinisikan matriks Dirac ruangwaktu lengkung yang bergantung pada metrik:</p>
+<p><span class="math display">\[\gamma^{\mu}=\mathrm e_{a}{}^{\mu} \gamma^{a}, \qquad \left\{\gamma^{\mu}, \gamma^{\nu}\right\}=2 g^{\mu \nu}(x) \tag{5.279–5.280}\]</span></p>
+<p>persamaan Dirac dalam ruangwaktu melengkung dapat ditulis secara ringkas sebagai:</p>
+<p><span class="math display">\[\left[\mathrm i\hbar \gamma^{\mu} \nabla_{\mu}-m_0c\right] \Psi(x)=0 \tag{5.281}\]</span></p>
+</div>
+</section>
+<section id="bentuk-eksplisit-sigmacd-dari-kovariansi-dirac" class="slide level2 center">
+<h2>14. Bentuk Eksplisit <span class="math inline">\(\Sigma^{cd}\)</span> dari Kovariansi Dirac</h2>
+<p>Di bawah transformasi gabungan Lorentz lokal dan koordinat umum (<span class="math inline">\(\Psi'(x') = \hat{S}(\Lambda(x))\Psi(x)\)</span> dan <span class="math inline">\(\mathrm{e}_b{}^{\prime\nu}(x') = \frac{\partial x^{\prime\nu}}{\partial x^\mu}\Lambda_b{}^a \mathrm{e}_a{}^\mu(x)\)</span>), Persamaan (5.278) menjadi:</p>
+<p><span class="math display">\[\left[\mathrm i \hbar\left(\hat{S}(\Lambda) \gamma^{a} S^{-1}(\Lambda) \right)\Lambda^{b}{}_{a}\mathrm e_{b}^{\prime \nu}\nabla_{\nu}^{\prime}-m_0c\right] \Psi^{\prime}\left(x^{\prime}\right)=0\]</span></p>
+<div class="fragment">
+<p>Demi kovariansi persamaan Dirac terhadap transformasi Lorentz lokal <em>(Greiner, 2000; Parker &amp; Toms, 2009)</em>, disyaratkan:</p>
+<p><span class="math display">\[\hat{S}(\Lambda) \gamma^{a} S^{-1}(\Lambda) \Lambda^{b}{}_{a}(x)=\gamma'^{b} \iff \boxed{\hat{S}(\Lambda)\gamma^b\hat{S}^{-1}(\Lambda)=\Lambda_{a}{}^{b}\gamma'^a} \tag{5.282}\]</span></p>
+</div>
+<div class="fragment">
+<p>Substitusi bentuk infinitesimal <span class="math inline">\(\hat{S}(\Lambda) = \mathbb{I} + \mathrm{i}\delta\varepsilon_{cd}\Sigma^{cd}\)</span> dan <span class="math inline">\(\Lambda_a{}^b = \delta_a{}^b + \delta\varepsilon_a{}^b\)</span> (abaikan <span class="math inline">\(\mathcal{O}(\delta\varepsilon^2)\)</span>) menghasilkan:</p>
+<p><span class="math display">\[0=\delta \varepsilon^{a}{}_{b} \gamma^{b}+\mathrm i \delta \varepsilon_{c d}\left[\Sigma^{c d}, \gamma^{a}\right] \tag{5.283}\]</span></p>
+</div>
+<div class="fragment">
+<div class="box-green">
+<p>Syarat (5.283) terpenuhi secara eksak oleh generator spinor Dirac:</p>
+<p><span class="math display">\[\boxed{\Sigma^{cd}=-\frac{\mathrm i}{8}\left[\gamma^{c}, \gamma^{d}\right]} \tag{5.284}\]</span></p>
+</div>
+</div>
+</section>
+<section id="pembuktian-komutator-leftsigmacd-gammaaright" class="slide level2 center">
+<h2>14. Pembuktian Komutator <span class="math inline">\(\left[\Sigma^{cd}, \gamma^a\right]\)</span></h2>
+<p>Untuk membuktikan Persamaan (5.284) memenuhi (5.283), evaluasi <span class="math inline">\(\left[\Sigma^{cd}, \gamma^{a}\right] = -\frac{\mathrm{i}}{8} \left[ [\gamma^c, \gamma^d], \gamma^a \right]\)</span> menggunakan aljabar Clifford <span class="math inline">\(\{\gamma^c, \gamma^d\} = 2\eta^{cd}\)</span>:</p>
+<div class="fragment">
+<p><span class="math display">\[\begin{aligned}
+\left[ [\gamma^c, \gamma^d], \gamma^a \right] &amp;= 2 \left[ \gamma^c \gamma^d, \gamma^a \right] = 2 \left( \gamma^c \{\gamma^d, \gamma^a\} - \{\gamma^c, \gamma^a\} \gamma^d \right) = 4 \left( \eta^{da}\gamma^c - \eta^{ca}\gamma^d \right) \\
+\implies \left[\Sigma^{cd}, \gamma^{a}\right] &amp;= -\frac{\mathrm{i}}{2} \left( \eta^{da}\gamma^c - \eta^{ca}\gamma^d \right)
+\end{aligned}\]</span></p>
+</div>
+<div class="fragment">
+<p>Substitusi ke suku kedua Persamaan (5.283) dan memanfaatkan sifat antisimetris <span class="math inline">\(\delta\varepsilon_{b}{}^{a} = -\delta\varepsilon^{a}{}_{b}\)</span>:</p>
+<p><span class="math display">\[\begin{aligned}
+\mathrm{i} \delta \varepsilon_{c d}\left[\Sigma^{c d}, \gamma^{a}\right] &amp;= \frac{1}{2} \left( \delta \varepsilon_{c d} \eta^{da}\gamma^c - \delta \varepsilon_{c d} \eta^{ca}\gamma^d \right) = \frac{1}{2} \left( \delta \varepsilon_{b}{}^{a}\gamma^b - \delta \varepsilon^{a}{}_{b}\gamma^b \right) = -\delta \varepsilon^{a}{}_{b}\gamma^b
+\end{aligned}\]</span></p>
+</div>
+<div class="fragment">
+<div class="box-blue">
+<p><strong>Verifikasi Akhir:</strong> <span class="math inline">\(\delta \varepsilon^{a}{}_{b} \gamma^{b} + \left( -\delta \varepsilon^{a}{}_{b}\gamma^b \right) = 0 \quad \checkmark\)</span></p>
+</div>
+</div>
+</section>
+<section id="koefisien-rotasi-ricci-koneksi-fockivanenko" class="slide level2 center">
+<h2>15. Koefisien Rotasi Ricci &amp; Koneksi Fock–Ivanenko</h2>
+<p>Substitusi <span class="math inline">\(\Sigma^{cd} = -\frac{\mathrm{i}}{8}[\gamma^c, \gamma^d]\)</span> ke dalam turunan kovarian spinor (5.270) menghasilkan:</p>
+<p><span class="math display">\[\boxed{\nabla_{\mu} \Psi=\partial_{\mu} \Psi+\frac{1}{8} \omega_{\mu ab}\left[\gamma^{a}, \gamma^{b}\right] \Psi} \tag{5.285}\]</span></p>
+<div class="fragment">
+<p>Menggunakan <strong>koefisien rotasi Ricci</strong> <span class="math inline">\(\gamma_{abc} = \mathrm{e}_c{}^\mu\omega_{\mu ab}\)</span> dalam formalisme tetrad (<span class="math inline">\(\nabla_c = \mathrm{e}_c{}^\mu\nabla_\mu\)</span>, <span class="math inline">\(\boldsymbol{e}_c = \mathrm{e}_c{}^\mu\partial_\mu\)</span>):</p>
+<p><span class="math display">\[\nabla_c \Psi = \mathrm e_c{}^\mu\partial_{\mu} \Psi+\frac{1}{8} \mathrm e_c{}^\mu\omega_{\mu ab}\left[\gamma^{a},\gamma^{b}\right] \Psi = \left(\boldsymbol{e}_c +\frac{1}{8} \gamma_{abc}\left[\gamma^{a},\gamma^{b}\right]\right) \Psi\]</span></p>
+</div>
+<div class="fragment">
+<div class="box-amber">
+<p><strong>Persamaan Dirac &amp; Koefisien Fock–Ivanenko:</strong></p>
+<p><span class="math display">\[\boxed{\left[\mathrm i\hbar\gamma^a \nabla_{a}-m_0c\right] \Psi(x)=0} \qquad \text{dengan} \qquad \nabla_c = \boldsymbol{e}_c - \Gamma_c, \quad \boxed{\Gamma_c = -\frac{1}{8} \gamma_{abc}\left[\gamma^{a},\gamma^{b}\right]}\]</span></p>
+</div>
+</div>
+</section>
+<section id="matriks-4-times-4-eksplisit-dalam-representasi-dirac-13-basis-blok" class="slide level2 center">
+<h2>16. Matriks <span class="math inline">\(4 \times 4\)</span> Eksplisit dalam Representasi Dirac (1/3): Basis Blok</h2>
+<p>Dalam basis Dirac standar, matriks gamma ditulis dalam bentuk blok <span class="math inline">\(2 \times 2\)</span> menggunakan matriks identitas <span class="math inline">\(I_2\)</span> dan matriks Pauli <span class="math inline">\(\sigma^1, \sigma^2, \sigma^3\)</span>:</p>
+<div class="fragment">
+<p><span class="math display">\[\gamma^0 = \begin{pmatrix} I_2 &amp; 0 \\ 0 &amp; -I_2 \end{pmatrix}, \qquad \gamma^i = \begin{pmatrix} 0 &amp; \sigma^i \\ -\sigma^i &amp; 0 \end{pmatrix} \quad (i = 1, 2, 3)\]</span></p>
+</div>
+<div class="fragment">
+<p>dengan matriks Pauli eksplisit:</p>
+<p><span class="math display">\[\sigma^1 = \begin{pmatrix} 0 &amp; 1 \\ 1 &amp; 0 \end{pmatrix}, \qquad \sigma^2 = \begin{pmatrix} 0 &amp; -i \\ i &amp; 0 \end{pmatrix}, \qquad \sigma^3 = \begin{pmatrix} 1 &amp; 0 \\ 0 &amp; -1 \end{pmatrix}\]</span></p>
+</div>
+<div class="fragment">
+<div class="box-blue">
+<p>Dengan konvensi normalisasi <span class="math inline">\(\Sigma^{ab} = \frac{i}{4}[\gamma^a, \gamma^b]\)</span> untuk parameterisasi <span class="math inline">\(\exp(-i\theta_i J^i - i\zeta_i K^i)\)</span>, diperoleh enam generator eksplisit: tiga generator rotasi <span class="math inline">\(J^i = \frac{1}{2}\epsilon^{ijk}\Sigma^{jk}\)</span> dan tiga generator <em>boost</em> <span class="math inline">\(K^i = \Sigma^{0i}\)</span>.</p>
+</div>
+</div>
+</section>
+<section id="matriks-4-times-4-eksplisit-23-generator-rotasi-ji" class="slide level2 center">
+<h2>16. Matriks <span class="math inline">\(4 \times 4\)</span> Eksplisit (2/3): Generator Rotasi (<span class="math inline">\(J^i\)</span>)</h2>
+<p>Generator rotasi spasial <span class="math inline">\(J^i = \frac{1}{2}\epsilon^{ijk}\Sigma^{jk}\)</span> (operator spin fisis <span class="math inline">\(\mathbf{S}_{\text{phys}} = \hbar \mathbf{J}\)</span>):</p>
+<div class="fragment">
+<p><span class="math display">\[\Sigma^{jk} = \frac{i}{4}[\gamma^j, \gamma^k] = \frac{i}{4}\begin{pmatrix} -[\sigma^j, \sigma^k] &amp; 0 \\ 0 &amp; -[\sigma^j, \sigma^k] \end{pmatrix} = \frac{1}{2}\epsilon^{jkl}\begin{pmatrix} \sigma^l &amp; 0 \\ 0 &amp; \sigma^l \end{pmatrix} \implies J^i = \frac{1}{2}\begin{pmatrix} \sigma^i &amp; 0 \\ 0 &amp; \sigma^i \end{pmatrix}\]</span></p>
+</div>
+<div class="fragment">
+<p>Secara eksplisit (<span class="math inline">\(\epsilon^{ijk}\epsilon^{jkl} = 2\delta^i_l\)</span>):</p>
+<div class="small-math">
+<p><span class="math display">\[J^1 = \frac{1}{2}\begin{pmatrix} 0 &amp; 1 &amp; 0 &amp; 0 \\ 1 &amp; 0 &amp; 0 &amp; 0 \\ 0 &amp; 0 &amp; 0 &amp; 1 \\ 0 &amp; 0 &amp; 1 &amp; 0 \end{pmatrix}, \qquad J^2 = \frac{1}{2}\begin{pmatrix} 0 &amp; -i &amp; 0 &amp; 0 \\ i &amp; 0 &amp; 0 &amp; 0 \\ 0 &amp; 0 &amp; 0 &amp; -i \\ 0 &amp; 0 &amp; i &amp; 0 \end{pmatrix}, \qquad J^3 = \frac{1}{2}\begin{pmatrix} 1 &amp; 0 &amp; 0 &amp; 0 \\ 0 &amp; -1 &amp; 0 &amp; 0 \\ 0 &amp; 0 &amp; 1 &amp; 0 \\ 0 &amp; 0 &amp; 0 &amp; -1 \end{pmatrix}\]</span></p>
+</div>
+</div>
+</section>
+<section id="matriks-4-times-4-eksplisit-33-generator-boost-ki" class="slide level2 center">
+<h2>16. Matriks <span class="math inline">\(4 \times 4\)</span> Eksplisit (3/3): Generator <em>Boost</em> (<span class="math inline">\(K^i\)</span>)</h2>
+<p>Generator <em>boost</em> Lorentz <span class="math inline">\(K^i = \Sigma^{0i}\)</span> (diparameterisasi oleh <em>rapidity</em> <span class="math inline">\(\zeta = \operatorname{arctanh}(v/c)\)</span> melalui <span class="math inline">\(\exp(-i\boldsymbol{\zeta}\cdot\mathbf{K})\)</span>):</p>
+<div class="fragment">
+<p><span class="math display">\[K^i = \frac{i}{4}[\gamma^0, \gamma^i] = \frac{i}{4}\left[ \begin{pmatrix} I_2 &amp; 0 \\ 0 &amp; -I_2 \end{pmatrix}, \begin{pmatrix} 0 &amp; \sigma^i \\ -\sigma^i &amp; 0 \end{pmatrix} \right] = \frac{i}{2}\begin{pmatrix} 0 &amp; \sigma^i \\ \sigma^i &amp; 0 \end{pmatrix}\]</span></p>
+</div>
+<div class="fragment">
+<p>Secara eksplisit:</p>
+<div class="small-math">
+<p><span class="math display">\[K^1 = \frac{i}{2}\begin{pmatrix} 0 &amp; 0 &amp; 0 &amp; 1 \\ 0 &amp; 0 &amp; 1 &amp; 0 \\ 0 &amp; 1 &amp; 0 &amp; 0 \\ 1 &amp; 0 &amp; 0 &amp; 0 \end{pmatrix}, \qquad K^2 = \frac{i}{2}\begin{pmatrix} 0 &amp; 0 &amp; 0 &amp; -i \\ 0 &amp; 0 &amp; i &amp; 0 \\ 0 &amp; -i &amp; 0 &amp; 0 \\ i &amp; 0 &amp; 0 &amp; 0 \end{pmatrix}, \qquad K^3 = \frac{i}{2}\begin{pmatrix} 0 &amp; 0 &amp; 1 &amp; 0 \\ 0 &amp; 0 &amp; 0 &amp; -1 \\ 1 &amp; 0 &amp; 0 &amp; 0 \\ 0 &amp; -1 &amp; 0 &amp; 0 \end{pmatrix}\]</span></p>
+</div>
+</div>
+<div class="fragment">
+<div class="box-red">
+<p><strong>Sifat Hermitisitas:</strong> <span class="math inline">\(J^{i\dagger} = J^i\)</span> (<strong>Hermitian</strong>, membangkitkan rotasi uniter), sedangkan <span class="math inline">\(K^{i\dagger} = -K^i\)</span> (<strong>anti-Hermitian</strong>, mencerminkan sifat non-kompak <em>boost</em> Lorentz dan ketiadaan representasi uniter berdimensi hingga bagi grup Lorentz).</p>
+</div>
+</div>
+</section>
+<section id="verifikasi-relasi-komutasi-aljabar-lorentz" class="slide level2 center">
+<h2>17. Verifikasi Relasi Komutasi Aljabar Lorentz</h2>
+<p>Mengekspansi <span class="math inline">\([\Sigma^{ab}, \Sigma^{cd}] = \frac{i}{4}[\Sigma^{ab}, \gamma^c\gamma^d - \gamma^d\gamma^c]\)</span> dengan <span class="math inline">\([\Sigma^{ab}, \gamma^c] = i(\eta^{bc}\gamma^a - \eta^{ac}\gamma^b)\)</span> memverifikasi aljabar Lie <span class="math inline">\(\mathfrak{so}(1,3)\)</span> kovarian:</p>
+<p><span class="math display">\[[\Sigma^{ab}, \Sigma^{cd}] = i\left(\eta^{bc}\Sigma^{ad} - \eta^{ac}\Sigma^{bd} - \eta^{bd}\Sigma^{ac} + \eta^{ad}\Sigma^{bc}\right)\]</span></p>
+<div class="fragment">
+<p>Verifikasi langsung ketiga kurung <span class="math inline">\(3\)</span>-vektor dari matriks blok <span class="math inline">\(2\times 2\)</span> menggunakan <span class="math inline">\([\sigma^i, \sigma^j] = 2i\epsilon^{ijk}\sigma^k\)</span>:</p>
+<div class="small-math">
+<ol type="1">
+<li><strong>Rotasi–Rotasi:</strong> <span class="math display">\[[J^i, J^j] = \frac{1}{4}\begin{pmatrix} [\sigma^i, \sigma^j] &amp; 0 \\ 0 &amp; [\sigma^i, \sigma^j] \end{pmatrix} = \frac{1}{4}\left(2i\epsilon^{ijk}\right)\begin{pmatrix} \sigma^k &amp; 0 \\ 0 &amp; \sigma^k \end{pmatrix} = i\epsilon^{ijk} J^k\]</span></li>
+<li><strong>Rotasi–<em>Boost</em>:</strong> <span class="math display">\[[J^i, K^j] = \frac{i}{4}\begin{pmatrix} 0 &amp; [\sigma^i, \sigma^j] \\ [\sigma^i, \sigma^j] &amp; 0 \end{pmatrix} = \frac{i}{4}\left(2i\epsilon^{ijk}\right)\begin{pmatrix} 0 &amp; \sigma^k \\ \sigma^k &amp; 0 \end{pmatrix} = i\epsilon^{ijk} K^k\]</span></li>
+<li><strong><em>Boost</em>–<em>Boost</em>:</strong> <span class="math display">\[[K^i, K^j] = -\frac{1}{4}\begin{pmatrix} [\sigma^i, \sigma^j] &amp; 0 \\ 0 &amp; [\sigma^i, \sigma^j] \end{pmatrix} = -\frac{1}{4}\left(2i\epsilon^{ijk}\right)\begin{pmatrix} \sigma^k &amp; 0 \\ 0 &amp; \sigma^k \end{pmatrix} = -i\epsilon^{ijk} J^k\]</span></li>
+</ol>
+</div>
+</div>
 
 </section>
     </div>

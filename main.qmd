@@ -591,7 +591,6 @@ $$
 \hat{S}(\Lambda)=\exp \left(\mathrm i \delta\varepsilon^{a b} \Sigma_{a b}\right)&\cong\mathbb I+\mathrm i \delta \varepsilon_{a b} \Sigma^{a b}\\
 \hat{S}^{-1}(\Lambda)=\exp \left(-\mathrm i \delta\varepsilon^{a b} \Sigma_{a b}\right)&\cong\mathbb I-\mathrm i \delta \varepsilon_{a b} \Sigma^{a b}
 \end{aligned}
-\tag{5.258}
 $$
 :::
 
@@ -604,7 +603,7 @@ $$
 
 Karena $\hat{S}(\Lambda)$ membentuk representasi grup Lorentz, relasi fundamental grup harus dipenuhi:
 
-$$\hat{S}(\Lambda) \hat{S}\left(\Lambda^{\prime}\right) \hat{S}\left(\Lambda^{-1}\right)=\hat{S}\left(\Lambda \Lambda^{\prime} \Lambda^{-1}\right) \tag{5.259}$$
+$$\hat{S}(\Lambda) \hat{S}\left(\Lambda^{\prime}\right) \hat{S}\left(\Lambda^{-1}\right)=\hat{S}\left(\Lambda \Lambda^{\prime} \Lambda^{-1}\right)$$
 
 ::::::: columns
 :::: {.column width="50%"}
@@ -630,7 +629,7 @@ $$\hat{S}\left(\Lambda \Lambda^{\prime} \Lambda^{-1}\right) = \mathbb{I} + \math
 Menyamakan suku orde pertama $\delta\varepsilon^{ab}$ dan melakukan antisimetrisasi terhadap indeks $a, b$ (karena $\delta\varepsilon^{ab}=-\delta\varepsilon^{ba}$) menghasilkan:
 
 ::: box-green
-$$\hat{S}(\Lambda) \Sigma_{a b} \hat{S}\left(\Lambda^{-1}\right)=\frac{1}{2}\left[\Lambda^{c}{}_{a}\Lambda_{b}{}^{d}-\Lambda^{c}{}_{b}\Lambda_{a}{}^{d}\right] \Sigma_{cd} \tag{5.260}$$
+$$\hat{S}(\Lambda) \Sigma_{a b} \hat{S}\left(\Lambda^{-1}\right)=\frac{1}{2}\left[\Lambda^{c}{}_{a}\Lambda_{b}{}^{d}-\Lambda^{c}{}_{b}\Lambda_{a}{}^{d}\right] \Sigma_{cd}$$
 :::
 ::::
 
@@ -641,20 +640,20 @@ Terapkan kembali Persamaan (5.260) untuk transformasi $\Lambda$ infinitesimal ($
 ::: fragment
 **Ruas Kiri** (hingga orde pertama $\delta\varepsilon$):
 
-$$\left( \mathbb{I} + \mathrm{i} \delta \varepsilon_{e f} \Sigma^{e f} \right) \Sigma_{a b} \left( \mathbb{I} - \mathrm{i} \delta \varepsilon_{g h} \Sigma^{g h} \right) \approx \Sigma_{a b} + \mathrm{i} \delta \varepsilon_{e f} \left[ \Sigma^{e f}, \Sigma_{a b} \right] \tag{lhsSigma}$$
+$$\left( \mathbb{I} + \mathrm{i} \delta \varepsilon_{e f} \Sigma^{e f} \right) \Sigma_{a b} \left( \mathbb{I} - \mathrm{i} \delta \varepsilon_{g h} \Sigma^{g h} \right) \approx \Sigma_{a b} + \mathrm{i} \delta \varepsilon_{e f} \left[ \Sigma^{e f}, \Sigma_{a b} \right]$$
 :::
 
 ::: fragment
 **Ruas Kanan** (setelah kontraksi delta Kronecker dan pemfaktoran $\delta\varepsilon^{cd}$):
 
-$$\frac{1}{2}\left[\Lambda^{c}{}_{a}\Lambda_{b}{}^{d}-\Lambda^{c}{}_{b}\Lambda_{a}{}^{d}\right] \Sigma_{c d} \approx \Sigma_{a b} + \frac{1}{2}\left(\eta_{ac}\Sigma_{bd}-\eta_{ad}\Sigma_{bc}-\eta_{bc}\Sigma_{ad}+\eta_{bd}\Sigma_{ac}\right)\delta\varepsilon^{cd} \tag{rhsSigma}$$
+$$\frac{1}{2}\left[\Lambda^{c}{}_{a}\Lambda_{b}{}^{d}-\Lambda^{c}{}_{b}\Lambda_{a}{}^{d}\right] \Sigma_{c d} \approx \Sigma_{a b} + \frac{1}{2}\left(\eta_{ac}\Sigma_{bd}-\eta_{ad}\Sigma_{bc}-\eta_{bc}\Sigma_{ad}+\eta_{bd}\Sigma_{ac}\right)\delta\varepsilon^{cd}$$
 :::
 
 :::: fragment
 ::: box-blue
 **Aljabar Lie** $\mathfrak{so}(1,3)$: Mengeliminasi suku orde nol dan parameter sembarang $\delta\varepsilon_{cd}$, lalu menurunkan indeks menghasilkan:
 
-$$\left[\Sigma_{a b}, \Sigma_{c d}\right]=\frac{\mathrm i}{2}\left(\eta_{a c} \Sigma_{b d}-\eta_{a d} \Sigma_{b c}-\eta_{b c} \Sigma_{a d}+\eta_{b d} \Sigma_{a c}\right) \tag{5.261}$$
+$$\left[\Sigma_{a b}, \Sigma_{c d}\right]=\frac{\mathrm i}{2}\left(\eta_{a c} \Sigma_{b d}-\eta_{a d} \Sigma_{b c}-\eta_{b c} \Sigma_{a d}+\eta_{b d} \Sigma_{a c}\right)$$
 
 Struktur $\Sigma^{ab}$ ini merupakan koreksi *spin* intrinsik pada momentum sudut total $J_{ab} = -\mathrm{i}(x_a\partial_b - x_b\partial_a) + \Sigma_{ab}$ *(Ryder, 1996/2009; Jones, 1998; Greiner, 2000; Parker & Toms, 2009)*.
 :::
@@ -664,25 +663,25 @@ Struktur $\Sigma^{ab}$ ini merupakan koreksi *spin* intrinsik pada momentum sudu
 
 Karena transformasi $\hat{S}(\Lambda(x))$ bersifat **lokal**, turunan parsial $\partial_\mu\Psi(x)$ tidak kovarian. Didefinisikan **turunan kovarian spinor**:
 
-$$\nabla_{\mu} \Psi(x)=\partial_{\mu} \Psi(x)+D_{\mu}(x) \Psi(x), \qquad \nabla_{\mu}^{\prime} \Psi^{\prime}(x)=\hat{S}(\Lambda) \nabla_{\mu} \Psi(x) \tag{5.262–5.263}$$
+$$\nabla_{\mu} \Psi(x)=\partial_{\mu} \Psi(x)+D_{\mu}(x) \Psi(x), \qquad \nabla_{\mu}^{\prime} \Psi^{\prime}(x)=\hat{S}(\Lambda) \nabla_{\mu} \Psi(x)$$
 
 ::: fragment
 Agar kovarian, *spin connection* $D_\mu(x) = D_\mu{}^{ab}(x)\Sigma_{ab}$ (bernilai dalam aljabar Lie $\mathfrak{so}(1,3)$) harus bertransformasi sebagai:
 
-$$D_{\mu}^{\prime}(x)=\hat{S}(\Lambda) D_{\mu}(x) S^{-1}(\Lambda)-[\partial_{\mu} \hat{S}(\Lambda) ]S^{-1}(\Lambda) \tag{5.264}$$
+$$D_{\mu}^{\prime}(x)=\hat{S}(\Lambda) D_{\mu}(x) S^{-1}(\Lambda)-[\partial_{\mu} \hat{S}(\Lambda) ]S^{-1}(\Lambda)$$
 :::
 
 ::: fragment
 **Ekspansi Infinitesimal hingga Orde Pertama dalam** $\delta\varepsilon^{ab}$:
 
-$$D_{\mu}^{\prime}(x) = D_{\mu}+\mathrm i \delta \varepsilon^{a b}\left[\Sigma_{a b}, D_{\mu}\right]-\mathrm i \partial_{\mu} \delta \varepsilon^{a b} \Sigma_{a b} \implies D_{\mu}{}^{\prime a b}=D_{\mu}{}^{a b}+D_{\mu}{}^{b}{}_{c} \delta \varepsilon^{c a}-D_{\mu}{}^{a}{}_{c} \delta \varepsilon^{c b}-\mathrm i \partial_{\mu} \delta \varepsilon^{a b} \tag{5.265–5.267}$$
+$$D_{\mu}^{\prime}(x) = D_{\mu}+\mathrm i \delta \varepsilon^{a b}\left[\Sigma_{a b}, D_{\mu}\right]-\mathrm i \partial_{\mu} \delta \varepsilon^{a b} \Sigma_{a b} \implies D_{\mu}{}^{\prime a b}=D_{\mu}{}^{a b}+D_{\mu}{}^{b}{}_{c} \delta \varepsilon^{c a}-D_{\mu}{}^{a}{}_{c} \delta \varepsilon^{c b}-\mathrm i \partial_{\mu} \delta \varepsilon^{a b}$$
 :::
 
 :::: fragment
 ::: box-green
 Membandingkan dengan transformasi koneksi *affine* spinor $\omega_\mu{}^{\prime ab} = \omega_\mu{}^{ab} + \omega_\mu{}^b{}_c \delta\varepsilon^{ca} - \omega_\mu{}^a{}_c \delta\varepsilon^{cb} - \partial_\mu \delta\varepsilon^{ab}$ *(5.268)*, diperoleh $D_\mu^{ab} = \mathrm{i}\omega_\mu{}^{ab}$ *(5.269)*, sehingga:
 
-$$\boxed{\nabla_{\mu} \Psi=\partial_{\mu} \Psi+\mathrm i \omega_{\mu}{}^{a b} \Sigma_{a b} \Psi} \tag{5.270}$$
+$$\boxed{\nabla_{\mu} \Psi=\partial_{\mu} \Psi+\mathrm i \omega_{\mu}{}^{a b} \Sigma_{a b} \Psi}$$
 :::
 ::::
 
@@ -690,14 +689,14 @@ $$\boxed{\nabla_{\mu} \Psi=\partial_{\mu} \Psi+\mathrm i \omega_{\mu}{}^{a b} \S
 
 Sebagai pemeriksaan terhadap Persamaan (5.270), tinjau kasus ketika $\Psi$ adalah **medan vektor** dalam *frame* ortonormal lokal:
 
-$$\nabla_{\mu} \Psi^{a}=\partial_{\mu} \Psi^{a}+\mathrm i \omega_{\mu}{}^{c d}\left(\Sigma_{c d}\right)^{a}{}_{b} \Psi^{b} \tag{5.272}$$
+$$\nabla_{\mu} \Psi^{a}=\partial_{\mu} \Psi^{a}+\mathrm i \omega_{\mu}{}^{c d}\left(\Sigma_{c d}\right)^{a}{}_{b} \Psi^{b}$$
 
 ::::::: columns
 :::: {.column width="50%"}
 ::: fragment
 **Dari Representasi Operator** $\hat{S}(\Lambda)$:
 
-$$\Psi^{\prime a}=\left[\delta_{b}^{a}+\mathrm i \delta \varepsilon^{c d}\left(\Sigma_{c d}\right)^{a}{}_{b}\right] \Psi^{b} \tag{5.273}$$
+$$\Psi^{\prime a}=\left[\delta_{b}^{a}+\mathrm i \delta \varepsilon^{c d}\left(\Sigma_{c d}\right)^{a}{}_{b}\right] \Psi^{b}$$
 :::
 ::::
 
@@ -705,7 +704,7 @@ $$\Psi^{\prime a}=\left[\delta_{b}^{a}+\mathrm i \delta \varepsilon^{c d}\left(\
 ::: fragment
 **Dari Transformasi Vektor Lokal:**
 
-$$\Psi^{\prime a}=\left(\delta^{a}{}_{b}+\delta \varepsilon^{a}{}_{b}\right) \Psi^{b} \tag{5.274}$$
+$$\Psi^{\prime a}=\left(\delta^{a}{}_{b}+\delta \varepsilon^{a}{}_{b}\right) \Psi^{b}$$
 :::
 ::::
 :::::::
@@ -713,7 +712,7 @@ $$\Psi^{\prime a}=\left(\delta^{a}{}_{b}+\delta \varepsilon^{a}{}_{b}\right) \Ps
 ::: fragment
 Perbandingan Persamaan (5.273) dan (5.274) memberikan elemen matriks generator untuk representasi vektor:
 
-$$\left(\Sigma_{c d}\right)^{a}{}_{b}=-\frac{\mathrm i}{2}\left(\delta^{a}{}_{c} \eta_{b d}-\delta^{a}{}_{d} \eta_{b c}\right) \tag{5.275}$$
+$$\left(\Sigma_{c d}\right)^{a}{}_{b}=-\frac{\mathrm i}{2}\left(\delta^{a}{}_{c} \eta_{b d}-\delta^{a}{}_{d} \eta_{b c}\right)$$
 :::
 
 :::: fragment
@@ -728,24 +727,24 @@ $$\nabla_{\mu} \Psi^{a}=\partial_{\mu} \Psi^{a}+\omega_{\mu}{}^{a}{}_{b} \Psi^{b
 
 Dalam ruangwaktu datar lokal dengan basis ortonormal (anholonomik) $\boldsymbol{e}_a = \mathrm{e}_a{}^\mu\partial_\mu$, persamaan Dirac berbentuk:
 
-$$\left[\mathrm i\hbar \gamma^{a} \boldsymbol{e}_{a}-m_0c\right] \Psi(x)=0, \qquad \{\gamma^a, \gamma^b\} = 2\eta^{ab} \tag{5.276}$$
+$$\left[\mathrm i\hbar \gamma^{a} \boldsymbol{e}_{a}-m_0c\right] \Psi(x)=0, \qquad \{\gamma^a, \gamma^b\} = 2\eta^{ab}$$
 
 :::: fragment
 Generalisasi ke **ruangwaktu lengkung** dilakukan dengan mengganti $\partial_\mu \rightarrow \mathrm{e}_a{}^\mu \nabla_\mu$ (turunan kovarian spinor):
 
 ::: box-amber
-$$\boxed{\left[\mathrm{i}\hbar \gamma^{a} \mathrm{e}_{a}{}^{\mu} \nabla_{\mu}-m_0c\right] \Psi(x)=0} \tag{5.278}$$
+$$\boxed{\left[\mathrm{i}\hbar \gamma^{a} \mathrm{e}_{a}{}^{\mu} \nabla_{\mu}-m_0c\right] \Psi(x)=0}$$
 :::
 ::::
 
 ::: fragment
 Dengan mendefinisikan matriks Dirac ruangwaktu lengkung yang bergantung pada metrik:
 
-$$\gamma^{\mu}=\mathrm e_{a}{}^{\mu} \gamma^{a}, \qquad \left\{\gamma^{\mu}, \gamma^{\nu}\right\}=2 g^{\mu \nu}(x) \tag{5.279–5.280}$$
+$$\gamma^{\mu}=\mathrm e_{a}{}^{\mu} \gamma^{a}, \qquad \left\{\gamma^{\mu}, \gamma^{\nu}\right\}=2 g^{\mu \nu}(x)$$
 
 persamaan Dirac dalam ruangwaktu melengkung dapat ditulis secara ringkas sebagai:
 
-$$\left[\mathrm i\hbar \gamma^{\mu} \nabla_{\mu}-m_0c\right] \Psi(x)=0 \tag{5.281}$$
+$$\left[\mathrm i\hbar \gamma^{\mu} \nabla_{\mu}-m_0c\right] \Psi(x)=0$$
 :::
 
 ## 14. Bentuk Eksplisit $\Sigma^{cd}$ dari Kovariansi Dirac
@@ -757,20 +756,20 @@ $$\left[\mathrm i \hbar\left(\hat{S}(\Lambda) \gamma^{a} S^{-1}(\Lambda) \right)
 ::: fragment
 Demi kovariansi persamaan Dirac terhadap transformasi Lorentz lokal *(Greiner, 2000; Parker & Toms, 2009)*, disyaratkan:
 
-$$\hat{S}(\Lambda) \gamma^{a} S^{-1}(\Lambda) \Lambda^{b}{}_{a}(x)=\gamma'^{b} \iff \boxed{\hat{S}(\Lambda)\gamma^b\hat{S}^{-1}(\Lambda)=\Lambda_{a}{}^{b}\gamma'^a} \tag{5.282}$$
+$$\hat{S}(\Lambda) \gamma^{a} S^{-1}(\Lambda) \Lambda^{b}{}_{a}(x)=\gamma'^{b} \iff \boxed{\hat{S}(\Lambda)\gamma^b\hat{S}^{-1}(\Lambda)=\Lambda_{a}{}^{b}\gamma'^a}$$
 :::
 
 ::: fragment
 Substitusi bentuk infinitesimal $\hat{S}(\Lambda) = \mathbb{I} + \mathrm{i}\delta\varepsilon_{cd}\Sigma^{cd}$ dan $\Lambda_a{}^b = \delta_a{}^b + \delta\varepsilon_a{}^b$ (abaikan $\mathcal{O}(\delta\varepsilon^2)$) menghasilkan:
 
-$$0=\delta \varepsilon^{a}{}_{b} \gamma^{b}+\mathrm i \delta \varepsilon_{c d}\left[\Sigma^{c d}, \gamma^{a}\right] \tag{5.283}$$
+$$0=\delta \varepsilon^{a}{}_{b} \gamma^{b}+\mathrm i \delta \varepsilon_{c d}\left[\Sigma^{c d}, \gamma^{a}\right]$$
 :::
 
 :::: fragment
 ::: box-green
 Syarat (5.283) terpenuhi secara eksak oleh generator spinor Dirac:
 
-$$\boxed{\Sigma^{cd}=-\frac{\mathrm i}{8}\left[\gamma^{c}, \gamma^{d}\right]} \tag{5.284}$$
+$$\boxed{\Sigma^{cd}=-\frac{\mathrm i}{8}\left[\gamma^{c}, \gamma^{d}\right]}$$
 :::
 ::::
 
@@ -803,7 +802,7 @@ $$\begin{aligned}
 
 Substitusi $\Sigma^{cd} = -\frac{\mathrm{i}}{8}[\gamma^c, \gamma^d]$ ke dalam turunan kovarian spinor (5.270) menghasilkan:
 
-$$\boxed{\nabla_{\mu} \Psi=\partial_{\mu} \Psi+\frac{1}{8} \omega_{\mu ab}\left[\gamma^{a}, \gamma^{b}\right] \Psi} \tag{5.285}$$
+$$\boxed{\nabla_{\mu} \Psi=\partial_{\mu} \Psi+\frac{1}{8} \omega_{\mu ab}\left[\gamma^{a}, \gamma^{b}\right] \Psi}$$
 
 ::: fragment
 Menggunakan **koefisien rotasi Ricci** $\gamma_{abc} = \mathrm{e}_c{}^\mu\omega_{\mu ab}$ dalam formalisme tetrad ($\nabla_c = \mathrm{e}_c{}^\mu\nabla_\mu$, $\boldsymbol{e}_c = \mathrm{e}_c{}^\mu\partial_\mu$):

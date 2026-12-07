@@ -892,3 +892,84 @@ Verifikasi langsung ketiga kurung $3$-vektor dari matriks blok $2\times 2$ mengg
 3.  ***Boost*****–*Boost*:** $$[K^i, K^j] = -\frac{1}{4}\begin{pmatrix} [\sigma^i, \sigma^j] & 0 \\ 0 & [\sigma^i, \sigma^j] \end{pmatrix} = -\frac{1}{4}\left(2i\epsilon^{ijk}\right)\begin{pmatrix} \sigma^k & 0 \\ 0 & \sigma^k \end{pmatrix} = -i\epsilon^{ijk} J^k$$
 :::
 ::::
+
+## 18. Tugas Akhir (1/2): Pembangkitan Keterbelitan 3-Qubit via $SU(2)$ & $SU(4)$
+
+Keadaan 3-qubit $|\psi\rangle_{ABC}$ dibangkitkan dari $|000\rangle$ melalui komposisi operator $\big(SU(4)\otimes SU(2)\big)\big(SU(2)\otimes SU(4)\big)$:
+
+$$|\psi\rangle_{ABC} = \big(U_{AB}^{(4)} \otimes U_C^{(2)}\big)\big(U_A^{(2)} \otimes U_{BC}^{(4)}\big)|000\rangle$$
+
+::::::: columns
+:::: {.column width="50%"}
+::: fragment
+::: box-blue
+**Tahap 1 — $U_A^{(2)} \otimes U_{BC}^{(4)} \in SU(2) \otimes SU(4)$:**
+
+- $U_A^{(2)} \in SU(2)$ merotasi qubit $A$ secara lokal.
+- $U_{BC}^{(4)} \in SU(4)$ menginteraksikan dan mengentangle pasangan qubit $B$–$C$.
+:::
+:::
+::::
+
+:::: {.column width="50%"}
+::: fragment
+::: box-green
+**Tahap 2 — $U_{AB}^{(4)} \otimes U_C^{(2)} \in SU(4) \otimes SU(2)$:**
+
+- $U_{AB}^{(4)} \in SU(4)$ menyalurkan keterbelitan ke qubit $A$–$B$ (membentuk korelasi tripartit).
+- $U_C^{(2)} \in SU(2)$ melakukan rotasi lokal akhir pada qubit $C$.
+:::
+:::
+::::
+:::::::
+
+:::: fragment
+::: box-amber
+**Keunggulan Skema:** Dengan memilih parameter rotasi lokal $SU(2)$ dan parameter interaksi $SU(4)$, skema produk ini mampu membangkitkan **keadaan separabel, biseparabel (bipartit), hingga tripartit penuh ($|\text{GHZ}\rangle$ dan $|W\rangle$)**.
+:::
+::::
+
+## 18. Tugas Akhir (2/2): Deteksi Entropi von Neumann, Konkurensi, & *3-Tangle*
+
+::::::: columns
+:::: {.column width="50%"}
+::: fragment
+::: box-blue
+**1. Deteksi Kelas via Entropi von Neumann ($S(\rho_k)$):**
+
+Dari matriks densitas tereduksi 1-qubit $\rho_k = \operatorname{Tr}_{ij}(|\psi\rangle\langle\psi|)$:
+
+$$S(\rho_k) = -\operatorname{Tr}(\rho_k \log_2 \rho_k) \in [0, 1], \quad k \in \{A, B, C\}$$
+
+- **Separabel ($A|B|C$):** $S(\rho_A) = S(\rho_B) = S(\rho_C) = 0$.
+- **Bipartit (mis. $A|BC$):** tepat satu $S(\rho_k) = 0$, dua lainnya $> 0$.
+- **Tripartit ($ABC$):** $S(\rho_A), S(\rho_B), S(\rho_C) > 0$.
+:::
+:::
+::::
+
+:::: {.column width="50%"}
+::: fragment
+::: box-green
+**2. Konkurensi & *3-Tangle* ($\tau_3$) untuk GHZ vs. W:**
+
+Dari $\rho_{AB} = \operatorname{Tr}_C|\psi\rangle\langle\psi|$ dan $\tilde{\rho}_{AB} = (\sigma_y\otimes\sigma_y)\rho_{AB}^*(\sigma_y\otimes\sigma_y)$:
+
+$$C_{AB} = \max\{0, \lambda_1 - \lambda_2 - \lambda_3 - \lambda_4\}, \quad C_{A(BC)} = \sqrt{2(1 - \operatorname{Tr}\,\rho_A^2)}$$
+
+Konkurensi dimasukkan ke ***3-Tangle* (CKW)** untuk menguji keterbelitan tripartit sejati:
+
+$$\tau_3 = C_{A(BC)}^2 - C_{AB}^2 - C_{AC}^2 \ge 0$$
+:::
+:::
+::::
+:::::::
+
+:::: fragment
+::: box-amber
+**Klasifikasi Akhir Keadaan Tripartit ($S(\rho_k) > 0$):**
+
+- **Kelas $|\text{GHZ}\rangle$:** $\boldsymbol{\tau_3 > 0}$ (maksimal $\tau_3 = 1$ dengan $C_{AB} = C_{AC} = 0$).
+- **Kelas $|W\rangle$:** $\boldsymbol{\tau_3 = 0}$ namun konkurensi berpasangan tak-nol ($C_{AB} = C_{AC} = \frac{2}{3}$).
+:::
+::::

@@ -610,7 +610,6 @@ B_3 &amp;= \gamma \beta E'_2 = \beta E_2
 \hat{S}(\Lambda)=\exp \left(\mathrm i \delta\varepsilon^{a b} \Sigma_{a b}\right)&amp;\cong\mathbb I+\mathrm i \delta \varepsilon_{a b} \Sigma^{a b}\\
 \hat{S}^{-1}(\Lambda)=\exp \left(-\mathrm i \delta\varepsilon^{a b} \Sigma_{a b}\right)&amp;\cong\mathbb I-\mathrm i \delta \varepsilon_{a b} \Sigma^{a b}
 \end{aligned}
-\tag{5.258}
 \]</span></p>
 </div>
 <div class="fragment">
@@ -623,7 +622,7 @@ B_3 &amp;= \gamma \beta E'_2 = \beta E_2
 <section id="aturan-transformasi-generator-sigma_ab" class="slide level2 center">
 <h2>11. Aturan Transformasi Generator <span class="math inline">\(\Sigma_{ab}\)</span></h2>
 <p>Karena <span class="math inline">\(\hat{S}(\Lambda)\)</span> membentuk representasi grup Lorentz, relasi fundamental grup harus dipenuhi:</p>
-<p><span class="math display">\[\hat{S}(\Lambda) \hat{S}\left(\Lambda^{\prime}\right) \hat{S}\left(\Lambda^{-1}\right)=\hat{S}\left(\Lambda \Lambda^{\prime} \Lambda^{-1}\right) \tag{5.259}\]</span></p>
+<p><span class="math display">\[\hat{S}(\Lambda) \hat{S}\left(\Lambda^{\prime}\right) \hat{S}\left(\Lambda^{-1}\right)=\hat{S}\left(\Lambda \Lambda^{\prime} \Lambda^{-1}\right)\]</span></p>
 <div class="columns">
 <div class="column" style="width:50%;">
 <div class="fragment">
@@ -640,7 +639,7 @@ B_3 &amp;= \gamma \beta E'_2 = \beta E_2
 <div class="fragment">
 <p>Menyamakan suku orde pertama <span class="math inline">\(\delta\varepsilon^{ab}\)</span> dan melakukan antisimetrisasi terhadap indeks <span class="math inline">\(a, b\)</span> (karena <span class="math inline">\(\delta\varepsilon^{ab}=-\delta\varepsilon^{ba}\)</span>) menghasilkan:</p>
 <div class="box-green">
-<p><span class="math display">\[\hat{S}(\Lambda) \Sigma_{a b} \hat{S}\left(\Lambda^{-1}\right)=\frac{1}{2}\left[\Lambda^{c}{}_{a}\Lambda_{b}{}^{d}-\Lambda^{c}{}_{b}\Lambda_{a}{}^{d}\right] \Sigma_{cd} \tag{5.260}\]</span></p>
+<p><span class="math display">\[\hat{S}(\Lambda) \Sigma_{a b} \hat{S}\left(\Lambda^{-1}\right)=\frac{1}{2}\left[\Lambda^{c}{}_{a}\Lambda_{b}{}^{d}-\Lambda^{c}{}_{b}\Lambda_{a}{}^{d}\right] \Sigma_{cd}\]</span></p>
 </div>
 </div>
 </section>
@@ -649,16 +648,16 @@ B_3 &amp;= \gamma \beta E'_2 = \beta E_2
 <p>Terapkan kembali Persamaan (5.260) untuk transformasi <span class="math inline">\(\Lambda\)</span> infinitesimal (<span class="math inline">\(\Lambda^c{}_a = \delta^c{}_a + \delta\varepsilon^c{}_a\)</span>, <span class="math inline">\(\hat{S}(\Lambda) = \mathbb{I} + \mathrm{i}\delta\varepsilon_{ef}\Sigma^{ef}\)</span>):</p>
 <div class="fragment">
 <p><strong>Ruas Kiri</strong> (hingga orde pertama <span class="math inline">\(\delta\varepsilon\)</span>):</p>
-<p><span class="math display">\[\left( \mathbb{I} + \mathrm{i} \delta \varepsilon_{e f} \Sigma^{e f} \right) \Sigma_{a b} \left( \mathbb{I} - \mathrm{i} \delta \varepsilon_{g h} \Sigma^{g h} \right) \approx \Sigma_{a b} + \mathrm{i} \delta \varepsilon_{e f} \left[ \Sigma^{e f}, \Sigma_{a b} \right] \tag{lhsSigma}\]</span></p>
+<p><span class="math display">\[\left( \mathbb{I} + \mathrm{i} \delta \varepsilon_{e f} \Sigma^{e f} \right) \Sigma_{a b} \left( \mathbb{I} - \mathrm{i} \delta \varepsilon_{g h} \Sigma^{g h} \right) \approx \Sigma_{a b} + \mathrm{i} \delta \varepsilon_{e f} \left[ \Sigma^{e f}, \Sigma_{a b} \right]\]</span></p>
 </div>
 <div class="fragment">
 <p><strong>Ruas Kanan</strong> (setelah kontraksi delta Kronecker dan pemfaktoran <span class="math inline">\(\delta\varepsilon^{cd}\)</span>):</p>
-<p><span class="math display">\[\frac{1}{2}\left[\Lambda^{c}{}_{a}\Lambda_{b}{}^{d}-\Lambda^{c}{}_{b}\Lambda_{a}{}^{d}\right] \Sigma_{c d} \approx \Sigma_{a b} + \frac{1}{2}\left(\eta_{ac}\Sigma_{bd}-\eta_{ad}\Sigma_{bc}-\eta_{bc}\Sigma_{ad}+\eta_{bd}\Sigma_{ac}\right)\delta\varepsilon^{cd} \tag{rhsSigma}\]</span></p>
+<p><span class="math display">\[\frac{1}{2}\left[\Lambda^{c}{}_{a}\Lambda_{b}{}^{d}-\Lambda^{c}{}_{b}\Lambda_{a}{}^{d}\right] \Sigma_{c d} \approx \Sigma_{a b} + \frac{1}{2}\left(\eta_{ac}\Sigma_{bd}-\eta_{ad}\Sigma_{bc}-\eta_{bc}\Sigma_{ad}+\eta_{bd}\Sigma_{ac}\right)\delta\varepsilon^{cd}\]</span></p>
 </div>
 <div class="fragment">
 <div class="box-blue">
 <p><strong>Aljabar Lie</strong> <span class="math inline">\(\mathfrak{so}(1,3)\)</span>: Mengeliminasi suku orde nol dan parameter sembarang <span class="math inline">\(\delta\varepsilon_{cd}\)</span>, lalu menurunkan indeks menghasilkan:</p>
-<p><span class="math display">\[\left[\Sigma_{a b}, \Sigma_{c d}\right]=\frac{\mathrm i}{2}\left(\eta_{a c} \Sigma_{b d}-\eta_{a d} \Sigma_{b c}-\eta_{b c} \Sigma_{a d}+\eta_{b d} \Sigma_{a c}\right) \tag{5.261}\]</span></p>
+<p><span class="math display">\[\left[\Sigma_{a b}, \Sigma_{c d}\right]=\frac{\mathrm i}{2}\left(\eta_{a c} \Sigma_{b d}-\eta_{a d} \Sigma_{b c}-\eta_{b c} \Sigma_{a d}+\eta_{b d} \Sigma_{a c}\right)\]</span></p>
 <p>Struktur <span class="math inline">\(\Sigma^{ab}\)</span> ini merupakan koreksi <em>spin</em> intrinsik pada momentum sudut total <span class="math inline">\(J_{ab} = -\mathrm{i}(x_a\partial_b - x_b\partial_a) + \Sigma_{ab}\)</span> <em>(Ryder, 1996/2009; Jones, 1998; Greiner, 2000; Parker &amp; Toms, 2009)</em>.</p>
 </div>
 </div>
@@ -666,41 +665,41 @@ B_3 &amp;= \gamma \beta E'_2 = \beta E_2
 <section id="turunan-kovarian-spinor-spin-connection" class="slide level2 center">
 <h2>12. Turunan Kovarian Spinor &amp; <em>Spin Connection</em></h2>
 <p>Karena transformasi <span class="math inline">\(\hat{S}(\Lambda(x))\)</span> bersifat <strong>lokal</strong>, turunan parsial <span class="math inline">\(\partial_\mu\Psi(x)\)</span> tidak kovarian. Didefinisikan <strong>turunan kovarian spinor</strong>:</p>
-<p><span class="math display">\[\nabla_{\mu} \Psi(x)=\partial_{\mu} \Psi(x)+D_{\mu}(x) \Psi(x), \qquad \nabla_{\mu}^{\prime} \Psi^{\prime}(x)=\hat{S}(\Lambda) \nabla_{\mu} \Psi(x) \tag{5.262–5.263}\]</span></p>
+<p><span class="math display">\[\nabla_{\mu} \Psi(x)=\partial_{\mu} \Psi(x)+D_{\mu}(x) \Psi(x), \qquad \nabla_{\mu}^{\prime} \Psi^{\prime}(x)=\hat{S}(\Lambda) \nabla_{\mu} \Psi(x)\]</span></p>
 <div class="fragment">
 <p>Agar kovarian, <em>spin connection</em> <span class="math inline">\(D_\mu(x) = D_\mu{}^{ab}(x)\Sigma_{ab}\)</span> (bernilai dalam aljabar Lie <span class="math inline">\(\mathfrak{so}(1,3)\)</span>) harus bertransformasi sebagai:</p>
-<p><span class="math display">\[D_{\mu}^{\prime}(x)=\hat{S}(\Lambda) D_{\mu}(x) S^{-1}(\Lambda)-[\partial_{\mu} \hat{S}(\Lambda) ]S^{-1}(\Lambda) \tag{5.264}\]</span></p>
+<p><span class="math display">\[D_{\mu}^{\prime}(x)=\hat{S}(\Lambda) D_{\mu}(x) S^{-1}(\Lambda)-[\partial_{\mu} \hat{S}(\Lambda) ]S^{-1}(\Lambda)\]</span></p>
 </div>
 <div class="fragment">
 <p><strong>Ekspansi Infinitesimal hingga Orde Pertama dalam</strong> <span class="math inline">\(\delta\varepsilon^{ab}\)</span>:</p>
-<p><span class="math display">\[D_{\mu}^{\prime}(x) = D_{\mu}+\mathrm i \delta \varepsilon^{a b}\left[\Sigma_{a b}, D_{\mu}\right]-\mathrm i \partial_{\mu} \delta \varepsilon^{a b} \Sigma_{a b} \implies D_{\mu}{}^{\prime a b}=D_{\mu}{}^{a b}+D_{\mu}{}^{b}{}_{c} \delta \varepsilon^{c a}-D_{\mu}{}^{a}{}_{c} \delta \varepsilon^{c b}-\mathrm i \partial_{\mu} \delta \varepsilon^{a b} \tag{5.265–5.267}\]</span></p>
+<p><span class="math display">\[D_{\mu}^{\prime}(x) = D_{\mu}+\mathrm i \delta \varepsilon^{a b}\left[\Sigma_{a b}, D_{\mu}\right]-\mathrm i \partial_{\mu} \delta \varepsilon^{a b} \Sigma_{a b} \implies D_{\mu}{}^{\prime a b}=D_{\mu}{}^{a b}+D_{\mu}{}^{b}{}_{c} \delta \varepsilon^{c a}-D_{\mu}{}^{a}{}_{c} \delta \varepsilon^{c b}-\mathrm i \partial_{\mu} \delta \varepsilon^{a b}\]</span></p>
 </div>
 <div class="fragment">
 <div class="box-green">
 <p>Membandingkan dengan transformasi koneksi <em>affine</em> spinor <span class="math inline">\(\omega_\mu{}^{\prime ab} = \omega_\mu{}^{ab} + \omega_\mu{}^b{}_c \delta\varepsilon^{ca} - \omega_\mu{}^a{}_c \delta\varepsilon^{cb} - \partial_\mu \delta\varepsilon^{ab}\)</span> <em>(5.268)</em>, diperoleh <span class="math inline">\(D_\mu^{ab} = \mathrm{i}\omega_\mu{}^{ab}\)</span> <em>(5.269)</em>, sehingga:</p>
-<p><span class="math display">\[\boxed{\nabla_{\mu} \Psi=\partial_{\mu} \Psi+\mathrm i \omega_{\mu}{}^{a b} \Sigma_{a b} \Psi} \tag{5.270}\]</span></p>
+<p><span class="math display">\[\boxed{\nabla_{\mu} \Psi=\partial_{\mu} \Psi+\mathrm i \omega_{\mu}{}^{a b} \Sigma_{a b} \Psi}\]</span></p>
 </div>
 </div>
 </section>
 <section id="pemeriksaan-konsistensi-pada-representasi-vektor" class="slide level2 center">
 <h2>12. Pemeriksaan Konsistensi pada Representasi Vektor</h2>
 <p>Sebagai pemeriksaan terhadap Persamaan (5.270), tinjau kasus ketika <span class="math inline">\(\Psi\)</span> adalah <strong>medan vektor</strong> dalam <em>frame</em> ortonormal lokal:</p>
-<p><span class="math display">\[\nabla_{\mu} \Psi^{a}=\partial_{\mu} \Psi^{a}+\mathrm i \omega_{\mu}{}^{c d}\left(\Sigma_{c d}\right)^{a}{}_{b} \Psi^{b} \tag{5.272}\]</span></p>
+<p><span class="math display">\[\nabla_{\mu} \Psi^{a}=\partial_{\mu} \Psi^{a}+\mathrm i \omega_{\mu}{}^{c d}\left(\Sigma_{c d}\right)^{a}{}_{b} \Psi^{b}\]</span></p>
 <div class="columns">
 <div class="column" style="width:50%;">
 <div class="fragment">
 <p><strong>Dari Representasi Operator</strong> <span class="math inline">\(\hat{S}(\Lambda)\)</span>:</p>
-<p><span class="math display">\[\Psi^{\prime a}=\left[\delta_{b}^{a}+\mathrm i \delta \varepsilon^{c d}\left(\Sigma_{c d}\right)^{a}{}_{b}\right] \Psi^{b} \tag{5.273}\]</span></p>
+<p><span class="math display">\[\Psi^{\prime a}=\left[\delta_{b}^{a}+\mathrm i \delta \varepsilon^{c d}\left(\Sigma_{c d}\right)^{a}{}_{b}\right] \Psi^{b}\]</span></p>
 </div>
 </div><div class="column" style="width:50%;">
 <div class="fragment">
 <p><strong>Dari Transformasi Vektor Lokal:</strong></p>
-<p><span class="math display">\[\Psi^{\prime a}=\left(\delta^{a}{}_{b}+\delta \varepsilon^{a}{}_{b}\right) \Psi^{b} \tag{5.274}\]</span></p>
+<p><span class="math display">\[\Psi^{\prime a}=\left(\delta^{a}{}_{b}+\delta \varepsilon^{a}{}_{b}\right) \Psi^{b}\]</span></p>
 </div>
 </div></div>
 <div class="fragment">
 <p>Perbandingan Persamaan (5.273) dan (5.274) memberikan elemen matriks generator untuk representasi vektor:</p>
-<p><span class="math display">\[\left(\Sigma_{c d}\right)^{a}{}_{b}=-\frac{\mathrm i}{2}\left(\delta^{a}{}_{c} \eta_{b d}-\delta^{a}{}_{d} \eta_{b c}\right) \tag{5.275}\]</span></p>
+<p><span class="math display">\[\left(\Sigma_{c d}\right)^{a}{}_{b}=-\frac{\mathrm i}{2}\left(\delta^{a}{}_{c} \eta_{b d}-\delta^{a}{}_{d} \eta_{b c}\right)\]</span></p>
 </div>
 <div class="fragment">
 <div class="box-blue">
@@ -712,18 +711,18 @@ B_3 &amp;= \gamma \beta E'_2 = \beta E_2
 <section id="persamaan-dirac-pada-ruangwaktu-melengkung" class="slide level2 center">
 <h2>13. Persamaan Dirac pada Ruangwaktu Melengkung</h2>
 <p>Dalam ruangwaktu datar lokal dengan basis ortonormal (anholonomik) <span class="math inline">\(\boldsymbol{e}_a = \mathrm{e}_a{}^\mu\partial_\mu\)</span>, persamaan Dirac berbentuk:</p>
-<p><span class="math display">\[\left[\mathrm i\hbar \gamma^{a} \boldsymbol{e}_{a}-m_0c\right] \Psi(x)=0, \qquad \{\gamma^a, \gamma^b\} = 2\eta^{ab} \tag{5.276}\]</span></p>
+<p><span class="math display">\[\left[\mathrm i\hbar \gamma^{a} \boldsymbol{e}_{a}-m_0c\right] \Psi(x)=0, \qquad \{\gamma^a, \gamma^b\} = 2\eta^{ab}\]</span></p>
 <div class="fragment">
 <p>Generalisasi ke <strong>ruangwaktu lengkung</strong> dilakukan dengan mengganti <span class="math inline">\(\partial_\mu \rightarrow \mathrm{e}_a{}^\mu \nabla_\mu\)</span> (turunan kovarian spinor):</p>
 <div class="box-amber">
-<p><span class="math display">\[\boxed{\left[\mathrm{i}\hbar \gamma^{a} \mathrm{e}_{a}{}^{\mu} \nabla_{\mu}-m_0c\right] \Psi(x)=0} \tag{5.278}\]</span></p>
+<p><span class="math display">\[\boxed{\left[\mathrm{i}\hbar \gamma^{a} \mathrm{e}_{a}{}^{\mu} \nabla_{\mu}-m_0c\right] \Psi(x)=0}\]</span></p>
 </div>
 </div>
 <div class="fragment">
 <p>Dengan mendefinisikan matriks Dirac ruangwaktu lengkung yang bergantung pada metrik:</p>
-<p><span class="math display">\[\gamma^{\mu}=\mathrm e_{a}{}^{\mu} \gamma^{a}, \qquad \left\{\gamma^{\mu}, \gamma^{\nu}\right\}=2 g^{\mu \nu}(x) \tag{5.279–5.280}\]</span></p>
+<p><span class="math display">\[\gamma^{\mu}=\mathrm e_{a}{}^{\mu} \gamma^{a}, \qquad \left\{\gamma^{\mu}, \gamma^{\nu}\right\}=2 g^{\mu \nu}(x)\]</span></p>
 <p>persamaan Dirac dalam ruangwaktu melengkung dapat ditulis secara ringkas sebagai:</p>
-<p><span class="math display">\[\left[\mathrm i\hbar \gamma^{\mu} \nabla_{\mu}-m_0c\right] \Psi(x)=0 \tag{5.281}\]</span></p>
+<p><span class="math display">\[\left[\mathrm i\hbar \gamma^{\mu} \nabla_{\mu}-m_0c\right] \Psi(x)=0\]</span></p>
 </div>
 </section>
 <section id="bentuk-eksplisit-sigmacd-dari-kovariansi-dirac" class="slide level2 center">
@@ -732,16 +731,16 @@ B_3 &amp;= \gamma \beta E'_2 = \beta E_2
 <p><span class="math display">\[\left[\mathrm i \hbar\left(\hat{S}(\Lambda) \gamma^{a} S^{-1}(\Lambda) \right)\Lambda^{b}{}_{a}\mathrm e_{b}^{\prime \nu}\nabla_{\nu}^{\prime}-m_0c\right] \Psi^{\prime}\left(x^{\prime}\right)=0\]</span></p>
 <div class="fragment">
 <p>Demi kovariansi persamaan Dirac terhadap transformasi Lorentz lokal <em>(Greiner, 2000; Parker &amp; Toms, 2009)</em>, disyaratkan:</p>
-<p><span class="math display">\[\hat{S}(\Lambda) \gamma^{a} S^{-1}(\Lambda) \Lambda^{b}{}_{a}(x)=\gamma'^{b} \iff \boxed{\hat{S}(\Lambda)\gamma^b\hat{S}^{-1}(\Lambda)=\Lambda_{a}{}^{b}\gamma'^a} \tag{5.282}\]</span></p>
+<p><span class="math display">\[\hat{S}(\Lambda) \gamma^{a} S^{-1}(\Lambda) \Lambda^{b}{}_{a}(x)=\gamma'^{b} \iff \boxed{\hat{S}(\Lambda)\gamma^b\hat{S}^{-1}(\Lambda)=\Lambda_{a}{}^{b}\gamma'^a}\]</span></p>
 </div>
 <div class="fragment">
 <p>Substitusi bentuk infinitesimal <span class="math inline">\(\hat{S}(\Lambda) = \mathbb{I} + \mathrm{i}\delta\varepsilon_{cd}\Sigma^{cd}\)</span> dan <span class="math inline">\(\Lambda_a{}^b = \delta_a{}^b + \delta\varepsilon_a{}^b\)</span> (abaikan <span class="math inline">\(\mathcal{O}(\delta\varepsilon^2)\)</span>) menghasilkan:</p>
-<p><span class="math display">\[0=\delta \varepsilon^{a}{}_{b} \gamma^{b}+\mathrm i \delta \varepsilon_{c d}\left[\Sigma^{c d}, \gamma^{a}\right] \tag{5.283}\]</span></p>
+<p><span class="math display">\[0=\delta \varepsilon^{a}{}_{b} \gamma^{b}+\mathrm i \delta \varepsilon_{c d}\left[\Sigma^{c d}, \gamma^{a}\right]\]</span></p>
 </div>
 <div class="fragment">
 <div class="box-green">
 <p>Syarat (5.283) terpenuhi secara eksak oleh generator spinor Dirac:</p>
-<p><span class="math display">\[\boxed{\Sigma^{cd}=-\frac{\mathrm i}{8}\left[\gamma^{c}, \gamma^{d}\right]} \tag{5.284}\]</span></p>
+<p><span class="math display">\[\boxed{\Sigma^{cd}=-\frac{\mathrm i}{8}\left[\gamma^{c}, \gamma^{d}\right]}\]</span></p>
 </div>
 </div>
 </section>
@@ -769,7 +768,7 @@ B_3 &amp;= \gamma \beta E'_2 = \beta E_2
 <section id="koefisien-rotasi-ricci-koneksi-fockivanenko" class="slide level2 center">
 <h2>15. Koefisien Rotasi Ricci &amp; Koneksi Fock–Ivanenko</h2>
 <p>Substitusi <span class="math inline">\(\Sigma^{cd} = -\frac{\mathrm{i}}{8}[\gamma^c, \gamma^d]\)</span> ke dalam turunan kovarian spinor (5.270) menghasilkan:</p>
-<p><span class="math display">\[\boxed{\nabla_{\mu} \Psi=\partial_{\mu} \Psi+\frac{1}{8} \omega_{\mu ab}\left[\gamma^{a}, \gamma^{b}\right] \Psi} \tag{5.285}\]</span></p>
+<p><span class="math display">\[\boxed{\nabla_{\mu} \Psi=\partial_{\mu} \Psi+\frac{1}{8} \omega_{\mu ab}\left[\gamma^{a}, \gamma^{b}\right] \Psi}\]</span></p>
 <div class="fragment">
 <p>Menggunakan <strong>koefisien rotasi Ricci</strong> <span class="math inline">\(\gamma_{abc} = \mathrm{e}_c{}^\mu\omega_{\mu ab}\)</span> dalam formalisme tetrad (<span class="math inline">\(\nabla_c = \mathrm{e}_c{}^\mu\nabla_\mu\)</span>, <span class="math inline">\(\boldsymbol{e}_c = \mathrm{e}_c{}^\mu\partial_\mu\)</span>):</p>
 <p><span class="math display">\[\nabla_c \Psi = \mathrm e_c{}^\mu\partial_{\mu} \Psi+\frac{1}{8} \mathrm e_c{}^\mu\omega_{\mu ab}\left[\gamma^{a},\gamma^{b}\right] \Psi = \left(\boldsymbol{e}_c +\frac{1}{8} \gamma_{abc}\left[\gamma^{a},\gamma^{b}\right]\right) \Psi\]</span></p>

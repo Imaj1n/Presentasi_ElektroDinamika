@@ -7,6 +7,8 @@ $$\{\gamma^a, \gamma^b\} = \gamma^a\gamma^b+\gamma^b\gamma^a=2\eta^{ab}\mathbb{I
 ------------------------------------------------------------------------
 
 ## 1. Generator $\Sigma^{ab}$ dari Kovariansi Lorentz
+
+
 Untuk transformasi Lorentz berhingga, kita memiliki representasi uniter dari grup Lorentz $SO(1, 3)$, yaitu $\hat{S}(\Lambda(x))=\exp \left(\mathrm i \delta\varepsilon^{a b} \Sigma_{a b}\right)$ sehingga untuk parameter $\delta\varepsilon^{a b}$ yang mengkarakterisasi transformasi Lorentz infinitesimal kita dapat melakukan ekspansi Taylor yang berbentuk
 
 $$
@@ -14,24 +16,23 @@ $$
 \hat{S}(\Lambda)=\exp \left(\mathrm i \delta\varepsilon^{a b} \Sigma_{a b}\right)&\cong\mathbb I+\mathrm i \delta \varepsilon_{a b} \Sigma^{a b}\\
 \hat{S}^{-1}(\Lambda)=\exp \left(-\mathrm i \delta\varepsilon^{a b} \Sigma_{a b}\right)&\cong\mathbb I-\mathrm i \delta \varepsilon_{a b} \Sigma^{a b}
 \end{aligned}
-\tag{5.258}
 $$
 
 di mana $\Sigma^{a b}=-\Sigma^{b a}$ merupakan matrik $4\times 4$ generator dari grup Lorentz $SO(1, 3)$ pada di aljabar Lie yang bersifat antisimetris (sehingga terdapat $4(4-1)/2=6$ generator). Dengan bentuk seperti ini kita dapat memastikan bahwa operator $\hat S$ adalah uniter, $\hat S^{-1}\hat S =(\mathbb I-\mathrm i \delta \varepsilon_{a b} \Sigma^{a b} ) (\mathbb I+\mathrm i \delta \varepsilon_{a b} \Sigma^{a b} )=\mathbb I^2-(\mathrm i \delta \varepsilon_{a b} \Sigma^{a b})^2\approx \mathbb I$, dengan mengabaikan parameter infinitesimal orde ke dua.
 
-Karena $\hat{S}(\Lambda)$ membentuk representasi dari grup Lorentz, relasi fundamental grup harus tetap dipenuhi sehingga kita mempunyai
+Karena $\hat{S}(\Lambda)$ membentuk representasi dari grup Lorentz, relasi fundamental grup (homomorfis) harus tetap dipenuhi sehingga kita mempunyai
 
 $$
-\hat{S}(\Lambda) \hat{S}\left(\Lambda^{\prime}\right) \hat{S}\left(\Lambda^{-1}\right)=\hat{S}\left(\Lambda \Lambda^{\prime} \Lambda^{-1}\right) \tag{5.259}
+\hat{S}(\Lambda) \hat{S}\left(\Lambda^{\prime}\right) \hat{S}\left(\Lambda^{-1}\right)=\hat{S}\left(\Lambda \Lambda^{\prime} \Lambda^{-1}\right)
 $$
 
-Untuk mendeduksi bentuk spesifik dari relasi representasi, kita mengambil $\Lambda^{\prime}$ dalam bentuk infinitesimal sesuai Persamaan (5.257), yakni $\Lambda^{\prime c}{}_{d} = \delta^{c}{}_{d} + \delta \varepsilon^{c}{}_{d}$. Berdasarkan Persamaan (5.258), representasi operatornya adalah $\hat{S}(\Lambda^{\prime}) = \mathbb{I} + \mathrm{i} \delta \varepsilon_{a b} \Sigma^{a b}$. Substitusi bentuk ini ke ruas kiri Persamaan (5.259) memberikan
+Untuk mendeduksi bentuk spesifik dari relasi representasi ini, kita mengambil $\Lambda^{\prime}$ dalam bentuk transformasi infinitesimalnya, yakni $\Lambda^{\prime c}{}_{d} = \delta^{c}{}_{d} + \delta \varepsilon^{c}{}_{d}$, di mana $\delta \varepsilon_{a b}=\eta_{a c} \delta \varepsilon^{c}{ }_{b}=-\delta \varepsilon_{b a}$ bersifat antisimetrik. Berdasarkan Persamaan (1), representasi operatornya adalah $\hat{S}(\Lambda^{\prime}) = \mathbb{I} + \mathrm{i} \delta \varepsilon_{a b} \Sigma^{a b}$. Substitusi bentuk ini ke ruas kiri Persamaan (2) memberikan
 
 $$
 \hat{S}(\Lambda) \left( \mathbb{I} + \mathrm{i} \delta \varepsilon_{a b} \Sigma^{a b} \right) \hat{S}(\Lambda^{-1}) = \mathbb{I} + \mathrm{i} \delta \varepsilon_{a b} \hat{S}(\Lambda) \Sigma^{a b} \hat{S}(\Lambda^{-1}).
 $$
 
-Pada ruas kanan Persamaan (5.259), argumen transformasi gabungan $\Lambda \Lambda^{\prime} \Lambda^{-1}$ dapat dievaluasi komponen per komponennya sebagai berikut.
+Pada ruas kanan Persamaan (2), argumen transformasi gabungan $\Lambda \Lambda^{\prime} \Lambda^{-1}$ dapat dievaluasi komponen per komponennya sebagai berikut.
 
 $$
 \left( \Lambda \Lambda^{\prime} \Lambda^{-1} \right)^{c}{}_{d} = \Lambda^{c}{}_{a} \left( \delta^{a}{}_{b} + \delta \varepsilon^{a}{}_{b} \right) \left( \Lambda^{-1} \right)^{b}{}_{d} = \delta^{c}{}_{d} + \Lambda^{c}{}_{a} \delta \varepsilon^{a}{}_{b} \Lambda_{d}{}^{b},
@@ -45,7 +46,7 @@ $$
 \hat{S}\left(\Lambda \Lambda^{\prime} \Lambda^{-1}\right) = \mathbb{I} + \mathrm{i} \delta \tilde{\varepsilon}_{c d} \Sigma^{c d} = \mathbb{I} + \mathrm{i} \left( \Lambda^{c}{}_{a} \Lambda_{b}{}^{d} \delta \varepsilon^{a b} \right) \Sigma_{c d}.
 $$
 
-Dengan menyamakan suku berorde pertama terhadap $\delta \varepsilon^{a b}$ pada ruas kiri dan ruas kanan Persamaan (5.259), kita memperoleh kesamaan
+Dengan menyamakan suku berorde pertama terhadap $\delta \varepsilon^{a b}$ pada ruas kiri dan ruas kanan Persamaan (2), kita memperoleh kesamaan
 
 $$
 \delta \varepsilon^{a b} \hat{S}(\Lambda) \Sigma_{a b} \hat{S}(\Lambda^{-1}) = \delta \varepsilon^{a b} \Lambda^{c}{}_{a} \Lambda_{b}{}^{d} \Sigma_{c d}.
@@ -54,16 +55,16 @@ $$
 Mengingat bahwa parameter infinitesimal $\delta \varepsilon^{a b}$ selalu bersifat antisimetris ($\delta \varepsilon^{a b} = -\delta \varepsilon^{b a}$), kita perlu mengekstrak bagian antisimetris murni dari tensor di ruas kanan dengan melakukan prosedur antisimetrisasi terhadap indeks $a$ dan $b$. Hasil dari prosedur ini memberikan aturan transformasi spesifik untuk generator $\Sigma_{a b}$
 
 $$
-\hat{S}(\Lambda) \Sigma_{a b} \hat{S}\left(\Lambda^{-1}\right)=\frac{1}{2}\left[\Lambda^{c}{}_{a}\Lambda_{b}{}^{d}-\Lambda^{c}{}_{b}\Lambda_{a}{}^{d}\right] \Sigma_{cd}. \tag{5.260}
+\hat{S}(\Lambda) \Sigma_{a b} \hat{S}\left(\Lambda^{-1}\right)=\frac{1}{2}\left[\Lambda^{c}{}_{a}\Lambda_{b}{}^{d}-\Lambda^{c}{}_{b}\Lambda_{a}{}^{d}\right] \Sigma_{cd}.
 $$
 
-Selanjutnya, untuk membangun aljabar Lie yang mendasari grup ini, kita menerapkan kembali Persamaan (5.260) dengan mendefinisikan transformasi $\Lambda$ itu sendiri sebagai transformasi infinitesimal berorde pertama, yakni $\Lambda^{c}{}_{a} = \delta^{c}{}_{a} + \delta \varepsilon^{c}{}_{a}$ dan inversnya $\Lambda_{b}{}^{d} = \delta_{b}{}^{d} + \delta \varepsilon_{b}{}^{d}$. Operator representasinya mengambil bentuk $\hat{S}(\Lambda) = \mathbb{I} + \mathrm{i} \delta \varepsilon_{e f} \Sigma^{e f}$ dan $\hat{S}(\Lambda^{-1}) = \mathbb{I} - \mathrm{i} \delta \varepsilon_{e f} \Sigma^{e f}$. Substitusi bentuk aproksimasi ini ke ruas kiri persamaan (5.260) akan menghasilkan komutator, dengan mengabaikan seluruh suku berorde lebih tinggi $\mathcal{O}(\delta \varepsilon^2)$,
+Selanjutnya, untuk membangun aljabar Lie yang mendasari grup ini, kita menerapkan kembali Persamaan (3) dengan mendefinisikan transformasi $\Lambda$ itu sendiri sebagai transformasi infinitesimal berorde pertama, yakni $\Lambda^{c}{}_{a} = \delta^{c}{}_{a} + \delta \varepsilon^{c}{}_{a}$ dan inversnya $\Lambda_{b}{}^{d} = \delta_{b}{}^{d} + \delta \varepsilon_{b}{}^{d}$. Operator representasinya mengambil bentuk $\hat{S}(\Lambda) = \mathbb{I} + \mathrm{i} \delta \varepsilon_{e f} \Sigma^{e f}$ dan $\hat{S}(\Lambda^{-1}) = \mathbb{I} - \mathrm{i} \delta \varepsilon_{e f} \Sigma^{e f}$. Substitusi bentuk aproksimasi ini ke ruas kiri persamaan (3) akan menghasilkan komutator, dengan mengabaikan seluruh suku berorde lebih tinggi $\mathcal{O}(\delta \varepsilon^2)$,
 
 $$
-\left( \mathbb{I} + \mathrm{i} \delta \varepsilon_{e f} \Sigma^{e f} \right) \Sigma_{a b} \left( \mathbb{I} - \mathrm{i} \delta \varepsilon_{g h} \Sigma^{g h} \right) \approx \Sigma_{a b} + \mathrm{i} \delta \varepsilon_{e f} \left[ \Sigma^{e f}, \Sigma_{a b} \right]. \tag{lhsSigma}
+\left( \mathbb{I} + \mathrm{i} \delta \varepsilon_{e f} \Sigma^{e f} \right) \Sigma_{a b} \left( \mathbb{I} - \mathrm{i} \delta \varepsilon_{g h} \Sigma^{g h} \right) \approx \Sigma_{a b} + \mathrm{i} \delta \varepsilon_{e f} \left[ \Sigma^{e f}, \Sigma_{a b} \right].
 $$
 
-Sementara itu, substitusi bentuk aproksimasi yang sama ke ruas kanan Persamaan (5.260) dan mengekspansinya hingga orde pertama dalam $\delta \varepsilon$ memberikan
+Sementara itu, substitusi bentuk aproksimasi yang sama ke ruas kanan Persamaan (3) dan mengekspansinya hingga orde pertama dalam $\delta \varepsilon$ memberikan
 
 $$
 \begin{aligned}
@@ -71,16 +72,15 @@ $$
 &\approx \frac{1}{2} \left( \delta^{c}{}_{a} \delta_{b}{}^{d} - \delta^{c}{}_{b} \delta_{a}{}^{d} \right) \Sigma_{c d} +\\
 &\quad \frac{1}{2} \left( \delta \varepsilon^{c}{}_{a} \delta_{b}{}^{d} + \delta^{c}{}_{a} \delta \varepsilon_{b}{}^{d} - \delta \varepsilon^{c}{}_{b} \delta_{a}{}^{d} - \delta^{c}{}_{b} \delta \varepsilon_{a}{}^{d} \right) \Sigma_{c d}.
 \end{aligned}
-\tag{rhsSigma}
 $$
 
-Suku berorde nol dalam ekspresi (rhsSigma), yakni $\frac{1}{2}(\Sigma_{a b} - \Sigma_{b a}) = \Sigma_{a b}$, akan tereliminasi oleh $\Sigma_{a b}$ di ruas kiri (lhsSigma). Sisa suku berorde pertama (rhsSigma) dapat disederhanakan dengan mengaplikasikan sifat kontraksi dari delta Kronecker menjadi:
+Suku berorde nol dalam ekspresi (5), yakni $\frac{1}{2}(\Sigma_{a b} - \Sigma_{b a}) = \Sigma_{a b}$, akan tereliminasi oleh $\Sigma_{a b}$ di ruas kiri (4). Sisa suku berorde pertama (5) dapat disederhanakan dengan mengaplikasikan sifat kontraksi dari delta Kronecker menjadi:
 
 $$
 \frac{1}{2} \left( \delta \varepsilon^{c}{}_{a} \Sigma_{c b} + \delta \varepsilon_{b}{}^{d} \Sigma_{a d} - \delta \varepsilon^{c}{}_{b} \Sigma_{c a} - \delta \varepsilon_{a}{}^{d} \Sigma_{b d} \right).
 $$
 
-Dengan memanfaatkan metrik Minkowski $\eta$ untuk memanipulasi posisi indeks (misalnya $\delta \varepsilon^{c}{}_{a} = \eta_{a e} \delta \varepsilon^{c e}$), kita dapat memfaktorkan $\delta \varepsilon^{c d}$ keluar, sehingga menyisakan (lhsSigma) dan (rhsSigma) kesamaan orde pertama:
+Dengan memanfaatkan metrik Minkowski $\eta$ untuk memanipulasi posisi indeks (misalnya $\delta \varepsilon^{c}{}_{a} = \eta_{a e} \delta \varepsilon^{c e}$), kita dapat memfaktorkan $\delta \varepsilon^{c d}$ keluar, sehingga menyisakan (4) dan (5) kesamaan orde pertama:
 
 $$
 \mathrm{i} \delta \varepsilon_{c d} \left[ \Sigma^{c d}, \Sigma_{a b} \right] = \frac{1}{2} \left( \eta_{a c} \Sigma_{b d} - \eta_{a d} \Sigma_{b c} - \eta_{b c} \Sigma_{a d} + \eta_{b d} \Sigma_{a c} \right) \delta \varepsilon^{c d}.
@@ -89,133 +89,130 @@ $$
 Karena kesamaan ini menuntut keabsahan matematis bagi sembarang matriks parameter infinitesimal antisimetris $\delta \varepsilon_{c d}$, kita dapat mengeliminasi parameter independen tersebut dari kedua sisi persamaan. Setelah menurunkan indeks pada suku komutator, kita tiba pada bentuk akhir:
 
 $$
-\left[\Sigma_{a b}, \Sigma_{c d}\right]=\frac{\mathrm i}{2}\left(\eta_{a c} \Sigma_{b d}-\eta_{a d} \Sigma_{b c}-\eta_{b c} \Sigma_{a d}+\eta_{b d} \Sigma_{a c}\right) \tag{5.261}
+\left[\Sigma_{a b}, \Sigma_{c d}\right]=\frac{\mathrm i}{2}\left(\eta_{a c} \Sigma_{b d}-\eta_{a d} \Sigma_{b c}-\eta_{b c} \Sigma_{a d}+\eta_{b d} \Sigma_{a c}\right)
 $$
 
 yang secara formal mendefinisikan struktur aljabar Lie untuk representasi grup Lorentz $SO(1, 3)$. Struktur $\Sigma ^{ab}$ ini identik dengan ketentuan yang dibeerikan oleh [@ryder2009introduction] pada bagian 11.3 dan juga [@Jones1998] pada bagian 10.4, yakni sebagai koreksi atas spin intinsik yang muncul pada medan Dirac, sehingga keberadaanya di tambahkan pada bagian anguler momentum $J_{ab}=-\mathrm i(x_a\partial_b-x_b\partial_a)+\Sigma_{ab}$[^1].
 
 [^1]: Lihat di [@ryder1996quantum] pada bagian 11.3, dan bandingkan dengan [@Jones1998] pada bagian 10.4, [@greiner2000relativistic] pada bagian 3.2, serta [@parker2009] pada bagian 5.6.1.
 
-Selanjutnya, karena transformasi (5.256) bersifat lokal, turunan parsial biasa dari $\Psi(x)$ tidak akan bertransformasi secara kovarian, sehingga didefinisikan, **turunan kovarian spinor** dari bispinor $\Psi(x)$ dengan
+Selanjutnya, karena transformasi (6) bersifat lokal, turunan parsial biasa dari $\Psi(x)$ tidak akan bertransformasi secara kovarian, sehingga didefinisikan, **turunan kovarian spinor** dari bispinor $\Psi(x)$ dengan
 
 $$
-\nabla_{\mu} \Psi(x)=\partial_{\mu} \Psi(x)+D_{\mu}(x) \Psi(x) \tag{5.262}
+\nabla_{\mu} \Psi(x)=\partial_{\mu} \Psi(x)+D_{\mu}(x) \Psi(x)
 $$
 
 dengan syarat
 
 $$
-\nabla_{\mu}^{\prime} \Psi^{\prime}(x)=\hat{S}(\Lambda) \nabla_{\mu} \Psi(x) \tag{5.263}
+\nabla_{\mu}^{\prime} \Psi^{\prime}(x)=\hat{S}(\Lambda) \nabla_{\mu} \Psi(x)
 $$
 
 di bawah transformasi Lorentz lokal. $D_{\mu}=D_{\mu}(x)$ disebut *spin connection* dan harus bertransformasi sebagai
 
 $$
-D_{\mu}(x) \rightarrow D_{\mu}^{\prime}(x)=\hat{S}(\Lambda) D_{\mu}(x) S^{-1}(\Lambda)-[\partial_{\mu} \hat{S}(\Lambda) ]S^{-1}(\Lambda) \tag{5.264}
+D_{\mu}(x) \rightarrow D_{\mu}^{\prime}(x)=\hat{S}(\Lambda) D_{\mu}(x) S^{-1}(\Lambda)-[\partial_{\mu} \hat{S}(\Lambda) ]S^{-1}(\Lambda)
 $$
 
-di bawah transformasi Lorentz lokal sebagaimana pada persamaan (transf_con_affin_spin) untuk koneksi *affine* spinor [@parker2009].
+di bawah transformasi Lorentz lokal untuk koneksi *affine* spinor [@parker2009].
 
-Dengan menggunakan bentuk infinitesimal (5.258) untuk $\hat{S}(\Lambda(x))$, dan bekerja sampai orde pertama dalam $\delta \varepsilon^{a b}$ diperoleh lah
+Dengan menggunakan bentuk infinitesimal (1) untuk $\hat{S}(\Lambda(x))$, dan bekerja sampai orde pertama dalam $\delta \varepsilon^{a b}$ diperoleh lah
 
 $$
 \begin{aligned}
 D_{\mu}^{\prime}(x)&=(\mathbb I+\mathrm i \delta \varepsilon_{a b} \Sigma^{a b})D_\mu(\mathbb I-\mathrm i \delta \varepsilon_{a b} \Sigma^{a b})\\
 &=D_{\mu}+\mathrm i \delta \varepsilon^{a b}\left[\Sigma_{a b}, D_{\mu}\right]-\mathrm i \partial_{\mu} \delta \varepsilon^{a b} \Sigma_{a b}
 \end{aligned}
-\tag{5.265}
 $$
 
 Koneksi harus mengambil nilainya dalam aljabar Lie dari $SO(1, 3)$, sehingga kita dapat menuliskan
 
 $$
-D_{\mu}(x)=D_{\mu}{}^{a b}(x) \Sigma_{a b} \tag{5.266}
+D_{\mu}(x)=D_{\mu}{}^{a b}(x) \Sigma_{a b}
 $$
 
-Ekspansi sampai orde pertama dalam $\delta \varepsilon$, (5.264) kita dapat
+Ekspansi sampai orde pertama dalam $\delta \varepsilon$, (10) kita dapat
 
 $$
-D_{\mu}{}^{\prime a b}=D_{\mu}{}^{a b}+D_{\mu}{}^{b}{}_{c} \delta \varepsilon^{c a}-D_{\mu}{}^{a}{}_{c} \delta \varepsilon^{c b}-\mathrm i \partial_{\mu} \delta \varepsilon^{a b} . \tag{5.267}
+D_{\mu}{}^{\prime a b}=D_{\mu}{}^{a b}+D_{\mu}{}^{b}{}_{c} \delta \varepsilon^{c a}-D_{\mu}{}^{a}{}_{c} \delta \varepsilon^{c b}-\mathrm i \partial_{\mu} \delta \varepsilon^{a b} .
 $$
 
-Transformasi ini dapat kita bandingkan dengan bentuk infinitesimal dari (transf_con_affin_spin) yang sudah kita peroleh, yaitu
+Transformasi ini dapat kita bandingkan dengan bentuk infinitesimal dari transformasi koneksi *affin* spin yang sudah kita peroleh, yaitu
 
 $$
-\omega_{\mu}{}^{\prime a b}=\omega_{\mu}{}^{a b}+\omega_{\mu}{}^{b}{}_{c} \delta \varepsilon^{c a}-\omega_{\mu}{}^{a}{}_{c} \delta \varepsilon^{c b}-\partial_{\mu} \delta \varepsilon^{a b} . \tag{5.268}
+\omega_{\mu}{}^{\prime a b}=\omega_{\mu}{}^{a b}+\omega_{\mu}{}^{b}{}_{c} \delta \varepsilon^{c a}-\omega_{\mu}{}^{a}{}_{c} \delta \varepsilon^{c b}-\partial_{\mu} \delta \varepsilon^{a b} .
 $$
 
-Perbandingan hasil dalam (5.267) dan (5.268) menunjukkan bahwa kita dapat mengambil
+Perbandingan hasil dalam (12) dan (13) menunjukkan bahwa kita dapat mengambil
 
 $$
-D_{\mu}^{a b}=\mathrm i \omega_{\mu}{}^{a b} \tag{5.269}
+D_{\mu}^{a b}=\mathrm i \omega_{\mu}{}^{a b}
 $$
 
 Dengan demikian turunan kovarian spinor dari $\Psi$ adalah
 
 $$
-\boxed{\nabla_{\mu} \Psi=\partial_{\mu} \Psi+\mathrm i \omega_{\mu}{}^{a b} \Sigma_{a b} \Psi} \tag{5.270}
+\boxed{\nabla_{\mu} \Psi=\partial_{\mu} \Psi+\mathrm i \omega_{\mu}{}^{a b} \Sigma_{a b} \Psi}
 $$
 
-Sebagai pemeriksaan terhadap (5.270), pertimbangkan kasus ketika $\Psi$ adalah medan vektor. Dengan mengambil komponen vektor terhadap frame ortonormal lokal, kita dapat peroleh
+Sebagai pemeriksaan terhadap (15), pertimbangkan kasus ketika $\Psi$ adalah medan vektor. Dengan mengambil komponen vektor terhadap frame ortonormal lokal, kita dapat peroleh
 
 $$
-\nabla_{\mu} \Psi^{a}=\partial_{\mu} \Psi^{a}+\mathrm i \omega_{\mu}{}^{c d}\left(\Sigma_{c d}\right)^{a}{}_{b} \Psi^{b} \tag{5.272}
+\nabla_{\mu} \Psi^{a}=\partial_{\mu} \Psi^{a}+\mathrm i \omega_{\mu}{}^{c d}\left(\Sigma_{c d}\right)^{a}{}_{b} \Psi^{b}
 $$
 
-di mana $\left(\Sigma_{c d}\right)^{a}{}_{b}$ menyatakan elemen matriks $\Sigma_{c d}$ yang sesuai untuk representasi vektor dari grup Lorentz. Dari (5.256) dan (5.258), kita mempunyai
+di mana $\left(\Sigma_{c d}\right)^{a}{}_{b}$ menyatakan elemen matriks $\Sigma_{c d}$ yang sesuai untuk representasi vektor dari grup Lorentz. Dari (6) dan (1), kita mempunyai
 
 $$
-\Psi^{\prime a}=\left[\delta_{b}^{a}+\mathrm i \delta \varepsilon^{c d}\left(\Sigma_{c d}\right)^{a}{}_{b}\right] \Psi^{b} \tag{5.273}
+\Psi^{\prime a}=\left[\delta_{b}^{a}+\mathrm i \delta \varepsilon^{c d}\left(\Sigma_{c d}\right)^{a}{}_{b}\right] \Psi^{b}
 $$
 
 di bawah transformasi Lorentz infinitesimal. Karena $\Psi^{a}$ adalah vektor, kita juga mempunyai
 
 $$
-\Psi^{\prime a}=\left(\delta^{a}{}_{b}+\delta \varepsilon^{a}{}_{b}\right) \Psi^{b} \tag{5.274}
+\Psi^{\prime a}=\left(\delta^{a}{}_{b}+\delta \varepsilon^{a}{}_{b}\right) \Psi^{b}
 $$
 
-yang merupakan bentuk infinitesimal dari (trans_lorentz_lokal). Perbandingan (5.273) dengan (5.274) menunjukkan bahwa
+yang merupakan bentuk infinitesimal dari (trans_lorentz_lokal). Perbandingan (17) dengan (18) menunjukkan bahwa
 
 $$
-\left(\Sigma_{c d}\right)^{a}{}_{b}=-\frac{\mathrm i}{2}\left(\delta^{a}{}_{c} \eta_{b d}-\delta^{a}{}_{d} \eta_{b c}\right) \tag{5.275}
+\left(\Sigma_{c d}\right)^{a}{}_{b}=-\frac{\mathrm i}{2}\left(\delta^{a}{}_{c} \eta_{b d}-\delta^{a}{}_{d} \eta_{b c}\right)
 $$
 
-Penggunaan (5.275) dalam (5.272) menghasilkan
+Penggunaan (19) dalam (16) menghasilkan
 
 $$
 \nabla_{\mu} \Psi^{a}=\partial_{\mu} \Psi^{a}+\omega_{\mu}{}^{a}{}_{b} \Psi^{b}
-$$
-
-sesuai dengan hasil kita sebelumnya (deriv_anholonomik_covar).
+$$.
 
 Dengan mempertimbangkan persamaan Dirac dalam ruang-waktu datar lokal basis orthonormal (anholonomik),
 
 $$
-\left[\mathrm i\hbar \gamma^{a} \boldsymbol{e}_{a}-m_0c\right] \Psi(x)=0, \tag{5.276}
+\left[\mathrm i\hbar \gamma^{a} \boldsymbol{e}_{a}-m_0c\right] \Psi(x)=0,
 $$
 
 di mana matriks $\gamma^{a}$ memenuhi $\left\{\gamma^{a}, \gamma^{b}\right\}=2 \eta^{a b}$; $\eta_{ab}=\text{diag}(+1,-1,-1,-1)$; dan $\boldsymbol{e}_a=\mathrm e_a{}^\mu\partial_\mu$, kita dapat mengeneralisasi persamaan Dirac ke ruangwaktu lengkung yang diperoleh dengan mengganti $\partial_{\mu} \rightarrow e_{a}{}^{\mu} \nabla_{\mu}$, di mana $\nabla_{\mu}$ adalah turunan kovarian spinor yang sesuai untuk representasi spinor dari grup Lorentz. Dengan demikian kita mempunyai
 
 $$
-\boxed{\left[\mathrm{i}\hbar \gamma^{a} \mathrm{e}_{a}{}^{\mu} \nabla_{\mu}-m_0c\right] \Psi(x)=0} \tag{5.278}
+\boxed{\left[\mathrm{i}\hbar \gamma^{a} \mathrm{e}_{a}{}^{\mu} \nabla_{\mu}-m_0c\right] \Psi(x)=0}
 $$
 
 sebagai persamaan Dirac dalam ruang-waktu lengkung. Dengan menotasikan matrik Dirac dalam
 
 $$
-\gamma^{\mu}=\mathrm e_{a}{}^{\mu} \gamma^{a} \tag{5.279}
+\gamma^{\mu}=\mathrm e_{a}{}^{\mu} \gamma^{a}
 $$
 
 sebagai matriks $\gamma$ ruangwaktu lengkung yang bergantung pada metrik, yang memenuhi
 
 $$
-\left\{\gamma^{\mu}, \gamma^{\nu}\right\}=2 g^{\mu \nu}(x), \tag{5.280}
+\left\{\gamma^{\mu}, \gamma^{\nu}\right\}=2 g^{\mu \nu}(x),
 $$
 
 sehingga kita dapat menuliskan
 
 $$
-\left[\mathrm i\hbar \gamma^{\mu} \nabla_{\mu}-m_0c\right] \Psi(x)=0 . \tag{5.281}
+\left[\mathrm i\hbar \gamma^{\mu} \nabla_{\mu}-m_0c\right] \Psi(x)=0 .
 $$
 
 Sedangkan bentuk eksplisit untuk *spin connection* yang memenuhi gruo Lorentz $SO(1,3)$, dapat diperoleh melalui transformasi gabungan Lorentz lokal dan koordinat umum
@@ -227,7 +224,7 @@ $$
 \end{aligned}
 $$
 
-Dengan menggunakan properti ini serta memperhatikan (5.263) dan (opS), dari (5.278) diperoleh
+Dengan menggunakan properti ini serta memperhatikan (8) dan (opS), dari (21) diperoleh
 
 $$
 \left[\mathrm i \hbar\left(\hat{S}(\Lambda) \gamma^{a} S^{-1}(\Lambda) \right)\Lambda^{b}{}_{a}\mathrm e_{b}^{\prime \nu}\nabla_{\nu}^{\prime}-m_0c\right] \Psi^{\prime}\left(x^{\prime}\right)=0 .
@@ -236,7 +233,7 @@ $$
 Demi kovariansi persamaan Dirac, yakni persamaan Dirac harus invarian Lorentz di bawah transformasi Lorentz lokal, kita harus mensyaratkan
 
 $$
-\hat{S}(\Lambda) \gamma^{a} S^{-1}(\Lambda) \Lambda^{b}{}_{a}(x)=\gamma'^{b}, \tag{5.282}
+\hat{S}(\Lambda) \gamma^{a} S^{-1}(\Lambda) \Lambda^{b}{}_{a}(x)=\gamma'^{b},
 $$
 
 atau
@@ -245,9 +242,9 @@ $$
 \boxed{\hat{S}(\Lambda)\gamma^b\hat{S}^{-1}(\Lambda)=\Lambda_{a}{}^{b}\gamma'^a.}
 $$
 
-yang identik dengan persyaratan dalam ruang-waktu datar (opS), namun sekarang kita sudah mendapatkan "sebagian" dari ekspresi operator $\hat S(\Lambda)$ dan turunan yang digunakan bukan lagi turunan parsial $\partial '_b=\partial/\partial x'^b$ tapi turunan kovarian spinor $\mathrm e_{b}^{\prime \nu}\nabla_{\nu}^{\prime}$ [@greiner2000relativistic; @parker2009].
+yang identik dengan persyaratan dalam ruang-waktu datar, namun sekarang kita sudah mendapatkan "sebagian" dari ekspresi operator $\hat S(\Lambda)$ dan turunan yang digunakan bukan lagi turunan parsial $\partial '_b=\partial/\partial x'^b$ tapi turunan kovarian spinor $\mathrm e_{b}^{\prime \nu}\nabla_{\nu}^{\prime}$ [@greiner2000relativistic; @parker2009].
 
-Dengan menggunakan bentuk infinitesimal transformasi yang diberikan dalam (5.257) dan (5.258), diperoleh
+Dengan menggunakan bentuk infinitesimal transformasi yang diberikan dalam (5.257) dan (1), diperoleh
 
 $$
 \begin{aligned}
@@ -259,16 +256,16 @@ $$
 Dengan mengabaikan suku kuadratik dari $\mathcal O( \delta\varepsilon^2)$, dapat diperoleh
 
 $$
-0=\delta \varepsilon^{a}{}_{b} \gamma^{b}+\mathrm i \delta \varepsilon_{c d}\left[\Sigma^{c d}, \gamma^{a}\right] . \tag{5.283}
+0=\delta \varepsilon^{a}{}_{b} \gamma^{b}+\mathrm i \delta \varepsilon_{c d}\left[\Sigma^{c d}, \gamma^{a}\right] .
 $$
 
 yang terpenuhi jika
 
 $$
-\boxed{\Sigma^{cd}=-\frac{\mathrm i}{8}\left[\gamma^{c}, \gamma^{d}\right]} \tag{5.284}
+\boxed{\Sigma^{cd}=-\frac{\mathrm i}{8}\left[\gamma^{c}, \gamma^{d}\right]}
 $$
 
-Untuk membuktikan bahwa Persamaan (5.284) memenuhi kondisi pada Persamaan (5.283), kita dapat mengevaluasi komutator $\left[\Sigma^{cd}, \gamma^{a}\right]$ menggunakan aljabar Clifford untuk matriks Dirac, yang memenuhi relasi antikomutasi $\{\gamma^c, \gamma^d\} = 2\eta^{cd}$. Substitusi bentuk $\Sigma^{cd}$ menghasilkan:
+Untuk membuktikan bahwa Persamaan (27) memenuhi kondisi pada Persamaan (26), kita dapat mengevaluasi komutator $\left[\Sigma^{cd}, \gamma^{a}\right]$ menggunakan aljabar Clifford untuk matriks Dirac, yang memenuhi relasi antikomutasi $\{\gamma^c, \gamma^d\} = 2\eta^{cd}$. Substitusi bentuk $\Sigma^{cd}$ menghasilkan:
 
 $$
 \left[\Sigma^{cd}, \gamma^{a}\right] = -\frac{\mathrm{i}}{8} \left[ [\gamma^c, \gamma^d], \gamma^a \right].
@@ -291,7 +288,7 @@ $$
 \left[\Sigma^{cd}, \gamma^{a}\right] = -\frac{\mathrm{i}}{2} \left( \eta^{da}\gamma^c - \eta^{ca}\gamma^d \right).
 $$
 
-Selanjutnya, hasil ini disubstitusikan kembali ke suku kedua pada Persamaan (5.283)
+Selanjutnya, hasil ini disubstitusikan kembali ke suku kedua pada Persamaan (26)
 
 $$
 \begin{aligned}
@@ -310,18 +307,18 @@ $$
 Mengingat parameter transformasi $\delta \varepsilon_{cd}$ bersifat antisimetrik ($\delta \varepsilon_{ab} = -\delta \varepsilon_{ba}$), maka berlaku $\delta \varepsilon_{b}{}^{a} = -\delta \varepsilon^{a}{}_{b}$ sehingga
 
 $$
-\mathrm{i} \delta \varepsilon_{c d}\left[\Sigma^{c d}, \gamma^{a}\right] = \frac{1}{2} \left( -\delta \varepsilon^{a}{}_{b}\gamma^b - \delta \varepsilon^{a}{}_{b}\gamma^b \right) = -\delta \varepsilon^{a}{}_{b}\gamma^b. \tag{substitusi\_suku2}
+\mathrm{i} \delta \varepsilon_{c d}\left[\Sigma^{c d}, \gamma^{a}\right] = \frac{1}{2} \left( -\delta \varepsilon^{a}{}_{b}\gamma^b - \delta \varepsilon^{a}{}_{b}\gamma^b \right) = -\delta \varepsilon^{a}{}_{b}\gamma^b.
 $$
 
-Substitusi Persamaan (substitusi_suku2) kembali ke dalam sisi kanan Persamaan (5.283) memberikan hasil akhir:
+Substitusi Persamaan (substitusi_suku2) kembali ke dalam sisi kanan Persamaan (26) memberikan hasil akhir:
 
 $$
 \delta \varepsilon^{a}{}_{b} \gamma^{b} + \left( -\delta \varepsilon^{a}{}_{b}\gamma^b \right) = 0.
 $$
 
-Hal ini membuktikan bahwa bentuk generator $\Sigma^{cd}$ pada Persamaan (5.284) memenuhi kondisi yang diperlukan.
+Hal ini membuktikan bahwa bentuk generator $\Sigma^{cd}$ pada Persamaan (27) memenuhi kondisi yang diperlukan.
 
-Dengan demikian, turunan kovarian spinor Dirac (5.270) menjadi
+Dengan demikian, turunan kovarian spinor Dirac (15) menjadi
 
 $$
 \nabla_{\mu} \Psi=\partial_{\mu} \Psi+\frac{1}{8} \omega_{\mu}{}^{a b}\left[\gamma_{a}, \gamma_{b}\right] \Psi,
@@ -330,10 +327,10 @@ $$
 atau
 
 $$
-\boxed{\nabla_{\mu} \Psi=\partial_{\mu} \Psi+\frac{1}{8} \omega_{\mu ab}\left[\gamma^{a}, \gamma^{b}\right] \Psi} \tag{5.285}
+\boxed{\nabla_{\mu} \Psi=\partial_{\mu} \Psi+\frac{1}{8} \omega_{\mu ab}\left[\gamma^{a}, \gamma^{b}\right] \Psi}
 $$
 
-Namun, dibandingkan menggunakan (5.285), kita akan lebih mudah menggunakan koefisien rotasi Ricci (ricci_rot=connect), $\gamma_{abc}\mathrm e^c{}_\mu=\omega_{\mu ab}$ atau $\gamma_{abc}=\mathrm e_c{}^\mu\omega_{\mu ab}$, melalui formalisme tetrad $\mathrm e_c{}^\mu\nabla_{\mu} =\nabla_c$ dan basis anholonomik $\boldsymbol{e}_c = \mathrm e_c{}^\mu\partial_\mu$,
+Namun, dibandingkan menggunakan (5.285), kita akan lebih mudah menggunakan koefisien rotasi Ricci, $\gamma_{abc}\mathrm e^c{}_\mu=\omega_{\mu ab}$ atau $\gamma_{abc}=\mathrm e_c{}^\mu\omega_{\mu ab}$, melalui formalisme tetrad $\mathrm e_c{}^\mu\nabla_{\mu} =\nabla_c$ dan basis anholonomik $\boldsymbol{e}_c = \mathrm e_c{}^\mu\partial_\mu$,
 
 $$
 \begin{aligned}
@@ -344,10 +341,10 @@ $$
 \end{aligned}
 $$
 
-Dengan demikian persamaan Dirac dalam ruangwaktu lengkung pada persamaan (5.278) menjadi
+Dengan demikian persamaan Dirac dalam ruangwaktu lengkung pada persamaan (21) menjadi
 
 $$
-\boxed{\left[\mathrm i\hbar\gamma^a \nabla_{a}-m_0c\right] \Psi(x)=0} \tag{pers\_dirac\_curved}
+\boxed{\left[\mathrm i\hbar\gamma^a \nabla_{a}-m_0c\right] \Psi(x)=0}
 $$
 
 dengan
@@ -359,11 +356,9 @@ $$
 adalah **derivatif kovarian spinor** dalam basis orthonormal dan
 
 $$
-\boxed{\Gamma_c = -\frac{1}{8} \gamma_{abc}\left[\gamma^{a},\gamma^{b}\right]} \tag{fock\_ivavenko\_sign-2}
+\boxed{\Gamma_c = -\frac{1}{8} \gamma_{abc}\left[\gamma^{a},\gamma^{b}\right]}
 $$
-
 adalah koefisien yang disebut sebagai **koefisien Fock Ivanenko**
-------------------------------------------------------------------------
 
 ## 2. Matriks $4 \times 4$ Eksplisit dalam Representasi Dirac
 

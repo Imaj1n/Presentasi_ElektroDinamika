@@ -6,24 +6,27 @@
 <script src="main_files/libs/quarto-html/tippy.umd.min.js"></script>
 <link href="main_files/libs/quarto-html/tippy.css" rel="stylesheet">
 <link href="main_files/libs/quarto-html/light-border.css" rel="stylesheet">
-<link href="main_files/libs/quarto-html/quarto-syntax-highlighting-7f8f88aac4f3542376d5c11b86a4c14d.css" rel="stylesheet" id="quarto-text-highlighting-styles"><meta charset="utf-8">
-  <meta name="generator" content="quarto-1.9.37">
+<link href="main_files/libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles"><meta charset="utf-8">
+  <meta name="generator" content="quarto-1.11.9">
 
   <meta name="author" content="Kuliah Elektrodinamika Pascasarjana">
   <title>Transformasi Medan Elektromagnetik</title>
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, minimal-ui">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="stylesheet" href="main_files/libs/revealjs/dist/reset.css">
   <link rel="stylesheet" href="main_files/libs/revealjs/dist/reveal.css">
   <style>
     /* Default styles provided by pandoc.
     ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
     */
-    code{white-space: pre-wrap;}
     span.smallcaps{font-variant: small-caps;}
-    div.columns{display: flex; gap: min(4vw, 1.5em);}
-    div.column{flex: auto; overflow-x: auto;}
+    div.columns{display: flex; gap: 1.5em;}
+    div.column{flex: auto;}
+    @media screen {
+    div.columns{gap: min(4vw, 1.5em);}
+    div.column{overflow-x: auto;}
+    }
     div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
     ul.task-list{list-style: none;}
     ul.task-list li input[type="checkbox"] {
@@ -32,7 +35,7 @@
       vertical-align: middle;
     }
   </style>
-  <link rel="stylesheet" href="main_files/libs/revealjs/dist/theme/quarto-97ddeeafa123584f7473b78c4303955c.css">
+  <link rel="stylesheet" href="main_files/libs/revealjs/dist/theme/quarto-cf654ac9a664dc7a27bfc4448a225b45.css">
   <link href="main_files/libs/revealjs/plugin/quarto-line-highlight/line-highlight.css" rel="stylesheet">
   <link href="main_files/libs/revealjs/plugin/reveal-menu/menu.css" rel="stylesheet">
   <link href="main_files/libs/revealjs/plugin/reveal-menu/quarto-menu.css" rel="stylesheet">
@@ -138,7 +141,7 @@
 <div class="quarto-title-authors">
 <div class="quarto-title-author">
 <div class="quarto-title-author-name">
-Kuliah Elektrodinamika Pascasarjana 
+Kuliah Elektrodinamika Pascasarjana
 </div>
 </div>
 </div>
@@ -244,6 +247,66 @@ x' &amp;= \gamma(x - \beta ct), &amp; z' &amp;= z
 \end{pmatrix}\]</span></p>
 </div>
 </div></div>
+</section>
+<section id="grup-lorentz-so13-transformasi-infinitesimal" class="slide level2 center">
+<h2>2. Grup Lorentz <span class="math inline">\(SO(1,3)\)</span> &amp; Transformasi Infinitesimal</h2>
+<p>Matriks transformasi Lorentz <span class="math inline">\(\Lambda\)</span> mempertahankan interval <span class="math inline">\(c^2\tau^2 = \eta_{ab}x^ax^b\)</span> (<span class="math inline">\(\eta = \operatorname{diag}(+1,-1,-1,-1)\)</span>), sehingga memenuhi syarat pseudo-ortogonalitas <span class="math inline">\(\Lambda^{\mathrm{T}}\eta\Lambda = \eta\)</span> (<span class="math inline">\(\eta_{ab}\Lambda^a{}_c\Lambda^b{}_d = \eta_{cd}\)</span>):</p>
+<div class="columns">
+<div class="column" style="width:48%;">
+<div class="fragment">
+<p><strong>Subgrup <span class="math inline">\(SO^+(1,3)\)</span> (<em>Proper Orthochronous</em>):</strong></p>
+<ul>
+<li>Membatasi <span class="math inline">\(\det\Lambda = +1\)</span> (menyingkirkan paritas) dan <span class="math inline">\(\Lambda^0{}_0 \ge 1\)</span> (menjaga arah waktu).</li>
+<li>Memiliki <span class="math inline">\(4(4-1)/2 = 6\)</span> parameter bebas (<span class="math inline">\(3\)</span> sudut rotasi + <span class="math inline">\(3\)</span> <em>boost</em>), serta isomorfisme lokal <span class="math inline">\(2:1\)</span> dengan <span class="math inline">\(SL(2,\mathbb{C})\)</span>.</li>
+</ul>
+</div>
+</div><div class="column" style="width:52%;">
+<div class="fragment">
+<p><strong>Ekspansi Infinitesimal (<span class="math inline">\(\Lambda^a{}_b = \delta^a{}_b + \delta\varepsilon^a{}_b\)</span>):</strong></p>
+<ul>
+<li>Syarat pseudo-ortogonalitas pada orde <span class="math inline">\(\mathcal{O}(\delta\varepsilon)\)</span> menuntut sifat <strong>antisimetrik</strong>:</li>
+</ul>
+<p><span class="math display">\[\delta\varepsilon_{cd} = -\delta\varepsilon_{dc}\]</span></p>
+<ul>
+<li>Dalam representasi operator umum <span class="math inline">\(\hat{S}(\Lambda)\)</span>:</li>
+</ul>
+<p><span class="math display">\[\hat{S}(\Lambda) = \exp\!\left(\mathrm i\delta\varepsilon^{ab}\Sigma_{ab}\right) \cong \mathbb{I} + \mathrm i\delta\varepsilon_{ab}\Sigma^{ab}\]</span></p>
+</div>
+</div></div>
+<div class="fragment">
+<div class="box-blue">
+<p><strong>Kaitan Generator Kovarian <span class="math inline">\(\Sigma^{ab} = -\Sigma^{ba}\)</span> dengan Generator <span class="math inline">\(3\)</span>-Vektor:</strong></p>
+<p><span class="math display">\[J^i = -\epsilon^{ijk}\Sigma^{jk}, \qquad K^i = -2\Sigma^{0i} \qquad \Longleftrightarrow \qquad \Sigma^{jk} = -\frac{1}{2}\epsilon^{ijk}J^i, \quad \Sigma^{0i} = -\frac{1}{2}K^i\]</span></p>
+</div>
+</div>
+</section>
+<section id="generator-rotasi-ji-boost-ki-aljabar-mathfrakso13" class="slide level2 center">
+<h2>2. Generator Rotasi (<span class="math inline">\(J^i\)</span>), <em>Boost</em> (<span class="math inline">\(K^i\)</span>), &amp; Aljabar <span class="math inline">\(\mathfrak{so}(1,3)\)</span></h2>
+<div class="columns">
+<div class="column" style="width:50%;">
+<div class="fragment">
+<p><strong>Generator Rotasi (<span class="math inline">\(4 \times 4\)</span>, Hermitian <span class="math inline">\(J^{i\dagger} = J^i\)</span>):</strong></p>
+<p>Dari <span class="math inline">\(R_i(\theta) = \exp(-\mathrm i\theta J^i)\)</span> dan <span class="math inline">\(J^i = \mathrm i\left.\frac{\mathrm dR_i(\theta)}{\mathrm d\theta}\right|_{\theta=0}\)</span>:</p>
+<div class="small-math">
+<p><span class="math display">\[J^1 = \begin{pmatrix} 0 &amp; 0 &amp; 0 &amp; 0 \\ 0 &amp; 0 &amp; 0 &amp; 0 \\ 0 &amp; 0 &amp; 0 &amp; -\mathrm i \\ 0 &amp; 0 &amp; \mathrm i &amp; 0 \end{pmatrix}, \; J^2 = \begin{pmatrix} 0 &amp; 0 &amp; 0 &amp; 0 \\ 0 &amp; 0 &amp; 0 &amp; \mathrm i \\ 0 &amp; 0 &amp; 0 &amp; 0 \\ 0 &amp; -\mathrm i &amp; 0 &amp; 0 \end{pmatrix}, \; J^3 = \begin{pmatrix} 0 &amp; 0 &amp; 0 &amp; 0 \\ 0 &amp; 0 &amp; -\mathrm i &amp; 0 \\ 0 &amp; \mathrm i &amp; 0 &amp; 0 \\ 0 &amp; 0 &amp; 0 &amp; 0 \end{pmatrix}\]</span></p>
+</div>
+</div>
+</div><div class="column" style="width:50%;">
+<div class="fragment">
+<p><strong>Generator <em>Boost</em> (<span class="math inline">\(4 \times 4\)</span>, anti-Hermitian <span class="math inline">\(K^{i\dagger} = -K^i\)</span>):</strong></p>
+<p>Dengan <em>rapidity</em> <span class="math inline">\(\zeta = \tanh^{-1}\beta\)</span> (<span class="math inline">\(\exp(\mathrm i\boldsymbol{\zeta}\cdot\mathbf{K})\)</span>) dan <span class="math inline">\(K^i = -\mathrm i\left.\frac{\mathrm d\Lambda_i(\zeta)}{\mathrm d\zeta}\right|_{\zeta=0}\)</span>:</p>
+<div class="small-math">
+<p><span class="math display">\[K^1 = \begin{pmatrix} 0 &amp; \mathrm i &amp; 0 &amp; 0 \\ \mathrm i &amp; 0 &amp; 0 &amp; 0 \\ 0 &amp; 0 &amp; 0 &amp; 0 \\ 0 &amp; 0 &amp; 0 &amp; 0 \end{pmatrix}, \; K^2 = \begin{pmatrix} 0 &amp; 0 &amp; \mathrm i &amp; 0 \\ 0 &amp; 0 &amp; 0 &amp; 0 \\ \mathrm i &amp; 0 &amp; 0 &amp; 0 \\ 0 &amp; 0 &amp; 0 &amp; 0 \end{pmatrix}, \; K^3 = \begin{pmatrix} 0 &amp; 0 &amp; 0 &amp; \mathrm i \\ 0 &amp; 0 &amp; 0 &amp; 0 \\ 0 &amp; 0 &amp; 0 &amp; 0 \\ \mathrm i &amp; 0 &amp; 0 &amp; 0 \end{pmatrix}\]</span></p>
+</div>
+</div>
+</div></div>
+<div class="fragment">
+<div class="box-green">
+<p><strong>Aljabar Lie Lorentz <span class="math inline">\(\mathfrak{so}(1,3)\)</span> Universal</strong> (berlaku untuk representasi vektor maupun bispinor Dirac):</p>
+<p><span class="math display">\[[J^i, J^j] = \mathrm i\epsilon^{ijk} J^k, \qquad [J^i, K^j] = \mathrm i\epsilon^{ijk} K^k, \qquad [K^i, K^j] = -\mathrm i\epsilon^{ijk} J^k\]</span></p>
+<p>Melalui <span class="math inline">\(J^{(\pm)}_i := \frac{1}{2}(J^i \pm \mathrm iK^i)\)</span>, aljabar terurai menjadi <span class="math inline">\(SU(2)\oplus SU(2)\)</span> yang mengklasifikasikan representasi <span class="math inline">\((j_1,j_2)\)</span> — termasuk spinor Dirac <span class="math inline">\((\frac{1}{2},0)\oplus(0,\frac{1}{2})\)</span>.</p>
+</div>
+</div>
 </section>
 <section id="geometri-ruang-waktu-minkowski-metrik-g_alphabeta" class="slide level2 center">
 <h2>3. Geometri Ruang-Waktu Minkowski &amp; Metrik <span class="math inline">\(g_{\alpha\beta}\)</span></h2>
@@ -788,37 +851,37 @@ B_3 &amp;= \gamma \beta E'_2 = \beta E_2
 </div>
 <div class="fragment">
 <p>dengan matriks Pauli eksplisit:</p>
-<p><span class="math display">\[\sigma^1 = \begin{pmatrix} 0 &amp; 1 \\ 1 &amp; 0 \end{pmatrix}, \qquad \sigma^2 = \begin{pmatrix} 0 &amp; -i \\ i &amp; 0 \end{pmatrix}, \qquad \sigma^3 = \begin{pmatrix} 1 &amp; 0 \\ 0 &amp; -1 \end{pmatrix}\]</span></p>
+<p><span class="math display">\[\sigma^1 = \begin{pmatrix} 0 &amp; 1 \\ 1 &amp; 0 \end{pmatrix}, \qquad \sigma^2 = \begin{pmatrix} 0 &amp; -\mathrm i \\ \mathrm i &amp; 0 \end{pmatrix}, \qquad \sigma^3 = \begin{pmatrix} 1 &amp; 0 \\ 0 &amp; -1 \end{pmatrix}\]</span></p>
 </div>
 <div class="fragment">
 <div class="box-blue">
-<p>Dengan konvensi normalisasi <span class="math inline">\(\Sigma^{ab} = \frac{i}{4}[\gamma^a, \gamma^b]\)</span> untuk parameterisasi <span class="math inline">\(\exp(-i\theta_i J^i - i\zeta_i K^i)\)</span>, diperoleh enam generator eksplisit: tiga generator rotasi <span class="math inline">\(J^i = \frac{1}{2}\epsilon^{ijk}\Sigma^{jk}\)</span> dan tiga generator <em>boost</em> <span class="math inline">\(K^i = \Sigma^{0i}\)</span>.</p>
+<p>Dengan konvensi normalisasi <span class="math inline">\(\Sigma^{ab} = -\frac{\mathrm i}{8}[\gamma^a, \gamma^b]\)</span> untuk parameterisasi <span class="math inline">\(\exp(-\mathrm i\boldsymbol{\theta}\cdot\mathbf{J} + \mathrm i\boldsymbol{\zeta}\cdot\mathbf{K})\)</span>, diperoleh enam generator eksplisit: tiga generator rotasi <span class="math inline">\(J^i = -\epsilon^{ijk}\Sigma^{jk}\)</span> dan tiga generator <em>boost</em> <span class="math inline">\(K^i = -2\Sigma^{0i}\)</span>.</p>
 </div>
 </div>
 </section>
 <section id="matriks-4-times-4-eksplisit-23-generator-rotasi-ji" class="slide level2 center">
 <h2>16. Matriks <span class="math inline">\(4 \times 4\)</span> Eksplisit (2/3): Generator Rotasi (<span class="math inline">\(J^i\)</span>)</h2>
-<p>Generator rotasi spasial <span class="math inline">\(J^i = \frac{1}{2}\epsilon^{ijk}\Sigma^{jk}\)</span> (operator spin fisis <span class="math inline">\(\mathbf{S}_{\text{phys}} = \hbar \mathbf{J}\)</span>):</p>
+<p>Generator rotasi spasial <span class="math inline">\(J^i = -\epsilon^{ijk}\Sigma^{jk}\)</span> (operator spin fisis <span class="math inline">\(\mathbf{S}_{\text{phys}} = \hbar \mathbf{J}\)</span>):</p>
 <div class="fragment">
-<p><span class="math display">\[\Sigma^{jk} = \frac{i}{4}[\gamma^j, \gamma^k] = \frac{i}{4}\begin{pmatrix} -[\sigma^j, \sigma^k] &amp; 0 \\ 0 &amp; -[\sigma^j, \sigma^k] \end{pmatrix} = \frac{1}{2}\epsilon^{jkl}\begin{pmatrix} \sigma^l &amp; 0 \\ 0 &amp; \sigma^l \end{pmatrix} \implies J^i = \frac{1}{2}\begin{pmatrix} \sigma^i &amp; 0 \\ 0 &amp; \sigma^i \end{pmatrix}\]</span></p>
+<p><span class="math display">\[\Sigma^{jk} = -\frac{\mathrm i}{8}[\gamma^j, \gamma^k] = -\frac{\mathrm i}{8}\begin{pmatrix} -[\sigma^j, \sigma^k] &amp; 0 \\ 0 &amp; -[\sigma^j, \sigma^k] \end{pmatrix} = -\frac{1}{4}\epsilon^{jkl}\begin{pmatrix} \sigma^l &amp; 0 \\ 0 &amp; \sigma^l \end{pmatrix} \implies J^i = \frac{1}{2}\begin{pmatrix} \sigma^i &amp; 0 \\ 0 &amp; \sigma^i \end{pmatrix}\]</span></p>
 </div>
 <div class="fragment">
 <p>Secara eksplisit (<span class="math inline">\(\epsilon^{ijk}\epsilon^{jkl} = 2\delta^i_l\)</span>):</p>
 <div class="small-math">
-<p><span class="math display">\[J^1 = \frac{1}{2}\begin{pmatrix} 0 &amp; 1 &amp; 0 &amp; 0 \\ 1 &amp; 0 &amp; 0 &amp; 0 \\ 0 &amp; 0 &amp; 0 &amp; 1 \\ 0 &amp; 0 &amp; 1 &amp; 0 \end{pmatrix}, \qquad J^2 = \frac{1}{2}\begin{pmatrix} 0 &amp; -i &amp; 0 &amp; 0 \\ i &amp; 0 &amp; 0 &amp; 0 \\ 0 &amp; 0 &amp; 0 &amp; -i \\ 0 &amp; 0 &amp; i &amp; 0 \end{pmatrix}, \qquad J^3 = \frac{1}{2}\begin{pmatrix} 1 &amp; 0 &amp; 0 &amp; 0 \\ 0 &amp; -1 &amp; 0 &amp; 0 \\ 0 &amp; 0 &amp; 1 &amp; 0 \\ 0 &amp; 0 &amp; 0 &amp; -1 \end{pmatrix}\]</span></p>
+<p><span class="math display">\[J^1 = \frac{1}{2}\begin{pmatrix} 0 &amp; 1 &amp; 0 &amp; 0 \\ 1 &amp; 0 &amp; 0 &amp; 0 \\ 0 &amp; 0 &amp; 0 &amp; 1 \\ 0 &amp; 0 &amp; 1 &amp; 0 \end{pmatrix}, \qquad J^2 = \frac{1}{2}\begin{pmatrix} 0 &amp; -\mathrm i &amp; 0 &amp; 0 \\ \mathrm i &amp; 0 &amp; 0 &amp; 0 \\ 0 &amp; 0 &amp; 0 &amp; -\mathrm i \\ 0 &amp; 0 &amp; \mathrm i &amp; 0 \end{pmatrix}, \qquad J^3 = \frac{1}{2}\begin{pmatrix} 1 &amp; 0 &amp; 0 &amp; 0 \\ 0 &amp; -1 &amp; 0 &amp; 0 \\ 0 &amp; 0 &amp; 1 &amp; 0 \\ 0 &amp; 0 &amp; 0 &amp; -1 \end{pmatrix}\]</span></p>
 </div>
 </div>
 </section>
 <section id="matriks-4-times-4-eksplisit-33-generator-boost-ki" class="slide level2 center">
 <h2>16. Matriks <span class="math inline">\(4 \times 4\)</span> Eksplisit (3/3): Generator <em>Boost</em> (<span class="math inline">\(K^i\)</span>)</h2>
-<p>Generator <em>boost</em> Lorentz <span class="math inline">\(K^i = \Sigma^{0i}\)</span> (diparameterisasi oleh <em>rapidity</em> <span class="math inline">\(\zeta = \operatorname{arctanh}(v/c)\)</span> melalui <span class="math inline">\(\exp(-i\boldsymbol{\zeta}\cdot\mathbf{K})\)</span>):</p>
+<p>Generator <em>boost</em> Lorentz <span class="math inline">\(K^i = -2\Sigma^{0i}\)</span> (diparameterisasi oleh <em>rapidity</em> <span class="math inline">\(\zeta = \operatorname{arctanh}(v/c)\)</span> melalui <span class="math inline">\(\exp(\mathrm i\boldsymbol{\zeta}\cdot\mathbf{K})\)</span>):</p>
 <div class="fragment">
-<p><span class="math display">\[K^i = \frac{i}{4}[\gamma^0, \gamma^i] = \frac{i}{4}\left[ \begin{pmatrix} I_2 &amp; 0 \\ 0 &amp; -I_2 \end{pmatrix}, \begin{pmatrix} 0 &amp; \sigma^i \\ -\sigma^i &amp; 0 \end{pmatrix} \right] = \frac{i}{2}\begin{pmatrix} 0 &amp; \sigma^i \\ \sigma^i &amp; 0 \end{pmatrix}\]</span></p>
+<p><span class="math display">\[K^i = -2\Sigma^{0i} = \frac{\mathrm i}{4}[\gamma^0, \gamma^i] = \frac{\mathrm i}{4}\left[ \begin{pmatrix} I_2 &amp; 0 \\ 0 &amp; -I_2 \end{pmatrix}, \begin{pmatrix} 0 &amp; \sigma^i \\ -\sigma^i &amp; 0 \end{pmatrix} \right] = \frac{\mathrm i}{2}\begin{pmatrix} 0 &amp; \sigma^i \\ \sigma^i &amp; 0 \end{pmatrix}\]</span></p>
 </div>
 <div class="fragment">
 <p>Secara eksplisit:</p>
 <div class="small-math">
-<p><span class="math display">\[K^1 = \frac{i}{2}\begin{pmatrix} 0 &amp; 0 &amp; 0 &amp; 1 \\ 0 &amp; 0 &amp; 1 &amp; 0 \\ 0 &amp; 1 &amp; 0 &amp; 0 \\ 1 &amp; 0 &amp; 0 &amp; 0 \end{pmatrix}, \qquad K^2 = \frac{i}{2}\begin{pmatrix} 0 &amp; 0 &amp; 0 &amp; -i \\ 0 &amp; 0 &amp; i &amp; 0 \\ 0 &amp; -i &amp; 0 &amp; 0 \\ i &amp; 0 &amp; 0 &amp; 0 \end{pmatrix}, \qquad K^3 = \frac{i}{2}\begin{pmatrix} 0 &amp; 0 &amp; 1 &amp; 0 \\ 0 &amp; 0 &amp; 0 &amp; -1 \\ 1 &amp; 0 &amp; 0 &amp; 0 \\ 0 &amp; -1 &amp; 0 &amp; 0 \end{pmatrix}\]</span></p>
+<p><span class="math display">\[K^1 = \frac{\mathrm i}{2}\begin{pmatrix} 0 &amp; 0 &amp; 0 &amp; 1 \\ 0 &amp; 0 &amp; 1 &amp; 0 \\ 0 &amp; 1 &amp; 0 &amp; 0 \\ 1 &amp; 0 &amp; 0 &amp; 0 \end{pmatrix}, \qquad K^2 = \frac{\mathrm i}{2}\begin{pmatrix} 0 &amp; 0 &amp; 0 &amp; -\mathrm i \\ 0 &amp; 0 &amp; \mathrm i &amp; 0 \\ 0 &amp; -\mathrm i &amp; 0 &amp; 0 \\ \mathrm i &amp; 0 &amp; 0 &amp; 0 \end{pmatrix}, \qquad K^3 = \frac{\mathrm i}{2}\begin{pmatrix} 0 &amp; 0 &amp; 1 &amp; 0 \\ 0 &amp; 0 &amp; 0 &amp; -1 \\ 1 &amp; 0 &amp; 0 &amp; 0 \\ 0 &amp; -1 &amp; 0 &amp; 0 \end{pmatrix}\]</span></p>
 </div>
 </div>
 <div class="fragment">
@@ -829,15 +892,15 @@ B_3 &amp;= \gamma \beta E'_2 = \beta E_2
 </section>
 <section id="verifikasi-relasi-komutasi-aljabar-lorentz" class="slide level2 center">
 <h2>17. Verifikasi Relasi Komutasi Aljabar Lorentz</h2>
-<p>Mengekspansi <span class="math inline">\([\Sigma^{ab}, \Sigma^{cd}] = \frac{i}{4}[\Sigma^{ab}, \gamma^c\gamma^d - \gamma^d\gamma^c]\)</span> dengan <span class="math inline">\([\Sigma^{ab}, \gamma^c] = i(\eta^{bc}\gamma^a - \eta^{ac}\gamma^b)\)</span> memverifikasi aljabar Lie <span class="math inline">\(\mathfrak{so}(1,3)\)</span> kovarian:</p>
-<p><span class="math display">\[[\Sigma^{ab}, \Sigma^{cd}] = i\left(\eta^{bc}\Sigma^{ad} - \eta^{ac}\Sigma^{bd} - \eta^{bd}\Sigma^{ac} + \eta^{ad}\Sigma^{bc}\right)\]</span></p>
+<p>Mengekspansi <span class="math inline">\([\Sigma^{ab}, \Sigma^{cd}] = -\frac{\mathrm i}{8}[\Sigma^{ab}, \gamma^c\gamma^d - \gamma^d\gamma^c]\)</span> dengan <span class="math inline">\([\Sigma^{ab}, \gamma^c] = -\frac{\mathrm i}{2}(\eta^{bc}\gamma^a - \eta^{ac}\gamma^b)\)</span> memverifikasi aljabar Lie <span class="math inline">\(\mathfrak{so}(1,3)\)</span> kovarian:</p>
+<p><span class="math display">\[[\Sigma^{ab}, \Sigma^{cd}] = \frac{\mathrm i}{2}\left(\eta^{ac}\Sigma^{bd} - \eta^{ad}\Sigma^{bc} - \eta^{bc}\Sigma^{ad} + \eta^{bd}\Sigma^{ac}\right)\]</span></p>
 <div class="fragment">
-<p>Verifikasi langsung ketiga kurung <span class="math inline">\(3\)</span>-vektor dari matriks blok <span class="math inline">\(2\times 2\)</span> menggunakan <span class="math inline">\([\sigma^i, \sigma^j] = 2i\epsilon^{ijk}\sigma^k\)</span>:</p>
+<p>Verifikasi langsung ketiga kurung <span class="math inline">\(3\)</span>-vektor dari matriks blok <span class="math inline">\(2\times 2\)</span> menggunakan <span class="math inline">\([\sigma^i, \sigma^j] = 2\mathrm i\epsilon^{ijk}\sigma^k\)</span>:</p>
 <div class="small-math">
 <ol type="1">
-<li><strong>Rotasi–Rotasi:</strong> <span class="math display">\[[J^i, J^j] = \frac{1}{4}\begin{pmatrix} [\sigma^i, \sigma^j] &amp; 0 \\ 0 &amp; [\sigma^i, \sigma^j] \end{pmatrix} = \frac{1}{4}\left(2i\epsilon^{ijk}\right)\begin{pmatrix} \sigma^k &amp; 0 \\ 0 &amp; \sigma^k \end{pmatrix} = i\epsilon^{ijk} J^k\]</span></li>
-<li><strong>Rotasi–<em>Boost</em>:</strong> <span class="math display">\[[J^i, K^j] = \frac{i}{4}\begin{pmatrix} 0 &amp; [\sigma^i, \sigma^j] \\ [\sigma^i, \sigma^j] &amp; 0 \end{pmatrix} = \frac{i}{4}\left(2i\epsilon^{ijk}\right)\begin{pmatrix} 0 &amp; \sigma^k \\ \sigma^k &amp; 0 \end{pmatrix} = i\epsilon^{ijk} K^k\]</span></li>
-<li><strong><em>Boost</em>–<em>Boost</em>:</strong> <span class="math display">\[[K^i, K^j] = -\frac{1}{4}\begin{pmatrix} [\sigma^i, \sigma^j] &amp; 0 \\ 0 &amp; [\sigma^i, \sigma^j] \end{pmatrix} = -\frac{1}{4}\left(2i\epsilon^{ijk}\right)\begin{pmatrix} \sigma^k &amp; 0 \\ 0 &amp; \sigma^k \end{pmatrix} = -i\epsilon^{ijk} J^k\]</span></li>
+<li><strong>Rotasi–Rotasi:</strong> <span class="math display">\[[J^i, J^j] = \frac{1}{4}\begin{pmatrix} [\sigma^i, \sigma^j] &amp; 0 \\ 0 &amp; [\sigma^i, \sigma^j] \end{pmatrix} = \frac{1}{4}\left(2\mathrm i\epsilon^{ijk}\right)\begin{pmatrix} \sigma^k &amp; 0 \\ 0 &amp; \sigma^k \end{pmatrix} = \mathrm i\epsilon^{ijk} J^k\]</span></li>
+<li><strong>Rotasi–<em>Boost</em>:</strong> <span class="math display">\[[J^i, K^j] = \frac{\mathrm i}{4}\begin{pmatrix} 0 &amp; [\sigma^i, \sigma^j] \\ [\sigma^i, \sigma^j] &amp; 0 \end{pmatrix} = \frac{\mathrm i}{4}\left(2\mathrm i\epsilon^{ijk}\right)\begin{pmatrix} 0 &amp; \sigma^k \\ \sigma^k &amp; 0 \end{pmatrix} = \mathrm i\epsilon^{ijk} K^k\]</span></li>
+<li><strong><em>Boost</em>–<em>Boost</em>:</strong> <span class="math display">\[[K^i, K^j] = -\frac{1}{4}\begin{pmatrix} [\sigma^i, \sigma^j] &amp; 0 \\ 0 &amp; [\sigma^i, \sigma^j] \end{pmatrix} = -\frac{1}{4}\left(2\mathrm i\epsilon^{ijk}\right)\begin{pmatrix} \sigma^k &amp; 0 \\ 0 &amp; \sigma^k \end{pmatrix} = -\mathrm i\epsilon^{ijk} J^k\]</span></li>
 </ol>
 </div>
 </div>
@@ -850,7 +913,7 @@ B_3 &amp;= \gamma \beta E'_2 = \beta E_2
 <div class="column" style="width:50%;">
 <div class="fragment">
 <div class="box-blue">
-<p><strong>Tahap 1 — <span class="math inline">\(U_A^{(2)} \otimes U_{BC}^{(4)} \in SU(2) \otimes SU(4)\)</span>:</strong></p>
+<p><strong>Tahap 1 —</strong> <span class="math inline">\(U_A^{(2)} \otimes U_{BC}^{(4)} \in SU(2) \otimes SU(4)\)</span>:</p>
 <ul>
 <li><span class="math inline">\(U_A^{(2)} \in SU(2)\)</span> merotasi qubit <span class="math inline">\(A\)</span> secara lokal.</li>
 <li><span class="math inline">\(U_{BC}^{(4)} \in SU(4)\)</span> menginteraksikan dan mengentangle pasangan qubit <span class="math inline">\(B\)</span>–<span class="math inline">\(C\)</span>.</li>
@@ -860,7 +923,7 @@ B_3 &amp;= \gamma \beta E'_2 = \beta E_2
 </div><div class="column" style="width:50%;">
 <div class="fragment">
 <div class="box-green">
-<p><strong>Tahap 2 — <span class="math inline">\(U_{AB}^{(4)} \otimes U_C^{(2)} \in SU(4) \otimes SU(2)\)</span>:</strong></p>
+<p><strong>Tahap 2 —</strong> <span class="math inline">\(U_{AB}^{(4)} \otimes U_C^{(2)} \in SU(4) \otimes SU(2)\)</span>:</p>
 <ul>
 <li><span class="math inline">\(U_{AB}^{(4)} \in SU(4)\)</span> menyalurkan keterbelitan ke qubit <span class="math inline">\(A\)</span>–<span class="math inline">\(B\)</span> (membentuk korelasi tripartit).</li>
 <li><span class="math inline">\(U_C^{(2)} \in SU(2)\)</span> melakukan rotasi lokal akhir pada qubit <span class="math inline">\(C\)</span>.</li>
@@ -870,7 +933,7 @@ B_3 &amp;= \gamma \beta E'_2 = \beta E_2
 </div></div>
 <div class="fragment">
 <div class="box-amber">
-<p><strong>Keunggulan Skema:</strong> Dengan memilih parameter rotasi lokal <span class="math inline">\(SU(2)\)</span> dan parameter interaksi <span class="math inline">\(SU(4)\)</span>, skema produk ini mampu membangkitkan <strong>keadaan separabel, biseparabel (bipartit), hingga tripartit penuh (<span class="math inline">\(|\text{GHZ}\rangle\)</span> dan <span class="math inline">\(|W\rangle\)</span>)</strong>.</p>
+<p><strong>Keunggulan Skema:</strong> Dengan memilih parameter rotasi lokal <span class="math inline">\(SU(2)\)</span> dan parameter interaksi <span class="math inline">\(SU(4)\)</span>, skema produk ini mampu membangkitkan <strong>keadaan separabel, biseparabel (bipartit), hingga tripartit penuh (</strong><span class="math inline">\(|\text{GHZ}\rangle\)</span> dan <span class="math inline">\(|W\rangle\)</span>).</p>
 </div>
 </div>
 </section>
@@ -880,33 +943,33 @@ B_3 &amp;= \gamma \beta E'_2 = \beta E_2
 <div class="column" style="width:50%;">
 <div class="fragment">
 <div class="box-blue">
-<p><strong>1. Deteksi Kelas via Entropi von Neumann (<span class="math inline">\(S(\rho_k)\)</span>):</strong></p>
+<p><strong>1. Deteksi Kelas via Entropi von Neumann (</strong><span class="math inline">\(S(\rho_k)\)</span>):</p>
 <p>Dari matriks densitas tereduksi 1-qubit <span class="math inline">\(\rho_k = \operatorname{Tr}_{ij}(|\psi\rangle\langle\psi|)\)</span>:</p>
 <p><span class="math display">\[S(\rho_k) = -\operatorname{Tr}(\rho_k \log_2 \rho_k) \in [0, 1], \quad k \in \{A, B, C\}\]</span></p>
 <ul>
-<li><strong>Separabel (<span class="math inline">\(A|B|C\)</span>):</strong> <span class="math inline">\(S(\rho_A) = S(\rho_B) = S(\rho_C) = 0\)</span>.</li>
-<li><strong>Bipartit (mis. <span class="math inline">\(A|BC\)</span>):</strong> tepat satu <span class="math inline">\(S(\rho_k) = 0\)</span>, dua lainnya <span class="math inline">\(&gt; 0\)</span>.</li>
-<li><strong>Tripartit (<span class="math inline">\(ABC\)</span>):</strong> <span class="math inline">\(S(\rho_A), S(\rho_B), S(\rho_C) &gt; 0\)</span>.</li>
+<li><strong>Separabel (</strong><span class="math inline">\(A|B|C\)</span>): <span class="math inline">\(S(\rho_A) = S(\rho_B) = S(\rho_C) = 0\)</span>.</li>
+<li><strong>Bipartit (mis.</strong> <span class="math inline">\(A|BC\)</span>): tepat satu <span class="math inline">\(S(\rho_k) = 0\)</span>, dua lainnya <span class="math inline">\(&gt; 0\)</span>.</li>
+<li><strong>Tripartit (</strong><span class="math inline">\(ABC\)</span>): <span class="math inline">\(S(\rho_A), S(\rho_B), S(\rho_C) &gt; 0\)</span>.</li>
 </ul>
 </div>
 </div>
 </div><div class="column" style="width:50%;">
 <div class="fragment">
 <div class="box-green">
-<p><strong>2. Konkurensi &amp; <em>3-Tangle</em> (<span class="math inline">\(\tau_3\)</span>) untuk GHZ vs.&nbsp;W:</strong></p>
+<p><strong>2. Konkurensi &amp; <em>3-Tangle</em> (</strong><span class="math inline">\(\tau_3\)</span>) untuk GHZ vs.&nbsp;W:</p>
 <p>Dari <span class="math inline">\(\rho_{AB} = \operatorname{Tr}_C|\psi\rangle\langle\psi|\)</span> dan <span class="math inline">\(\tilde{\rho}_{AB} = (\sigma_y\otimes\sigma_y)\rho_{AB}^*(\sigma_y\otimes\sigma_y)\)</span>:</p>
 <p><span class="math display">\[C_{AB} = \max\{0, \lambda_1 - \lambda_2 - \lambda_3 - \lambda_4\}, \quad C_{A(BC)} = \sqrt{2(1 - \operatorname{Tr}\,\rho_A^2)}\]</span></p>
-<p>Konkurensi dimasukkan ke <strong><em>3-Tangle</em> (CKW)</strong> untuk menguji keterbelitan tripartit sejati:</p>
+<p>Konkurensi dimasukkan ke <strong><em>3-Tangle</em></strong> <strong>(CKW)</strong> untuk menguji keterbelitan tripartit sejati:</p>
 <p><span class="math display">\[\tau_3 = C_{A(BC)}^2 - C_{AB}^2 - C_{AC}^2 \ge 0\]</span></p>
 </div>
 </div>
 </div></div>
 <div class="fragment">
 <div class="box-amber">
-<p><strong>Klasifikasi Akhir Keadaan Tripartit (<span class="math inline">\(S(\rho_k) &gt; 0\)</span>):</strong></p>
+<p><strong>Klasifikasi Akhir Keadaan Tripartit (</strong><span class="math inline">\(S(\rho_k) &gt; 0\)</span>):</p>
 <ul>
-<li><strong>Kelas <span class="math inline">\(|\text{GHZ}\rangle\)</span>:</strong> <span class="math inline">\(\boldsymbol{\tau_3 &gt; 0}\)</span> (maksimal <span class="math inline">\(\tau_3 = 1\)</span> dengan <span class="math inline">\(C_{AB} = C_{AC} = 0\)</span>).</li>
-<li><strong>Kelas <span class="math inline">\(|W\rangle\)</span>:</strong> <span class="math inline">\(\boldsymbol{\tau_3 = 0}\)</span> namun konkurensi berpasangan tak-nol (<span class="math inline">\(C_{AB} = C_{AC} = \frac{2}{3}\)</span>).</li>
+<li><strong>Kelas</strong> <span class="math inline">\(|\text{GHZ}\rangle\)</span>: <span class="math inline">\(\boldsymbol{\tau_3 &gt; 0}\)</span> (maksimal <span class="math inline">\(\tau_3 = 1\)</span> dengan <span class="math inline">\(C_{AB} = C_{AC} = 0\)</span>).</li>
+<li><strong>Kelas</strong> <span class="math inline">\(|W\rangle\)</span>: <span class="math inline">\(\boldsymbol{\tau_3 = 0}\)</span> namun konkurensi berpasangan tak-nol (<span class="math inline">\(C_{AB} = C_{AC} = \frac{2}{3}\)</span>).</li>
 </ul>
 </div>
 </div>
@@ -948,7 +1011,7 @@ B_3 &amp;= \gamma \beta E'_2 = \beta E_2
 'autoAnimateDuration': 1,
 'autoAnimateUnmatched': true,
 'jumpToSlide': true,
-'menu': {"side":"left","useTextContentForMissingTitles":true,"markers":false,"loadIcons":false,"custom":[{"title":"Tools","icon":"<i class=\"fas fa-gear\"></i>","content":"<ul class=\"slide-menu-items\">\n<li class=\"slide-tool-item active\" data-item=\"0\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.fullscreen(event)\"><kbd>f</kbd> Fullscreen</a></li>\n<li class=\"slide-tool-item\" data-item=\"1\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.speakerMode(event)\"><kbd>s</kbd> Speaker View</a></li>\n<li class=\"slide-tool-item\" data-item=\"2\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.overview(event)\"><kbd>o</kbd> Slide Overview</a></li>\n<li class=\"slide-tool-item\" data-item=\"3\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.togglePdfExport(event)\"><kbd>e</kbd> PDF Export Mode</a></li>\n<li class=\"slide-tool-item\" data-item=\"4\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.toggleScrollView(event)\"><kbd>r</kbd> Scroll View Mode</a></li>\n<li class=\"slide-tool-item\" data-item=\"5\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.toggleChalkboard(event)\"><kbd>b</kbd> Toggle Chalkboard</a></li>\n<li class=\"slide-tool-item\" data-item=\"6\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.toggleNotesCanvas(event)\"><kbd>c</kbd> Toggle Notes Canvas</a></li>\n<li class=\"slide-tool-item\" data-item=\"7\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.downloadDrawings(event)\"><kbd>d</kbd> Download Drawings</a></li>\n<li class=\"slide-tool-item\" data-item=\"8\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.keyboardHelp(event)\"><kbd>?</kbd> Keyboard Help</a></li>\n</ul>"}],"openButton":true},
+'menu': {"side":"left","useTextContentForMissingTitles":true,"markers":false,"loadIcons":false,"custom":[{"title":"Tools","icon":"\u003ci class=\"fas fa-gear\">\u003c/i>","content":"\u003cul class=\"slide-menu-items\">\n\u003cli class=\"slide-tool-item active\" data-item=\"0\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.fullscreen(event)\">\u003ckbd>f\u003c/kbd> Fullscreen\u003c/a>\u003c/li>\n\u003cli class=\"slide-tool-item\" data-item=\"1\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.speakerMode(event)\">\u003ckbd>s\u003c/kbd> Speaker View\u003c/a>\u003c/li>\n\u003cli class=\"slide-tool-item\" data-item=\"2\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.overview(event)\">\u003ckbd>o\u003c/kbd> Slide Overview\u003c/a>\u003c/li>\n\u003cli class=\"slide-tool-item\" data-item=\"3\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.togglePdfExport(event)\">\u003ckbd>e\u003c/kbd> PDF Export Mode\u003c/a>\u003c/li>\n\u003cli class=\"slide-tool-item\" data-item=\"4\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.toggleScrollView(event)\">\u003ckbd>r\u003c/kbd> Scroll View Mode\u003c/a>\u003c/li>\n\u003cli class=\"slide-tool-item\" data-item=\"5\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.toggleChalkboard(event)\">\u003ckbd>b\u003c/kbd> Toggle Chalkboard\u003c/a>\u003c/li>\n\u003cli class=\"slide-tool-item\" data-item=\"6\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.toggleNotesCanvas(event)\">\u003ckbd>c\u003c/kbd> Toggle Notes Canvas\u003c/a>\u003c/li>\n\u003cli class=\"slide-tool-item\" data-item=\"7\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.downloadDrawings(event)\">\u003ckbd>d\u003c/kbd> Download Drawings\u003c/a>\u003c/li>\n\u003cli class=\"slide-tool-item\" data-item=\"8\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.keyboardHelp(event)\">\u003ckbd>?\u003c/kbd> Keyboard Help\u003c/a>\u003c/li>\n\u003c/ul>"}],"openButton":true,"openButtonLabel":"Slide menu"},
 'chalkboard': {"buttons":true},
 'smaller': false,
  
@@ -1103,7 +1166,7 @@ B_3 &amp;= \gamma \beta E'_2 = \beta E_2
         margin: 4.0e-2,
 
         math: {
-          mathjax: 'https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js',
+          mathjax: 'https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js',
           config: 'TeX-AMS_HTML-full',
           tex2jax: {
             inlineMath: [['\\(','\\)']],
@@ -1204,7 +1267,8 @@ B_3 &amp;= \gamma \beta E'_2 = \beta E_2
               return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
           }
           // Inspect non-navigation links and adorn them if external
-         var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+          window.quartoDecorateExternalLinks = function (root) {
+         var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
           for (var i=0; i<links.length; i++) {
             const link = links[i];
             if (!isInternal(link.href)) {
@@ -1213,8 +1277,69 @@ B_3 &amp;= \gamma \beta E'_2 = \beta E_2
               if (link.dataset.originalHref !== undefined) {
                 link.href = link.dataset.originalHref;
               }
+              if (!link.classList.contains('no-external-icon')) {
+              }
             }
           }
+          };
+          window.quartoDecorateExternalLinks(window.document);
+        // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+        // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+        const hideOnEscAndFocusOut = {
+          name: 'hideOnEscAndFocusOut',
+          defaultValue: true,
+          fn(instance) {
+            const dismiss = () => {
+              // A show scheduled by the trigger delay would otherwise reopen it
+              instance.clearDelayTimeouts();
+              instance.hide();
+            };
+            const onKeyDown = (event) => {
+              if (event.key !== 'Escape') {
+                return;
+              }
+              // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+              // except an open reveal.js slide menu, which Esc should close too.
+              // The menu handles keys only when its keyboard option is on.
+              const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+                window.Reveal.getConfig().menu?.keyboard !== false;
+              if (!menuHandlesEsc) {
+                event.stopPropagation();
+              }
+              if (instance.popper.contains(window.document.activeElement)) {
+                // Disabled while refocusing so the focus trigger does not reopen it
+                instance.disable();
+                instance.reference.focus();
+                instance.enable();
+              }
+              dismiss();
+            };
+            const onFocusOut = (event) => {
+              const target = event.relatedTarget;
+              if (target && !instance.reference.contains(target) &&
+                  !instance.popper.contains(target)) {
+                dismiss();
+              }
+            };
+            // On the trigger too: a click trigger (code-annotations: select) has no
+            // blur handling. Attached for the instance's lifetime so leaving the
+            // trigger also cancels a show still pending on the trigger delay.
+            instance.reference.addEventListener('focusout', onFocusOut);
+            return {
+              onShow() {
+                window.document.addEventListener('keydown', onKeyDown, true);
+                instance.popper.addEventListener('focusout', onFocusOut);
+              },
+              onHide() {
+                window.document.removeEventListener('keydown', onKeyDown, true);
+                instance.popper.removeEventListener('focusout', onFocusOut);
+              },
+              onDestroy() {
+                instance.reference.removeEventListener('focusout', onFocusOut);
+              },
+            };
+          },
+        };
         function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
           const config = {
             allowHTML: true,
@@ -1228,6 +1353,7 @@ B_3 &amp;= \gamma \beta E'_2 = \beta E_2
             interactiveBorder: 10,
             theme: 'light-border',
             placement: 'bottom-start',
+            plugins: [hideOnEscAndFocusOut],
           };
           if (contentFn) {
             config.content = contentFn;

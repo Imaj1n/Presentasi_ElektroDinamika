@@ -45,41 +45,45 @@ Thus, either $\Lambda^0_{\ 0} \ge 1$ or $\Lambda^0_{\ 0} \le -1$. Because $\det 
 
 To study continuous transformations in $SO^+(1,3)$, consider an infinitesimal transformation near the identity:
 
-$$\Lambda^\mu_{\ \nu} = \delta^\mu_{\ \nu} + \omega^\mu_{\ \nu} + \mathcal{O}(\omega^2)$$
+$$\Lambda^\mu_{\ \nu} = \delta^\mu_{\ \nu} + \delta\varepsilon^\mu_{\ \nu} + \mathcal{O}(\delta\varepsilon^2)$$
 
-Substituting this into $\eta_{\alpha\beta} \Lambda^\alpha_{\ \mu} \Lambda^\beta_{\ \nu} = \eta_{\mu\nu}$ to first order in $\omega$ requires the lowered tensor $\omega_{\mu\nu} = \eta_{\mu\alpha}\omega^\alpha_{\ \nu}$ to be antisymmetric:
+Substituting this into $\eta_{\alpha\beta} \Lambda^\alpha_{\ \mu} \Lambda^\beta_{\ \nu} = \eta_{\mu\nu}$ to first order in $\delta\varepsilon$ requires the lowered tensor $\delta\varepsilon_{\mu\nu} = \eta_{\mu\alpha}\delta\varepsilon^\alpha_{\ \nu}$ to be antisymmetric:
 
-$$\omega_{\mu\nu} = -\omega_{\nu\mu}$$
+$$\delta\varepsilon_{\mu\nu} = -\delta\varepsilon_{\nu\mu}$$
 
-A $4 \times 4$ antisymmetric matrix has $\frac{4(4-1)}{2} = 6$ independent real parameters: \* **3 spatial rotation angles** $\vec{\theta} = (\theta_1, \theta_2, \theta_3)$, parameterized by $\omega_{ij} = -\epsilon_{ijk}\theta_k$. \* **3 boost rapidities** $\vec{\zeta} = (\zeta_1, \zeta_2, \zeta_3)$, parameterized by $\omega_{0i} = -\omega_{i0} = \zeta_i$, where the rapidity $\zeta$ is related to velocity $v$ via $\tanh\zeta = v/c$.
+A $4 \times 4$ antisymmetric matrix has $\frac{4(4-1)}{2} = 6$ independent real parameters: \* **3 spatial rotation angles** $\vec{\theta} = (\theta_1, \theta_2, \theta_3)$, parameterized by $\delta\varepsilon_{ij} = -\epsilon_{ijk}\theta_k$. \* **3 boost rapidities** $\vec{\zeta} = (\zeta_1, \zeta_2, \zeta_3)$, parameterized by $\delta\varepsilon_{0i} = -\delta\varepsilon_{i0} = \zeta_i$, where the rapidity $\zeta$ is related to velocity $v$ via $\tanh\zeta = v/c$.
 
 ### Generators and Commutation Relations
 
 In quantum mechanics, unitary representations of $SO^+(1,3)$ on a Hilbert space take the exponential form:
 
-$$U(\Lambda) = \exp\left(-\frac{i}{2\hbar} \omega_{\mu\nu} M^{\mu\nu}\right) = \exp\left(-\frac{i}{\hbar}\left(\vec{\theta}\cdot\vec{J} + \vec{\zeta}\cdot\vec{K}\right)\right)$$
+$$\hat S(\Lambda) = \exp\left(\mathrm i \delta\varepsilon_{\mu\nu} \Sigma^{\mu\nu}\right) = \exp\left(\mathrm{i}\left(\vec{\theta}\cdot\vec{J} + \vec{\zeta}\cdot\vec{K}\right)\right)$$
 
-where the six Hermitian (for unitary representations) generators are split into: \* **Angular momentum (rotation) generators:** $J_i = \frac{1}{2}\epsilon_{ijk} M^{jk}$ \* **Boost generators:** $K_i = M^{0i}$
+where the six Hermitian (for unitary representations) generators are split into: \* **Angular momentum (rotation) generators:** $J_i = -\epsilon_{ijk} \Sigma^{jk}$ \* **Boost generators:** $K_i = -2\Sigma^{0i}$
 
-The covariant tensor generators $M^{\mu\nu} = -M^{\nu\mu}$ satisfy the **Lorentz Lie algebra**:
+The covariant tensor generators $\Sigma^{\mu\nu} = -\Sigma^{\nu\mu}$ satisfy the **Lorentz Lie algebra**:
 
-$$[M^{\mu\nu}, M^{\rho\sigma}] = i\hbar \left(\eta^{\nu\rho} M^{\mu\sigma} - \eta^{\mu\rho} M^{\nu\sigma} - \eta^{\nu\sigma} M^{\mu\rho} + \eta^{\mu\sigma} M^{\nu\rho}\right)$$
+$$[\Sigma^{\mu\nu}, \Sigma^{\rho\sigma}] = \frac{\mathrm i}{2}\left(\eta^{\nu\rho} \Sigma^{\mu\sigma} - \eta^{\mu\rho} \Sigma^{\nu\sigma} - \eta^{\nu\sigma} \Sigma^{\mu\rho} + \eta^{\mu\sigma} \Sigma^{\nu\rho}\right)$$
 
 In terms of $\vec{J}$ and $\vec{K}$, this decomposes into three sets of commutation relations:
 
 $$\begin{aligned}
-[J_i, J_j] &= i\hbar \epsilon_{ijk} J_k \\
-[J_i, K_j] &= i\hbar \epsilon_{ijk} K_k \\
-[K_i, K_j] &= -i\hbar \epsilon_{ijk} J_k
+[J_i, J_j] &= \mathrm i\epsilon_{ijk} J_k \\
+[J_i, K_j] &= \mathrm  i\epsilon_{ijk} K_k \\
+[K_i, K_j] &= -\mathrm  i\epsilon_{ijk} J_k
 \end{aligned}$$
 
-Notice two crucial physical consequences of these brackets: 1. $[J_i, K_j] = i\hbar \epsilon_{ijk} K_k$ shows that $\vec{K}$ transforms as a 3-vector under spatial rotations. 2. $[K_i, K_j] = -i\hbar \epsilon_{ijk} J_k$ shows that boosts **do not** form a closed subgroup—composing two non-collinear boosts induces a spatial rotation (the origin of **Wigner rotation** and **Thomas precession**).
+Notice two crucial physical consequences of these brackets: 1. $[J_i, K_j] = i\epsilon_{ijk} K_k$ shows that $\vec{K}$ transforms as a 3-vector under spatial rotations. 2. $[K_i, K_j] = -\mathrm i\epsilon_{ijk} J_k$ shows that boosts **do not** form a closed subgroup—composing two non-collinear boosts induces a spatial rotation (the origin of **Wigner rotation** and **Thomas precession**).
 
 ### Explicit $4 \times 4$ Vector Matrices
 
-In the defining 4-vector representation acting on $x^\mu = (ct, x, y, z)^T$, a pure boost along the $x$-axis with velocity $v$ ($\beta = v/c$, $\gamma = (1 - v^2/c^2)^{-1/2}$, $\cosh\zeta = \gamma$, $\sinh\zeta = \gamma\beta$) is:
+In the defining 4-vector representation acting on $x^\mu = (ct, x, y, z)^T$, pure boosts along the coordinate axes with velocity $v$ ($\beta = v/c$, $\gamma = (1 - v^2/c^2)^{-1/2}$, $\cosh\zeta = \gamma$, $\sinh\zeta = \gamma\beta$) are:
 
 $$\Lambda_{\text{boost},x}(\zeta) = \begin{pmatrix} \cosh\zeta & -\sinh\zeta & 0 & 0 \\ -\sinh\zeta & \cosh\zeta & 0 & 0 \\ 0 & 0 & 1 & 0 \\ 0 & 0 & 0 & 1 \end{pmatrix} = \begin{pmatrix} \gamma & -\gamma v/c & 0 & 0 \\ -\gamma v/c & \gamma & 0 & 0 \\ 0 & 0 & 1 & 0 \\ 0 & 0 & 0 & 1 \end{pmatrix}$$
+
+$$\Lambda_{\text{boost},y}(\zeta) = \begin{pmatrix} \cosh\zeta & 0 & -\sinh\zeta & 0 \\ 0 & 1 & 0 & 0 \\ -\sinh\zeta & 0 & \cosh\zeta & 0 \\ 0 & 0 & 0 & 1 \end{pmatrix} = \begin{pmatrix} \gamma & 0 & -\gamma v/c & 0 \\ 0 & 1 & 0 & 0 \\ -\gamma v/c & 0 & \gamma & 0 \\ 0 & 0 & 0 & 1 \end{pmatrix}$$
+
+$$\Lambda_{\text{boost},z}(\zeta) = \begin{pmatrix} \cosh\zeta & 0 & 0 & -\sinh\zeta \\ 0 & 1 & 0 & 0 \\ 0 & 0 & 1 & 0 \\ -\sinh\zeta & 0 & 0 & \cosh\zeta \end{pmatrix} = \begin{pmatrix} \gamma & 0 & 0 & -\gamma v/c \\ 0 & 1 & 0 & 0 \\ 0 & 0 & 1 & 0 \\ -\gamma v/c & 0 & 0 & \gamma \end{pmatrix}$$
 
 ------------------------------------------------------------------------
 
@@ -93,7 +97,7 @@ $$A_i = \frac{1}{2}(J_i + i K_i), \qquad B_i = \frac{1}{2}(J_i - i K_i)$$
 
 Using the Lorentz commutation relations, one finds that $\vec{A}$ and $\vec{B}$ completely decouple into two independent $\mathfrak{su}(2)$ angular momentum algebras:
 
-$$[A_i, A_j] = i\hbar \epsilon_{ijk} A_k, \qquad [B_i, B_j] = i\hbar \epsilon_{ijk} B_k, \qquad [A_i, B_j] = 0$$
+$$[A_i, A_j] = i\epsilon_{ijk} A_k, \qquad [B_i, B_j] = i\epsilon_{ijk} B_k, \qquad [A_i, B_j] = 0$$
 
 Over the complex numbers, the Lorentz Lie algebra is isomorphic to the direct sum of two $\mathfrak{su}(2)$ algebras:
 
@@ -101,7 +105,7 @@ $$\mathfrak{so}(1,3)_{\mathbb{C}} \cong \mathfrak{su}(2)_{\mathbb{C}} \oplus \ma
 
 Consequently, every finite-dimensional irreducible representation of the Lorentz group is uniquely labeled by a pair of half-integers $(j_A, j_B)$ with $j_A, j_B \in \{0, \frac{1}{2}, 1, \frac{3}{2}, \dots\}$, having complex dimension $(2j_A + 1)(2j_B + 1)$. Under a transformation with rotation $\vec{\theta}$ and rapidity $\vec{\zeta}$, a state in $(j_A, j_B)$ transforms as:
 
-$$D^{(j_A, j_B)}(\vec{\theta}, \vec{\zeta}) = \exp\left(-\frac{i}{\hbar} \vec{J}^{(j_A)} \cdot (\vec{\theta} - i\vec{\zeta})\right) \otimes \exp\left(-\frac{i}{\hbar} \vec{J}^{(j_B)} \cdot (\vec{\theta} + i\vec{\zeta})\right)$$
+$$D^{(j_A, j_B)}(\vec{\theta}, \vec{\zeta}) = \exp\left(-i \vec{J}^{(j_A)} \cdot (\vec{\theta} - i\vec{\zeta})\right) \otimes \exp\left(-i \vec{J}^{(j_B)} \cdot (\vec{\theta} + i\vec{\zeta})\right)$$
 
 Notice that under parity $P$ ($\vec{J} \to +\vec{J}$, $\vec{K} \to -\vec{K}$), $\vec{A} \leftrightarrow \vec{B}$, which swaps the representations: $(j_A, j_B) \leftrightarrow (j_B, j_A)$.
 
@@ -117,7 +121,7 @@ Explicitly, any 4-vector $x^\mu = (ct, x, y, z)$ can be mapped to a $2\times 2$ 
 
 $$X = \begin{pmatrix} ct + z & x - iy \\ x + iy & ct - z \end{pmatrix}, \qquad \det X = c^2 t^2 - x^2 - y^2 - z^2 = x_\mu x^\mu$$
 
-For any $M \in SL(2,\mathbb{C})$, the transformation $X' = M X M^\dagger$ preserves Hermiticity and $\det X' = \det X$, inducing a unique transformation $\Lambda(M) \in SO^+(1,3)$ with $\Lambda(-M) = \Lambda(M)$.
+For any $M \in SL(2,\mathbb{C})$, the transformation $X' = M X \Sigma^\dagger$ preserves Hermiticity and $\det X' = \det X$, inducing a unique transformation $\Lambda(M) \in SO^+(1,3)$ with $\Lambda(-M) = \Lambda(M)$.
 
 ### Table of Key Physical Representations
 
@@ -126,7 +130,7 @@ For any $M \in SL(2,\mathbb{C})$, the transformation $X' = M X M^\dagger$ preser
 | $(0,0)$ | $1$ | $0$ | **Lorentz Scalar**: Higgs boson $\phi(x)$, Klein–Gordon field |
 | $(\frac{1}{2}, 0)$ | $2$ | $\frac{1}{2}$ | **Left-handed Weyl spinor** $\psi_L$: transforms via $M \in SL(2,\mathbb{C})$ |
 | $(0, \frac{1}{2})$ | $2$ | $\frac{1}{2}$ | **Right-handed Weyl spinor** $\psi_R$: transforms via $(M^\dagger)^{-1}$ |
-| $(\frac{1}{2}, 0) \oplus (0, \frac{1}{2})$ | $4$ | $\frac{1}{2} \oplus \frac{1}{2}$ | **Dirac bispinor** $\Psi = \binom{\psi_L}{\psi_R}$: Parity-invariant spin-$\frac{1}{2}$ fermion (electron, quarks). Spin generators are $S^{\mu\nu} = \frac{i\hbar}{4}[\gamma^\mu, \gamma^\nu]$. |
+| $(\frac{1}{2}, 0) \oplus (0, \frac{1}{2})$ | $4$ | $\frac{1}{2} \oplus \frac{1}{2}$ | **Dirac bispinor** $\Psi = \binom{\psi_L}{\psi_R}$: Parity-invariant spin-$\frac{1}{2}$ fermion (electron, quarks). Spin generators are $S^{\mu\nu} = \frac{i}{4}[\gamma^\mu, \gamma^\nu]$. |
 | $(\frac{1}{2}, \frac{1}{2})$ | $4$ | $1 \oplus 0$ | **Four-vector** $V^\mu$: Coordinates $x^\mu$, four-momentum $P^\mu = (E/c, \vec{p})$, gauge potential $A^\mu$ |
 | $(1, 0) \oplus (0, 1)$ | $6$ | $1 \oplus 1$ | **Antisymmetric rank-2 tensor** $F^{\mu\nu}$: Electromagnetic field strength tensor ($\vec{E}$ and $\vec{B}$) |
 | $(1, 1)$ | $9$ | $2 \oplus 1 \oplus 0$ | **Symmetric traceless rank-2 tensor** $h_{\mu\nu}$: Linearized metric perturbation (graviton) |
@@ -139,6 +143,6 @@ In relativistic quantum mechanics and quantum field theory, the full symmetry gr
 
 Adding $P^\mu$ extends the Lorentz Lie algebra with:
 
-$$[P^\mu, P^\nu] = 0, \qquad [M^{\mu\nu}, P^\rho] = i\hbar \left(\eta^{\nu\rho} P^\mu - \eta^{\mu\rho} P^\nu\right)$$
+$$[P^\mu, P^\nu] = 0, \qquad [M^{\mu\nu}, P^\rho] = i\left(\eta^{\nu\rho} P^\mu - \eta^{\mu\rho} P^\nu\right)$$
 
-While $SO^+(1,3)$ alone has two Casimir invariants ($\vec{A}^2$ and $\vec{B}^2$), the Poincaré group has two physical Casimir invariants that classify all elementary particles (**Wigner's classification**): 1. **Mass invariant:** $C_1 = P_\mu P^\mu = m^2 c^2$ 2. **Spin / Helicity invariant:** $C_2 = W_\mu W^\mu = -m^2 c^2 \hbar^2 s(s+1)$ (for $m > 0$), where $W_\mu = -\frac{1}{2}\epsilon_{\mu\nu\rho\sigma} M^{\nu\rho} P^\sigma$ is the **Pauli–Lubanski pseudovector**.
+While $SO^+(1,3)$ alone has two Casimir invariants ($\vec{A}^2$ and $\vec{B}^2$), the Poincaré group has two physical Casimir invariants that classify all elementary particles (**Wigner's classification**): 1. **Mass invariant:** $C_1 = P_\mu P^\mu = m^2 c^2$ 2. **Spin / Helicity invariant:** $C_2 = W_\mu W^\mu = -m^2 c^2\hbar^2 s(s+1) $ (for $m > 0$), where $W_\mu = -\frac{1}{2}\epsilon_{\mu\nu\rho\sigma} M^{\nu\rho} P^\sigma$ is the **Pauli–Lubanski pseudovector**.

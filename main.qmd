@@ -145,6 +145,81 @@ $$\Lambda^\alpha{}_\beta = \begin{pmatrix}
 ::::
 ::::::::
 
+## 2. Grup Lorentz $SO(1,3)$ & Transformasi Infinitesimal
+
+Matriks transformasi Lorentz $\Lambda$ mempertahankan interval $c^2\tau^2 = \eta_{ab}x^ax^b$ ($\eta = \operatorname{diag}(+1,-1,-1,-1)$), sehingga memenuhi syarat pseudo-ortogonalitas $\Lambda^{\mathrm{T}}\eta\Lambda = \eta$ ($\eta_{ab}\Lambda^a{}_c\Lambda^b{}_d = \eta_{cd}$):
+
+::::::: columns
+:::: {.column width="48%"}
+::: fragment
+**Subgrup $SO^+(1,3)$ (*Proper Orthochronous*):**
+
+- Membatasi $\det\Lambda = +1$ (menyingkirkan paritas) dan $\Lambda^0{}_0 \ge 1$ (menjaga arah waktu).
+- Memiliki $4(4-1)/2 = 6$ parameter bebas ($3$ sudut rotasi + $3$ *boost*), serta isomorfisme lokal $2:1$ dengan $SL(2,\mathbb{C})$.
+:::
+::::
+
+:::: {.column width="52%"}
+::: fragment
+**Ekspansi Infinitesimal ($\Lambda^a{}_b = \delta^a{}_b + \delta\varepsilon^a{}_b$):**
+
+- Syarat pseudo-ortogonalitas pada orde $\mathcal{O}(\delta\varepsilon)$ menuntut sifat **antisimetrik**:
+
+$$\delta\varepsilon_{cd} = -\delta\varepsilon_{dc}$$
+
+- Dalam representasi operator umum $\hat{S}(\Lambda)$:
+
+$$\hat{S}(\Lambda) = \exp\!\left(\mathrm i\delta\varepsilon^{ab}\Sigma_{ab}\right) \cong \mathbb{I} + \mathrm i\delta\varepsilon_{ab}\Sigma^{ab}$$
+:::
+::::
+:::::::
+
+:::: fragment
+::: box-blue
+**Kaitan Generator Kovarian $\Sigma^{ab} = -\Sigma^{ba}$ dengan Generator $3$-Vektor:**
+
+$$J^i = -\epsilon^{ijk}\Sigma^{jk}, \qquad K^i = -2\Sigma^{0i} \qquad \Longleftrightarrow \qquad \Sigma^{jk} = -\frac{1}{2}\epsilon^{ijk}J^i, \quad \Sigma^{0i} = -\frac{1}{2}K^i$$
+:::
+::::
+
+## 2. Generator Rotasi ($J^i$), *Boost* ($K^i$), & Aljabar $\mathfrak{so}(1,3)$
+
+::::::: columns
+:::: {.column width="50%"}
+::: fragment
+**Generator Rotasi ($4 \times 4$, Hermitian $J^{i\dagger} = J^i$):**
+
+Dari $R_i(\theta) = \exp(-\mathrm i\theta J^i)$ dan $J^i = \mathrm i\left.\frac{\mathrm dR_i(\theta)}{\mathrm d\theta}\right|_{\theta=0}$:
+
+::: small-math
+$$J^1 = \begin{pmatrix} 0 & 0 & 0 & 0 \\ 0 & 0 & 0 & 0 \\ 0 & 0 & 0 & -\mathrm i \\ 0 & 0 & \mathrm i & 0 \end{pmatrix}, \; J^2 = \begin{pmatrix} 0 & 0 & 0 & 0 \\ 0 & 0 & 0 & \mathrm i \\ 0 & 0 & 0 & 0 \\ 0 & -\mathrm i & 0 & 0 \end{pmatrix}, \; J^3 = \begin{pmatrix} 0 & 0 & 0 & 0 \\ 0 & 0 & -\mathrm i & 0 \\ 0 & \mathrm i & 0 & 0 \\ 0 & 0 & 0 & 0 \end{pmatrix}$$
+:::
+:::
+::::
+
+:::: {.column width="50%"}
+::: fragment
+**Generator *Boost* ($4 \times 4$, anti-Hermitian $K^{i\dagger} = -K^i$):**
+
+Dengan *rapidity* $\zeta = \tanh^{-1}\beta$ ($\exp(\mathrm i\boldsymbol{\zeta}\cdot\mathbf{K})$) dan $K^i = -\mathrm i\left.\frac{\mathrm d\Lambda_i(\zeta)}{\mathrm d\zeta}\right|_{\zeta=0}$:
+
+::: small-math
+$$K^1 = \begin{pmatrix} 0 & \mathrm i & 0 & 0 \\ \mathrm i & 0 & 0 & 0 \\ 0 & 0 & 0 & 0 \\ 0 & 0 & 0 & 0 \end{pmatrix}, \; K^2 = \begin{pmatrix} 0 & 0 & \mathrm i & 0 \\ 0 & 0 & 0 & 0 \\ \mathrm i & 0 & 0 & 0 \\ 0 & 0 & 0 & 0 \end{pmatrix}, \; K^3 = \begin{pmatrix} 0 & 0 & 0 & \mathrm i \\ 0 & 0 & 0 & 0 \\ 0 & 0 & 0 & 0 \\ \mathrm i & 0 & 0 & 0 \end{pmatrix}$$
+:::
+:::
+::::
+:::::::
+
+:::: fragment
+::: box-green
+**Aljabar Lie Lorentz $\mathfrak{so}(1,3)$ Universal** (berlaku untuk representasi vektor maupun bispinor Dirac):
+
+$$[J^i, J^j] = \mathrm i\epsilon^{ijk} J^k, \qquad [J^i, K^j] = \mathrm i\epsilon^{ijk} K^k, \qquad [K^i, K^j] = -\mathrm i\epsilon^{ijk} J^k$$
+
+Melalui $J^{(\pm)}_i := \frac{1}{2}(J^i \pm \mathrm iK^i)$, aljabar terurai menjadi $SU(2)\oplus SU(2)$ yang mengklasifikasikan representasi $(j_1,j_2)$ — termasuk spinor Dirac $(\frac{1}{2},0)\oplus(0,\frac{1}{2})$.
+:::
+::::
+
 ## 3. Geometri Ruang-Waktu Minkowski & Metrik $g_{\alpha\beta}$
 
 Koordinat 4-vektor posisi kontravarian didefinisikan sebagai $x^\alpha = (x^0, x^1, x^2, x^3) = (ct, x, y, z)$.
@@ -829,44 +904,44 @@ $$\gamma^0 = \begin{pmatrix} I_2 & 0 \\ 0 & -I_2 \end{pmatrix}, \qquad \gamma^i 
 ::: fragment
 dengan matriks Pauli eksplisit:
 
-$$\sigma^1 = \begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}, \qquad \sigma^2 = \begin{pmatrix} 0 & -i \\ i & 0 \end{pmatrix}, \qquad \sigma^3 = \begin{pmatrix} 1 & 0 \\ 0 & -1 \end{pmatrix}$$
+$$\sigma^1 = \begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}, \qquad \sigma^2 = \begin{pmatrix} 0 & -\mathrm i \\ \mathrm i & 0 \end{pmatrix}, \qquad \sigma^3 = \begin{pmatrix} 1 & 0 \\ 0 & -1 \end{pmatrix}$$
 :::
 
 :::: fragment
 ::: box-blue
-Dengan konvensi normalisasi $\Sigma^{ab} = \frac{i}{4}[\gamma^a, \gamma^b]$ untuk parameterisasi $\exp(-i\theta_i J^i - i\zeta_i K^i)$, diperoleh enam generator eksplisit: tiga generator rotasi $J^i = \frac{1}{2}\epsilon^{ijk}\Sigma^{jk}$ dan tiga generator *boost* $K^i = \Sigma^{0i}$.
+Dengan konvensi normalisasi $\Sigma^{ab} = -\frac{\mathrm i}{8}[\gamma^a, \gamma^b]$ untuk parameterisasi $\exp(-\mathrm i\boldsymbol{\theta}\cdot\mathbf{J} + \mathrm i\boldsymbol{\zeta}\cdot\mathbf{K})$, diperoleh enam generator eksplisit: tiga generator rotasi $J^i = -\epsilon^{ijk}\Sigma^{jk}$ dan tiga generator *boost* $K^i = -2\Sigma^{0i}$.
 :::
 ::::
 
 ## 16. Matriks $4 \times 4$ Eksplisit (2/3): Generator Rotasi ($J^i$)
 
-Generator rotasi spasial $J^i = \frac{1}{2}\epsilon^{ijk}\Sigma^{jk}$ (operator spin fisis $\mathbf{S}_{\text{phys}} = \hbar \mathbf{J}$):
+Generator rotasi spasial $J^i = -\epsilon^{ijk}\Sigma^{jk}$ (operator spin fisis $\mathbf{S}_{\text{phys}} = \hbar \mathbf{J}$):
 
 ::: fragment
-$$\Sigma^{jk} = \frac{i}{4}[\gamma^j, \gamma^k] = \frac{i}{4}\begin{pmatrix} -[\sigma^j, \sigma^k] & 0 \\ 0 & -[\sigma^j, \sigma^k] \end{pmatrix} = \frac{1}{2}\epsilon^{jkl}\begin{pmatrix} \sigma^l & 0 \\ 0 & \sigma^l \end{pmatrix} \implies J^i = \frac{1}{2}\begin{pmatrix} \sigma^i & 0 \\ 0 & \sigma^i \end{pmatrix}$$
+$$\Sigma^{jk} = -\frac{\mathrm i}{8}[\gamma^j, \gamma^k] = -\frac{\mathrm i}{8}\begin{pmatrix} -[\sigma^j, \sigma^k] & 0 \\ 0 & -[\sigma^j, \sigma^k] \end{pmatrix} = -\frac{1}{4}\epsilon^{jkl}\begin{pmatrix} \sigma^l & 0 \\ 0 & \sigma^l \end{pmatrix} \implies J^i = \frac{1}{2}\begin{pmatrix} \sigma^i & 0 \\ 0 & \sigma^i \end{pmatrix}$$
 :::
 
 :::: fragment
 Secara eksplisit ($\epsilon^{ijk}\epsilon^{jkl} = 2\delta^i_l$):
 
 ::: small-math
-$$J^1 = \frac{1}{2}\begin{pmatrix} 0 & 1 & 0 & 0 \\ 1 & 0 & 0 & 0 \\ 0 & 0 & 0 & 1 \\ 0 & 0 & 1 & 0 \end{pmatrix}, \qquad J^2 = \frac{1}{2}\begin{pmatrix} 0 & -i & 0 & 0 \\ i & 0 & 0 & 0 \\ 0 & 0 & 0 & -i \\ 0 & 0 & i & 0 \end{pmatrix}, \qquad J^3 = \frac{1}{2}\begin{pmatrix} 1 & 0 & 0 & 0 \\ 0 & -1 & 0 & 0 \\ 0 & 0 & 1 & 0 \\ 0 & 0 & 0 & -1 \end{pmatrix}$$
+$$J^1 = \frac{1}{2}\begin{pmatrix} 0 & 1 & 0 & 0 \\ 1 & 0 & 0 & 0 \\ 0 & 0 & 0 & 1 \\ 0 & 0 & 1 & 0 \end{pmatrix}, \qquad J^2 = \frac{1}{2}\begin{pmatrix} 0 & -\mathrm i & 0 & 0 \\ \mathrm i & 0 & 0 & 0 \\ 0 & 0 & 0 & -\mathrm i \\ 0 & 0 & \mathrm i & 0 \end{pmatrix}, \qquad J^3 = \frac{1}{2}\begin{pmatrix} 1 & 0 & 0 & 0 \\ 0 & -1 & 0 & 0 \\ 0 & 0 & 1 & 0 \\ 0 & 0 & 0 & -1 \end{pmatrix}$$
 :::
 ::::
 
 ## 16. Matriks $4 \times 4$ Eksplisit (3/3): Generator *Boost* ($K^i$)
 
-Generator *boost* Lorentz $K^i = \Sigma^{0i}$ (diparameterisasi oleh *rapidity* $\zeta = \operatorname{arctanh}(v/c)$ melalui $\exp(-i\boldsymbol{\zeta}\cdot\mathbf{K})$):
+Generator *boost* Lorentz $K^i = -2\Sigma^{0i}$ (diparameterisasi oleh *rapidity* $\zeta = \operatorname{arctanh}(v/c)$ melalui $\exp(\mathrm i\boldsymbol{\zeta}\cdot\mathbf{K})$):
 
 ::: fragment
-$$K^i = \frac{i}{4}[\gamma^0, \gamma^i] = \frac{i}{4}\left[ \begin{pmatrix} I_2 & 0 \\ 0 & -I_2 \end{pmatrix}, \begin{pmatrix} 0 & \sigma^i \\ -\sigma^i & 0 \end{pmatrix} \right] = \frac{i}{2}\begin{pmatrix} 0 & \sigma^i \\ \sigma^i & 0 \end{pmatrix}$$
+$$K^i = -2\Sigma^{0i} = \frac{\mathrm i}{4}[\gamma^0, \gamma^i] = \frac{\mathrm i}{4}\left[ \begin{pmatrix} I_2 & 0 \\ 0 & -I_2 \end{pmatrix}, \begin{pmatrix} 0 & \sigma^i \\ -\sigma^i & 0 \end{pmatrix} \right] = \frac{\mathrm i}{2}\begin{pmatrix} 0 & \sigma^i \\ \sigma^i & 0 \end{pmatrix}$$
 :::
 
 :::: fragment
 Secara eksplisit:
 
 ::: small-math
-$$K^1 = \frac{i}{2}\begin{pmatrix} 0 & 0 & 0 & 1 \\ 0 & 0 & 1 & 0 \\ 0 & 1 & 0 & 0 \\ 1 & 0 & 0 & 0 \end{pmatrix}, \qquad K^2 = \frac{i}{2}\begin{pmatrix} 0 & 0 & 0 & -i \\ 0 & 0 & i & 0 \\ 0 & -i & 0 & 0 \\ i & 0 & 0 & 0 \end{pmatrix}, \qquad K^3 = \frac{i}{2}\begin{pmatrix} 0 & 0 & 1 & 0 \\ 0 & 0 & 0 & -1 \\ 1 & 0 & 0 & 0 \\ 0 & -1 & 0 & 0 \end{pmatrix}$$
+$$K^1 = \frac{\mathrm i}{2}\begin{pmatrix} 0 & 0 & 0 & 1 \\ 0 & 0 & 1 & 0 \\ 0 & 1 & 0 & 0 \\ 1 & 0 & 0 & 0 \end{pmatrix}, \qquad K^2 = \frac{\mathrm i}{2}\begin{pmatrix} 0 & 0 & 0 & -\mathrm i \\ 0 & 0 & \mathrm i & 0 \\ 0 & -\mathrm i & 0 & 0 \\ \mathrm i & 0 & 0 & 0 \end{pmatrix}, \qquad K^3 = \frac{\mathrm i}{2}\begin{pmatrix} 0 & 0 & 1 & 0 \\ 0 & 0 & 0 & -1 \\ 1 & 0 & 0 & 0 \\ 0 & -1 & 0 & 0 \end{pmatrix}$$
 :::
 ::::
 
@@ -878,17 +953,17 @@ $$K^1 = \frac{i}{2}\begin{pmatrix} 0 & 0 & 0 & 1 \\ 0 & 0 & 1 & 0 \\ 0 & 1 & 0 &
 
 ## 17. Verifikasi Relasi Komutasi Aljabar Lorentz
 
-Mengekspansi $[\Sigma^{ab}, \Sigma^{cd}] = \frac{i}{4}[\Sigma^{ab}, \gamma^c\gamma^d - \gamma^d\gamma^c]$ dengan $[\Sigma^{ab}, \gamma^c] = i(\eta^{bc}\gamma^a - \eta^{ac}\gamma^b)$ memverifikasi aljabar Lie $\mathfrak{so}(1,3)$ kovarian:
+Mengekspansi $[\Sigma^{ab}, \Sigma^{cd}] = -\frac{\mathrm i}{8}[\Sigma^{ab}, \gamma^c\gamma^d - \gamma^d\gamma^c]$ dengan $[\Sigma^{ab}, \gamma^c] = -\frac{\mathrm i}{2}(\eta^{bc}\gamma^a - \eta^{ac}\gamma^b)$ memverifikasi aljabar Lie $\mathfrak{so}(1,3)$ kovarian:
 
-$$[\Sigma^{ab}, \Sigma^{cd}] = i\left(\eta^{bc}\Sigma^{ad} - \eta^{ac}\Sigma^{bd} - \eta^{bd}\Sigma^{ac} + \eta^{ad}\Sigma^{bc}\right)$$
+$$[\Sigma^{ab}, \Sigma^{cd}] = \frac{\mathrm i}{2}\left(\eta^{ac}\Sigma^{bd} - \eta^{ad}\Sigma^{bc} - \eta^{bc}\Sigma^{ad} + \eta^{bd}\Sigma^{ac}\right)$$
 
 :::: fragment
-Verifikasi langsung ketiga kurung $3$-vektor dari matriks blok $2\times 2$ menggunakan $[\sigma^i, \sigma^j] = 2i\epsilon^{ijk}\sigma^k$:
+Verifikasi langsung ketiga kurung $3$-vektor dari matriks blok $2\times 2$ menggunakan $[\sigma^i, \sigma^j] = 2\mathrm i\epsilon^{ijk}\sigma^k$:
 
 ::: small-math
-1.  **Rotasi–Rotasi:** $$[J^i, J^j] = \frac{1}{4}\begin{pmatrix} [\sigma^i, \sigma^j] & 0 \\ 0 & [\sigma^i, \sigma^j] \end{pmatrix} = \frac{1}{4}\left(2i\epsilon^{ijk}\right)\begin{pmatrix} \sigma^k & 0 \\ 0 & \sigma^k \end{pmatrix} = i\epsilon^{ijk} J^k$$
-2.  **Rotasi–*Boost*:** $$[J^i, K^j] = \frac{i}{4}\begin{pmatrix} 0 & [\sigma^i, \sigma^j] \\ [\sigma^i, \sigma^j] & 0 \end{pmatrix} = \frac{i}{4}\left(2i\epsilon^{ijk}\right)\begin{pmatrix} 0 & \sigma^k \\ \sigma^k & 0 \end{pmatrix} = i\epsilon^{ijk} K^k$$
-3.  ***Boost*****–*Boost*:** $$[K^i, K^j] = -\frac{1}{4}\begin{pmatrix} [\sigma^i, \sigma^j] & 0 \\ 0 & [\sigma^i, \sigma^j] \end{pmatrix} = -\frac{1}{4}\left(2i\epsilon^{ijk}\right)\begin{pmatrix} \sigma^k & 0 \\ 0 & \sigma^k \end{pmatrix} = -i\epsilon^{ijk} J^k$$
+1.  **Rotasi–Rotasi:** $$[J^i, J^j] = \frac{1}{4}\begin{pmatrix} [\sigma^i, \sigma^j] & 0 \\ 0 & [\sigma^i, \sigma^j] \end{pmatrix} = \frac{1}{4}\left(2\mathrm i\epsilon^{ijk}\right)\begin{pmatrix} \sigma^k & 0 \\ 0 & \sigma^k \end{pmatrix} = \mathrm i\epsilon^{ijk} J^k$$
+2.  **Rotasi–*Boost*:** $$[J^i, K^j] = \frac{\mathrm i}{4}\begin{pmatrix} 0 & [\sigma^i, \sigma^j] \\ [\sigma^i, \sigma^j] & 0 \end{pmatrix} = \frac{\mathrm i}{4}\left(2\mathrm i\epsilon^{ijk}\right)\begin{pmatrix} 0 & \sigma^k \\ \sigma^k & 0 \end{pmatrix} = \mathrm i\epsilon^{ijk} K^k$$
+3.  ***Boost*****–*Boost*:** $$[K^i, K^j] = -\frac{1}{4}\begin{pmatrix} [\sigma^i, \sigma^j] & 0 \\ 0 & [\sigma^i, \sigma^j] \end{pmatrix} = -\frac{1}{4}\left(2\mathrm i\epsilon^{ijk}\right)\begin{pmatrix} \sigma^k & 0 \\ 0 & \sigma^k \end{pmatrix} = -\mathrm i\epsilon^{ijk} J^k$$
 :::
 ::::
 
@@ -898,77 +973,77 @@ Keadaan 3-qubit $|\psi\rangle_{ABC}$ dibangkitkan dari $|000\rangle$ melalui kom
 
 $$|\psi\rangle_{ABC} = \big(U_{AB}^{(4)} \otimes U_C^{(2)}\big)\big(U_A^{(2)} \otimes U_{BC}^{(4)}\big)|000\rangle$$
 
-::::::: columns
-:::: {.column width="50%"}
-::: fragment
+::::::::: columns
+::::: {.column width="50%"}
+:::: fragment
 ::: box-blue
-**Tahap 1 — $U_A^{(2)} \otimes U_{BC}^{(4)} \in SU(2) \otimes SU(4)$:**
+**Tahap 1 —** $U_A^{(2)} \otimes U_{BC}^{(4)} \in SU(2) \otimes SU(4)$:
 
 - $U_A^{(2)} \in SU(2)$ merotasi qubit $A$ secara lokal.
 - $U_{BC}^{(4)} \in SU(4)$ menginteraksikan dan mengentangle pasangan qubit $B$–$C$.
 :::
-:::
 ::::
+:::::
 
-:::: {.column width="50%"}
-::: fragment
+::::: {.column width="50%"}
+:::: fragment
 ::: box-green
-**Tahap 2 — $U_{AB}^{(4)} \otimes U_C^{(2)} \in SU(4) \otimes SU(2)$:**
+**Tahap 2 —** $U_{AB}^{(4)} \otimes U_C^{(2)} \in SU(4) \otimes SU(2)$:
 
 - $U_{AB}^{(4)} \in SU(4)$ menyalurkan keterbelitan ke qubit $A$–$B$ (membentuk korelasi tripartit).
 - $U_C^{(2)} \in SU(2)$ melakukan rotasi lokal akhir pada qubit $C$.
 :::
-:::
 ::::
-:::::::
+:::::
+:::::::::
 
 :::: fragment
 ::: box-amber
-**Keunggulan Skema:** Dengan memilih parameter rotasi lokal $SU(2)$ dan parameter interaksi $SU(4)$, skema produk ini mampu membangkitkan **keadaan separabel, biseparabel (bipartit), hingga tripartit penuh ($|\text{GHZ}\rangle$ dan $|W\rangle$)**.
+**Keunggulan Skema:** Dengan memilih parameter rotasi lokal $SU(2)$ dan parameter interaksi $SU(4)$, skema produk ini mampu membangkitkan **keadaan separabel, biseparabel (bipartit), hingga tripartit penuh (**$|\text{GHZ}\rangle$ dan $|W\rangle$).
 :::
 ::::
 
 ## 18. Tugas Akhir (2/2): Deteksi Entropi von Neumann, Konkurensi, & *3-Tangle*
 
-::::::: columns
-:::: {.column width="50%"}
-::: fragment
+::::::::: columns
+::::: {.column width="50%"}
+:::: fragment
 ::: box-blue
-**1. Deteksi Kelas via Entropi von Neumann ($S(\rho_k)$):**
+**1. Deteksi Kelas via Entropi von Neumann (**$S(\rho_k)$):
 
 Dari matriks densitas tereduksi 1-qubit $\rho_k = \operatorname{Tr}_{ij}(|\psi\rangle\langle\psi|)$:
 
 $$S(\rho_k) = -\operatorname{Tr}(\rho_k \log_2 \rho_k) \in [0, 1], \quad k \in \{A, B, C\}$$
 
-- **Separabel ($A|B|C$):** $S(\rho_A) = S(\rho_B) = S(\rho_C) = 0$.
-- **Bipartit (mis. $A|BC$):** tepat satu $S(\rho_k) = 0$, dua lainnya $> 0$.
-- **Tripartit ($ABC$):** $S(\rho_A), S(\rho_B), S(\rho_C) > 0$.
-:::
+- **Separabel (**$A|B|C$): $S(\rho_A) = S(\rho_B) = S(\rho_C) = 0$.
+- **Bipartit (mis.** $A|BC$): tepat satu $S(\rho_k) = 0$, dua lainnya $> 0$.
+- **Tripartit (**$ABC$): $S(\rho_A), S(\rho_B), S(\rho_C) > 0$.
 :::
 ::::
+:::::
 
-:::: {.column width="50%"}
-::: fragment
+::::: {.column width="50%"}
+:::: fragment
 ::: box-green
-**2. Konkurensi & *3-Tangle* ($\tau_3$) untuk GHZ vs. W:**
+**2. Konkurensi & *3-Tangle* (**$\tau_3$) untuk GHZ vs. W:
 
 Dari $\rho_{AB} = \operatorname{Tr}_C|\psi\rangle\langle\psi|$ dan $\tilde{\rho}_{AB} = (\sigma_y\otimes\sigma_y)\rho_{AB}^*(\sigma_y\otimes\sigma_y)$:
 
 $$C_{AB} = \max\{0, \lambda_1 - \lambda_2 - \lambda_3 - \lambda_4\}, \quad C_{A(BC)} = \sqrt{2(1 - \operatorname{Tr}\,\rho_A^2)}$$
 
-Konkurensi dimasukkan ke ***3-Tangle* (CKW)** untuk menguji keterbelitan tripartit sejati:
+Konkurensi dimasukkan ke ***3-Tangle*** **(CKW)** untuk menguji keterbelitan tripartit sejati:
 
 $$\tau_3 = C_{A(BC)}^2 - C_{AB}^2 - C_{AC}^2 \ge 0$$
 :::
-:::
 ::::
-:::::::
+:::::
+:::::::::
 
 :::: fragment
 ::: box-amber
-**Klasifikasi Akhir Keadaan Tripartit ($S(\rho_k) > 0$):**
+**Klasifikasi Akhir Keadaan Tripartit (**$S(\rho_k) > 0$):
 
-- **Kelas $|\text{GHZ}\rangle$:** $\boldsymbol{\tau_3 > 0}$ (maksimal $\tau_3 = 1$ dengan $C_{AB} = C_{AC} = 0$).
-- **Kelas $|W\rangle$:** $\boldsymbol{\tau_3 = 0}$ namun konkurensi berpasangan tak-nol ($C_{AB} = C_{AC} = \frac{2}{3}$).
+- **Kelas** $|\text{GHZ}\rangle$: $\boldsymbol{\tau_3 > 0}$ (maksimal $\tau_3 = 1$ dengan $C_{AB} = C_{AC} = 0$).
+- **Kelas** $|W\rangle$: $\boldsymbol{\tau_3 = 0}$ namun konkurensi berpasangan tak-nol ($C_{AB} = C_{AC} = \frac{2}{3}$).
 :::
 ::::

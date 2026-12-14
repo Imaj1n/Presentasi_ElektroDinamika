@@ -26,7 +26,7 @@ format:
 4.  **Kovariansi Sumber, Potensial, dan *Gauge* Lorentz**: Mengapa syarat $\partial_\mu A^\mu = 0$ esensial bagi separasi persamaan gelombang?
 5.  **Unifikasi** $\mathbf{E}$ dan $\mathbf{B}$ dalam Tensor $F^{\alpha\beta}$ dan $\tilde{F}^{\alpha\beta}$: Argumen derajat kebebasan, konstruksi tensor, dan peran dualitas.
 6.  **Transformasi Medan, Aplikasi Relativistik, dan Invarian Lorentz**: Muatan bergerak relativistik, Presesi Thomas, Persamaan BMT, serta besaran invarian.
-7.  **Generator Grup Lorentz untuk Spinor Dirac pada Ruangwaktu Melengkung**: Aljabar Lie $\mathfrak{so}(1,3)$, *spin connection*, koefisien Fock–Ivanenko, representasi matriks $4\times 4$, dan verifikasi komutasi.
+7.  **Tesis (Lanjutan TA): Dinamika Medan Dirac pada Latar Belakang Lubang Hitam**: Dari invariansi $SO^+(1,3)$ ke tetrad, koneksi Fock–Ivanenko, persamaan Dirac Schwarzschild, hingga separasi radial untuk WKB & komputasi.
 :::
 
 ## 1. Krisis Klasik: Kegagalan Transformasi Galilei
@@ -152,7 +152,7 @@ Matriks transformasi Lorentz $\Lambda$ mempertahankan interval $c^2\tau^2 = \eta
 ::::::: columns
 :::: {.column width="48%"}
 ::: fragment
-**Subgrup $SO^+(1,3)$ (*Proper Orthochronous*):**
+**Subgrup** $SO^+(1,3)$ (*Proper Orthochronous*):
 
 - Membatasi $\det\Lambda = +1$ (menyingkirkan paritas) dan $\Lambda^0{}_0 \ge 1$ (menjaga arah waktu).
 - Memiliki $4(4-1)/2 = 6$ parameter bebas ($3$ sudut rotasi + $3$ *boost*), serta isomorfisme lokal $2:1$ dengan $SL(2,\mathbb{C})$.
@@ -161,7 +161,7 @@ Matriks transformasi Lorentz $\Lambda$ mempertahankan interval $c^2\tau^2 = \eta
 
 :::: {.column width="52%"}
 ::: fragment
-**Ekspansi Infinitesimal ($\Lambda^a{}_b = \delta^a{}_b + \delta\varepsilon^a{}_b$):**
+**Ekspansi Infinitesimal (**$\Lambda^a{}_b = \delta^a{}_b + \delta\varepsilon^a{}_b$):
 
 - Syarat pseudo-ortogonalitas pada orde $\mathcal{O}(\delta\varepsilon)$ menuntut sifat **antisimetrik**:
 
@@ -176,7 +176,7 @@ $$\hat{S}(\Lambda) = \exp\!\left(\mathrm i\delta\varepsilon^{ab}\Sigma_{ab}\righ
 
 :::: fragment
 ::: box-blue
-**Kaitan Generator Kovarian $\Sigma^{ab} = -\Sigma^{ba}$ dengan Generator $3$-Vektor:**
+**Kaitan Generator Kovarian** $\Sigma^{ab} = -\Sigma^{ba}$ dengan Generator $3$-Vektor:
 
 $$J^i = -\epsilon^{ijk}\Sigma^{jk}, \qquad K^i = -2\Sigma^{0i} \qquad \Longleftrightarrow \qquad \Sigma^{jk} = -\frac{1}{2}\epsilon^{ijk}J^i, \quad \Sigma^{0i} = -\frac{1}{2}K^i$$
 :::
@@ -184,35 +184,35 @@ $$J^i = -\epsilon^{ijk}\Sigma^{jk}, \qquad K^i = -2\Sigma^{0i} \qquad \Longleftr
 
 ## 2. Generator Rotasi ($J^i$), *Boost* ($K^i$), & Aljabar $\mathfrak{so}(1,3)$
 
-::::::: columns
-:::: {.column width="50%"}
-::: fragment
-**Generator Rotasi ($4 \times 4$, Hermitian $J^{i\dagger} = J^i$):**
+::::::::: columns
+::::: {.column width="50%"}
+:::: fragment
+**Generator Rotasi (**$4 \times 4$, Hermitian $J^{i\dagger} = J^i$):
 
 Dari $R_i(\theta) = \exp(-\mathrm i\theta J^i)$ dan $J^i = \mathrm i\left.\frac{\mathrm dR_i(\theta)}{\mathrm d\theta}\right|_{\theta=0}$:
 
 ::: small-math
 $$J^1 = \begin{pmatrix} 0 & 0 & 0 & 0 \\ 0 & 0 & 0 & 0 \\ 0 & 0 & 0 & -\mathrm i \\ 0 & 0 & \mathrm i & 0 \end{pmatrix}, \; J^2 = \begin{pmatrix} 0 & 0 & 0 & 0 \\ 0 & 0 & 0 & \mathrm i \\ 0 & 0 & 0 & 0 \\ 0 & -\mathrm i & 0 & 0 \end{pmatrix}, \; J^3 = \begin{pmatrix} 0 & 0 & 0 & 0 \\ 0 & 0 & -\mathrm i & 0 \\ 0 & \mathrm i & 0 & 0 \\ 0 & 0 & 0 & 0 \end{pmatrix}$$
 :::
-:::
 ::::
+:::::
 
-:::: {.column width="50%"}
-::: fragment
-**Generator *Boost* ($4 \times 4$, anti-Hermitian $K^{i\dagger} = -K^i$):**
+::::: {.column width="50%"}
+:::: fragment
+**Generator *Boost* (**$4 \times 4$, anti-Hermitian $K^{i\dagger} = -K^i$):
 
 Dengan *rapidity* $\zeta = \tanh^{-1}\beta$ ($\exp(\mathrm i\boldsymbol{\zeta}\cdot\mathbf{K})$) dan $K^i = -\mathrm i\left.\frac{\mathrm d\Lambda_i(\zeta)}{\mathrm d\zeta}\right|_{\zeta=0}$:
 
 ::: small-math
 $$K^1 = \begin{pmatrix} 0 & \mathrm i & 0 & 0 \\ \mathrm i & 0 & 0 & 0 \\ 0 & 0 & 0 & 0 \\ 0 & 0 & 0 & 0 \end{pmatrix}, \; K^2 = \begin{pmatrix} 0 & 0 & \mathrm i & 0 \\ 0 & 0 & 0 & 0 \\ \mathrm i & 0 & 0 & 0 \\ 0 & 0 & 0 & 0 \end{pmatrix}, \; K^3 = \begin{pmatrix} 0 & 0 & 0 & \mathrm i \\ 0 & 0 & 0 & 0 \\ 0 & 0 & 0 & 0 \\ \mathrm i & 0 & 0 & 0 \end{pmatrix}$$
 :::
-:::
 ::::
-:::::::
+:::::
+:::::::::
 
 :::: fragment
 ::: box-green
-**Aljabar Lie Lorentz $\mathfrak{so}(1,3)$ Universal** (berlaku untuk representasi vektor maupun bispinor Dirac):
+**Aljabar Lie Lorentz** $\mathfrak{so}(1,3)$ Universal (berlaku untuk representasi vektor maupun bispinor Dirac):
 
 $$[J^i, J^j] = \mathrm i\epsilon^{ijk} J^k, \qquad [J^i, K^j] = \mathrm i\epsilon^{ijk} K^k, \qquad [K^i, K^j] = -\mathrm i\epsilon^{ijk} J^k$$
 
@@ -650,322 +650,409 @@ $$F_{\alpha\beta} \tilde{F}^{\alpha\beta} = 2F_{0i}\tilde{F}^{0i} + F_{ij}\tilde
 :::::
 :::::::::
 
-## 11. Generator Grup Lorentz untuk Spinor Dirac pada Ruangwaktu Melengkung
+## 11. Tesis (Lanjutan TA): Dinamika Medan Dirac pada Latar Belakang Lubang Hitam
 
+- **Elektrodinamika (Jackson Bab 11):** Kovariansi medan di ruang datar Minkowski di bawah $SO^+(1,3)$ dengan $\hat{S}(\Lambda)=\exp(\mathrm{i}\delta\varepsilon^{ab}\Sigma_{ab})$.
+- **TA S1 $\to$ Tesis S2:** Melangkah dari interpretasi **1-partikel** spinor Dirac $\Psi(x)$ di Schwarzschild 4D menuju **medan kuantum fermionik** (banyak-partikel) pada latar belakang lubang hitam & gravitasi masif—yang menuntut **dua simetri sekaligus**:
+
+::::::::: columns
+::::: {.column width="50%"}
+:::: fragment
 ::: box-blue
-**Prinsip Dasar:** Persamaan Dirac harus bersifat invarian bentuk (*form-invariant*) di bawah **transformasi Lorentz *proper orthochronous***. Dengan metrik Minkowski $\eta^{ab} = \operatorname{diag}(+1, -1, -1, -1)$, aljabar Clifford didefinisikan melalui antikomutator keempat matriks gamma Dirac $4 \times 4$:
+**1. Kovariansi Koordinat Umum:**
 
-$$\{\gamma^a, \gamma^b\} = \gamma^a\gamma^b+\gamma^b\gamma^a=2\eta^{ab}\mathbb{I}$$
+Semua kuantitas ruangwaktu harus bertransformasi sebagai tensor, sehingga memerlukan koneksi *affine* $\Gamma^\lambda{}_{\mu\nu}$ pada basis koordinat holonomik ($\mu,\nu$).
 :::
+::::
+:::::
 
-::: fragment
-Untuk transformasi Lorentz berhingga, representasi uniter grup Lorentz $SO(1,3)$ adalah $\hat{S}(\Lambda(x))=\exp\left(\mathrm{i}\delta\varepsilon^{ab}\Sigma_{ab}\right)$. Untuk parameter infinitesimal $\delta\varepsilon^{ab}$, ekspansi Taylor memberikan:
+::::: {.column width="50%"}
+:::: fragment
+::: box-amber
+**2. Invariansi Lorentz Lokal:**
 
-$$
-\begin{aligned}
-\hat{S}(\Lambda)=\exp \left(\mathrm i \delta\varepsilon^{a b} \Sigma_{a b}\right)&\cong\mathbb I+\mathrm i \delta \varepsilon_{a b} \Sigma^{a b}\\
-\hat{S}^{-1}(\Lambda)=\exp \left(-\mathrm i \delta\varepsilon^{a b} \Sigma_{a b}\right)&\cong\mathbb I-\mathrm i \delta \varepsilon_{a b} \Sigma^{a b}
-\end{aligned}
-$$
+Spinor $\Psi(x)$ hidup pada ruang singgung datar lokal dan harus patuh terhadap transformasi Lorentz lokal $\Psi'(x)=\hat{S}(\Lambda(x))\Psi(x)$ pada indeks datar ($a,b$).
 :::
+::::
+:::::
+:::::::::
 
-::: fragment
-- $\Sigma^{ab}=-\Sigma^{ba}$ merupakan matriks $4\times 4$ generator grup Lorentz $SO(1,3)$ pada aljabar Lie (terdapat $4(4-1)/2=6$ generator independen).
-- Keuniteran terpenuhi hingga orde pertama: $\hat{S}^{-1}\hat{S} = (\mathbb{I}-\mathrm{i}\delta\varepsilon_{ab}\Sigma^{ab})(\mathbb{I}+\mathrm{i}\delta\varepsilon_{ab}\Sigma^{ab}) \approx \mathbb{I}$, dengan mengabaikan suku $\mathcal{O}(\delta\varepsilon^2)$.
+:::: fragment
+::: box-green
+**Kebutuhan Turunan Kovarian Spinor:** Karena $\Lambda(x)$ bergantung posisi, $\partial_\mu\Psi$ tidak kovarian. Diperlukan **turunan kovarian spinor**:
+
+$$\nabla_\mu\Psi(x) = \partial_\mu\Psi(x) + D_\mu(x)\Psi(x), \qquad D_\mu(x) = \mathrm{i}\omega_\mu{}^{ab}\Sigma_{ab} \quad (\text{atau } -\Gamma_\mu \text{ Fock–Ivanenko})$$
+
+yang menghubungkan koneksi *affine* spinor $\omega_\mu{}^{ab}$ dengan generator grup Lorentz $\Sigma_{ab}$.
 :::
+::::
 
-## 11. Aturan Transformasi Generator $\Sigma_{ab}$
+## 11. Formalisme Tetrad (*Vielbein*): Ruang Lengkung $\leftrightarrow$ Ruang Datar
 
-Karena $\hat{S}(\Lambda)$ membentuk representasi grup Lorentz, relasi fundamental grup harus dipenuhi:
+Basis koordinat holonomik $\{\mathrm{d}x^\mu\}$ tidak cukup untuk mendefinisikan spinor secara global; diperlukan kerangka ortonormal lokal (basis anholonomik) $\{\boldsymbol{\theta}^a(x)\}$ dan vektor dualnya $\{\boldsymbol{e}_a(x)\}$:
 
-$$\hat{S}(\Lambda) \hat{S}\left(\Lambda^{\prime}\right) \hat{S}\left(\Lambda^{-1}\right)=\hat{S}\left(\Lambda \Lambda^{\prime} \Lambda^{-1}\right)$$
+$$\boldsymbol{\theta}^a(x) = \mathrm{e}^a{}_\mu(x)\,\mathrm{d}x^\mu, \qquad \mathrm{d}x^\mu = \mathrm{e}_a{}^\mu(x)\,\boldsymbol{\theta}^a(x), \qquad \boldsymbol{e}_a = \mathrm{e}_a{}^\mu\partial_\mu$$
 
 ::::::: columns
 :::: {.column width="50%"}
 ::: fragment
-**Ruas Kiri** (ambil $\Lambda^{\prime c}{}_{d} = \delta^{c}{}_{d} + \delta\varepsilon^{c}{}_{d}$):
+**Relasi Invers & Pemetaan Vektor:**
 
-$$\hat{S}(\Lambda) \left( \mathbb{I} + \mathrm{i} \delta \varepsilon_{a b} \Sigma^{a b} \right) \hat{S}(\Lambda^{-1}) = \mathbb{I} + \mathrm{i} \delta \varepsilon_{a b} \hat{S}(\Lambda) \Sigma^{a b} \hat{S}(\Lambda^{-1})$$
+$$\mathrm{e}_a{}^\mu\mathrm{e}^a{}_\nu = \delta^\mu{}_\nu, \qquad \mathrm{e}_a{}^\mu\mathrm{e}^b{}_\mu = \delta_a{}^b$$
+
+$$V^a = \mathrm{e}^a{}_\mu V^\mu, \qquad V^\mu = \mathrm{e}_a{}^\mu V^a$$
 :::
 ::::
 
 :::: {.column width="50%"}
 ::: fragment
-**Ruas Kanan** (dengan $(\Lambda^{-1})^b{}_d = \Lambda_d{}^b$):
+**"Akar Kuadrat" Lokal Metrik:**
 
-$$\left( \Lambda \Lambda^{\prime} \Lambda^{-1} \right)^{c}{}_{d} = \delta^{c}{}_{d} + \Lambda^{c}{}_{a} \delta \varepsilon^{a}{}_{b} \Lambda_{d}{}^{b}$$
+$$g_{\mu\nu}(x) = \eta_{ab}\,\mathrm{e}^a{}_\mu(x)\,\mathrm{e}^b{}_\nu(x)$$
 
-$$\hat{S}\left(\Lambda \Lambda^{\prime} \Lambda^{-1}\right) = \mathbb{I} + \mathrm{i} \left( \Lambda^{c}{}_{a} \Lambda_{b}{}^{d} \delta \varepsilon^{a b} \right) \Sigma_{c d}$$
+$$\eta_{ab} = g_{\mu\nu}(x)\,\mathrm{e}_a{}^\mu(x)\,\mathrm{e}_b{}^\nu(x)$$
 :::
 ::::
 :::::::
 
 :::: fragment
-Menyamakan suku orde pertama $\delta\varepsilon^{ab}$ dan melakukan antisimetrisasi terhadap indeks $a, b$ (karena $\delta\varepsilon^{ab}=-\delta\varepsilon^{ba}$) menghasilkan:
-
-::: box-green
-$$\hat{S}(\Lambda) \Sigma_{a b} \hat{S}\left(\Lambda^{-1}\right)=\frac{1}{2}\left[\Lambda^{c}{}_{a}\Lambda_{b}{}^{d}-\Lambda^{c}{}_{b}\Lambda_{a}{}^{d}\right] \Sigma_{cd}$$
-:::
-::::
-
-## 11. Aljabar Lie $\mathfrak{so}(1,3)$ untuk Representasi Spinor
-
-Terapkan kembali Persamaan (5.260) untuk transformasi $\Lambda$ infinitesimal ($\Lambda^c{}_a = \delta^c{}_a + \delta\varepsilon^c{}_a$, $\hat{S}(\Lambda) = \mathbb{I} + \mathrm{i}\delta\varepsilon_{ef}\Sigma^{ef}$):
-
-::: fragment
-**Ruas Kiri** (hingga orde pertama $\delta\varepsilon$):
-
-$$\left( \mathbb{I} + \mathrm{i} \delta \varepsilon_{e f} \Sigma^{e f} \right) \Sigma_{a b} \left( \mathbb{I} - \mathrm{i} \delta \varepsilon_{g h} \Sigma^{g h} \right) \approx \Sigma_{a b} + \mathrm{i} \delta \varepsilon_{e f} \left[ \Sigma^{e f}, \Sigma_{a b} \right]$$
-:::
-
-::: fragment
-**Ruas Kanan** (setelah kontraksi delta Kronecker dan pemfaktoran $\delta\varepsilon^{cd}$):
-
-$$\frac{1}{2}\left[\Lambda^{c}{}_{a}\Lambda_{b}{}^{d}-\Lambda^{c}{}_{b}\Lambda_{a}{}^{d}\right] \Sigma_{c d} \approx \Sigma_{a b} + \frac{1}{2}\left(\eta_{ac}\Sigma_{bd}-\eta_{ad}\Sigma_{bc}-\eta_{bc}\Sigma_{ad}+\eta_{bd}\Sigma_{ac}\right)\delta\varepsilon^{cd}$$
-:::
-
-:::: fragment
 ::: box-blue
-**Aljabar Lie** $\mathfrak{so}(1,3)$: Mengeliminasi suku orde nol dan parameter sembarang $\delta\varepsilon_{cd}$, lalu menurunkan indeks menghasilkan:
-
-$$\left[\Sigma_{a b}, \Sigma_{c d}\right]=\frac{\mathrm i}{2}\left(\eta_{a c} \Sigma_{b d}-\eta_{a d} \Sigma_{b c}-\eta_{b c} \Sigma_{a d}+\eta_{b d} \Sigma_{a c}\right)$$
-
-Struktur $\Sigma^{ab}$ ini merupakan koreksi *spin* intrinsik pada momentum sudut total $J_{ab} = -\mathrm{i}(x_a\partial_b - x_b\partial_a) + \Sigma_{ab}$ *(Ryder, 1996/2009; Jones, 1998; Greiner, 2000; Parker & Toms, 2009)*.
+**Kebebasan Lokal Lorentz:** Transformasi $\mathrm{e}'^a{}_\mu(x) = \Lambda^a{}_b(x)\mathrm{e}^b{}_\mu(x)$ dengan $\Lambda^a{}_c\Lambda^b{}_d\eta_{ab}=\eta_{cd}$ membiarkan metrik $g'_{\mu\nu}=g_{\mu\nu}$ tetap **invarian**—mencerminkan kebebasan memilih orientasi *frame* ortonormal lokal di setiap titik ruangwaktu.
 :::
 ::::
 
-## 12. Turunan Kovarian Spinor & *Spin Connection*
+## 12. Postulat Tetrad, Struktur Cartan, & Koefisien Rotasi Ricci
 
-Karena transformasi $\hat{S}(\Lambda(x))$ bersifat **lokal**, turunan parsial $\partial_\mu\Psi(x)$ tidak kovarian. Didefinisikan **turunan kovarian spinor**:
+Untuk medan vektor pada *frame* lokal $A^a = \mathrm{e}^a{}_\mu A^\mu$, tuntutan kovariansi di bawah transformasi Lorentz lokal dan koordinat umum menghasilkan **postulat tetrad** ($\nabla_\mu \mathrm{e}^a{}_\nu = 0$):
 
-$$\nabla_{\mu} \Psi(x)=\partial_{\mu} \Psi(x)+D_{\mu}(x) \Psi(x), \qquad \nabla_{\mu}^{\prime} \Psi^{\prime}(x)=\hat{S}(\Lambda) \nabla_{\mu} \Psi(x)$$
-
-::: fragment
-Agar kovarian, *spin connection* $D_\mu(x) = D_\mu{}^{ab}(x)\Sigma_{ab}$ (bernilai dalam aljabar Lie $\mathfrak{so}(1,3)$) harus bertransformasi sebagai:
-
-$$D_{\mu}^{\prime}(x)=\hat{S}(\Lambda) D_{\mu}(x) S^{-1}(\Lambda)-[\partial_{\mu} \hat{S}(\Lambda) ]S^{-1}(\Lambda)$$
-:::
+$$\nabla_\mu \mathrm{e}^a{}_\nu = \partial_\mu \mathrm{e}^a{}_\nu - \Gamma^\lambda{}_{\nu\mu}\mathrm{e}^a{}_\lambda + \omega_\mu{}^a{}_b \mathrm{e}^b{}_\nu = 0 \implies \omega_{\mu ab} = -\omega_{\mu ba}$$
 
 ::: fragment
-**Ekspansi Infinitesimal hingga Orde Pertama dalam** $\delta\varepsilon^{ab}$:
+Menggunakan *connection one-form* $\omega^a{}_b \equiv \omega_\mu{}^a{}_b\,\mathrm{d}x^\mu = \gamma^a{}_{bc}\,\boldsymbol{\theta}^c$ dan kondisi *torsion-free* (**persamaan struktur Cartan**):
 
-$$D_{\mu}^{\prime}(x) = D_{\mu}+\mathrm i \delta \varepsilon^{a b}\left[\Sigma_{a b}, D_{\mu}\right]-\mathrm i \partial_{\mu} \delta \varepsilon^{a b} \Sigma_{a b} \implies D_{\mu}{}^{\prime a b}=D_{\mu}{}^{a b}+D_{\mu}{}^{b}{}_{c} \delta \varepsilon^{c a}-D_{\mu}{}^{a}{}_{c} \delta \varepsilon^{c b}-\mathrm i \partial_{\mu} \delta \varepsilon^{a b}$$
+$$\tau^a \equiv \mathrm{d}\boldsymbol{\theta}^a + \boldsymbol{\omega}^a{}_b \wedge \boldsymbol{\theta}^b = 0 \implies \omega_\mu{}^a{}_b = \gamma^a{}_{bc}\,\mathrm{e}^c{}_\mu$$
 :::
 
 :::: fragment
 ::: box-green
-Membandingkan dengan transformasi koneksi *affine* spinor $\omega_\mu{}^{\prime ab} = \omega_\mu{}^{ab} + \omega_\mu{}^b{}_c \delta\varepsilon^{ca} - \omega_\mu{}^a{}_c \delta\varepsilon^{cb} - \partial_\mu \delta\varepsilon^{ab}$ *(5.268)*, diperoleh $D_\mu^{ab} = \mathrm{i}\omega_\mu{}^{ab}$ *(5.269)*, sehingga:
+**Dari Komutator Basis Anholonomik ke Koefisien Rotasi Ricci:**
 
-$$\boxed{\nabla_{\mu} \Psi=\partial_{\mu} \Psi+\mathrm i \omega_{\mu}{}^{a b} \Sigma_{a b} \Psi}$$
+Basis ortonormal tidak komutatif, $[\boldsymbol{e}_b, \boldsymbol{e}_c] = C^a{}_{bc}\boldsymbol{e}_a$ (konstanta struktur $C^a{}_{bc} = -C^a{}_{cb}$), sehingga **koefisien rotasi Ricci** $\gamma_{abc}$ dapat dihitung langsung dari tetrad tanpa simbol Christoffel:
+
+$$\gamma_{abc} = -\frac{1}{2}\left(C_{abc} + C_{bac} - C_{cab}\right), \qquad C^a{}_{cd} = \left(\mathrm{e}_c{}^\nu\partial_\nu \mathrm{e}_d{}^\mu - \mathrm{e}_d{}^\nu\partial_\nu \mathrm{e}_c{}^\mu\right)\mathrm{e}^a{}_\mu$$
 :::
 ::::
 
-## 12. Pemeriksaan Konsistensi pada Representasi Vektor
+## 13. Generator Grup Lorentz $\Sigma^{ab}$ & Aljabar Lie $\mathfrak{so}(1,3)$
 
-Sebagai pemeriksaan terhadap Persamaan (5.270), tinjau kasus ketika $\Psi$ adalah **medan vektor** dalam *frame* ortonormal lokal:
+Agar *spin connection* $D_\mu = \mathrm{i}\omega_\mu{}^{ab}\Sigma_{ab}$ konsisten dengan Slide 2, kita turunkan aljabar generator $\Sigma_{ab}$ dari relasi fundamental representasi grup Lorentz $\hat{S}(\Lambda)\hat{S}(\Lambda')\hat{S}(\Lambda^{-1}) = \hat{S}(\Lambda\Lambda'\Lambda^{-1})$:
 
-$$\nabla_{\mu} \Psi^{a}=\partial_{\mu} \Psi^{a}+\mathrm i \omega_{\mu}{}^{c d}\left(\Sigma_{c d}\right)^{a}{}_{b} \Psi^{b}$$
+::: fragment
+Dengan $\Lambda'^c{}_d = \delta^c{}_d + \delta\varepsilon^c{}_d$ dan $\hat{S}(\Lambda) \cong \mathbb{I} + \mathrm{i}\delta\varepsilon_{ab}\Sigma^{ab}$, penyamaan orde pertama $\delta\varepsilon^{ab}$ dan antisimetrisasi menghasilkan **aturan transformasi generator**:
+
+$$\hat{S}(\Lambda)\Sigma_{ab}\hat{S}(\Lambda^{-1}) = \frac{1}{2}\left[\Lambda^c{}_a\Lambda_b{}^d - \Lambda^c{}_b\Lambda_a{}^d\right]\Sigma_{cd}$$
+:::
+
+:::: fragment
+Menerapkan transformasi $\Lambda$ infinitesimal ($\Lambda^c{}_a = \delta^c{}_a + \delta\varepsilon^c{}_a$) pada kedua ruas memunculkan komutator aljabar Lie $\mathfrak{so}(1,3)$:
+
+::: box-blue
+$$\left[\Sigma_{ab}, \Sigma_{cd}\right] = \frac{\mathrm{i}}{2}\left(\eta_{ac}\Sigma_{bd} - \eta_{ad}\Sigma_{bc} - \eta_{bc}\Sigma_{ad} + \eta_{bd}\Sigma_{ac}\right)$$
+
+Struktur $\Sigma^{ab}$ ini merupakan koreksi **spin intrinsik** pada momentum sudut total $J_{ab} = -\mathrm{i}(x_a\partial_b - x_b\partial_a) + \Sigma_{ab}$.
+:::
+::::
+
+## 13. Bentuk Eksplisit $\Sigma^{cd}$ dari Kovariansi Persamaan Dirac
+
+Persamaan Dirac pada ruangwaktu datar lokal $[\mathrm{i}\hbar\gamma^a\boldsymbol{e}_a - m_0c]\Psi = 0$ digeneralisasi ke ruangwaktu lengkung dengan mengganti $\boldsymbol{e}_a \to \mathrm{e}_a{}^\mu\nabla_\mu$. Di bawah transformasi Lorentz lokal:
+
+$$\hat{S}(\Lambda)\gamma^b\hat{S}^{-1}(\Lambda) = \Lambda_a{}^b\gamma'^a \quad \xrightarrow{\text{infinitesimal}} \quad 0 = \delta\varepsilon^a{}_b\gamma^b + \mathrm{i}\delta\varepsilon_{cd}\left[\Sigma^{cd}, \gamma^a\right]$$
+
+:::: fragment
+::: box-green
+Dengan aljabar Clifford $\{\gamma^c, \gamma^d\} = 2\eta^{cd}\mathbb{I}$, syarat kovariansi di atas terpenuhi secara eksak oleh **generator spinor Dirac**:
+
+$$\boxed{\Sigma^{cd} = -\frac{\mathrm{i}}{8}\left[\gamma^c, \gamma^d\right]} \quad \text{(konvensi signature } +---\text{)}$$
+:::
+::::
+
+::: fragment
+**Verifikasi Singkat via Aljabar Clifford:**
+
+$$[\Sigma^{cd}, \gamma^a] = -\frac{\mathrm{i}}{8}\left[[\gamma^c,\gamma^d],\gamma^a\right] = -\frac{\mathrm{i}}{2}\left(\eta^{da}\gamma^c - \eta^{ca}\gamma^d\right) \implies \mathrm{i}\delta\varepsilon_{cd}[\Sigma^{cd},\gamma^a] = -\delta\varepsilon^a{}_b\gamma^b$$
+:::
+
+## 13. Representasi Matriks $4\times 4$ ($J^i, K^i$) & Verifikasi Komutasi
+
+Dalam representasi Dirac ($\gamma^0 = \operatorname{diag}(I_2, -I_2)$, $\gamma^i = \begin{pmatrix}0 & \sigma^i \\ -\sigma^i & 0\end{pmatrix}$), generator $\Sigma^{ab}$ terurai menjadi generator rotasi $J^i$ dan *boost* $K^i$ (dengan normalisasi $\Sigma^{ab} = \frac{\mathrm{i}}{4}[\gamma^a,\gamma^b]$ untuk $\exp(-\mathrm{i}\boldsymbol{\theta}\cdot\mathbf{J}-\mathrm{i}\boldsymbol{\zeta}\cdot\mathbf{K})$):
 
 ::::::: columns
 :::: {.column width="50%"}
 ::: fragment
-**Dari Representasi Operator** $\hat{S}(\Lambda)$:
+**Generator Rotasi (**$J^{i\dagger} = J^i$, Hermitian):
 
-$$\Psi^{\prime a}=\left[\delta_{b}^{a}+\mathrm i \delta \varepsilon^{c d}\left(\Sigma_{c d}\right)^{a}{}_{b}\right] \Psi^{b}$$
+$$J^i = \frac{1}{2}\epsilon^{ijk}\Sigma^{jk} = \frac{1}{2}\begin{pmatrix}\sigma^i & 0 \\ 0 & \sigma^i\end{pmatrix}$$
 :::
 ::::
 
 :::: {.column width="50%"}
 ::: fragment
-**Dari Transformasi Vektor Lokal:**
+**Generator *Boost* (**$K^{i\dagger} = -K^i$, anti-Hermitian):
 
-$$\Psi^{\prime a}=\left(\delta^{a}{}_{b}+\delta \varepsilon^{a}{}_{b}\right) \Psi^{b}$$
+$$K^i = \Sigma^{0i} = \frac{\mathrm{i}}{2}\begin{pmatrix}0 & \sigma^i \\ \sigma^i & 0\end{pmatrix}$$
+:::
+::::
+:::::::
+
+:::: fragment
+::: box-amber
+**Korelasi Langsung dengan Slide 2 (Aljabar** $\mathfrak{so}(1,3)$ Universal):
+
+Menggunakan $[\sigma^i,\sigma^j] = 2\mathrm{i}\epsilon^{ijk}\sigma^k$, matriks blok bispinor ini memenuhi relasi komutasi yang **identik** dengan matriks $4\times 4$ vektor ruangwaktu di Jackson Bab 11:
+
+$$[J^i, J^j] = \mathrm{i}\epsilon^{ijk} J^k, \qquad [J^i, K^j] = \mathrm{i}\epsilon^{ijk} K^k, \qquad [K^i, K^j] = -\mathrm{i}\epsilon^{ijk} J^k$$
+:::
+::::
+
+## 14. Koefisien Fock–Ivanenko & Persamaan Dirac Ruang Lengkung
+
+Substitusi $\Sigma^{ab} = -\frac{\mathrm{i}}{8}[\gamma^a,\gamma^b]$ dan $\omega_{\mu ab} = \gamma_{abc}\mathrm{e}^c{}_\mu$ ke turunan kovarian spinor $\nabla_\mu\Psi = \partial_\mu\Psi + \mathrm{i}\omega_\mu{}^{ab}\Sigma_{ab}\Psi$ menghasilkan persamaan Dirac pada basis ortonormal lokal:
+
+$$\nabla_c\Psi = \left(\boldsymbol{e}_c - \Gamma_c\right)\Psi, \qquad \Gamma_c = -\frac{1}{8}\gamma_{abc}\left[\gamma^a,\gamma^b\right] \quad \text{(signature } +---\text{)}$$
+
+:::: fragment
+**Pilihan *Signature*** $(-+++)$ untuk Geometri Lubang Hitam:
+
+Dengan melebur faktor $-\mathrm{i}$ ke dalam matriks gamma ($\gamma^a \to -\mathrm{i}\gamma^a$, mengikuti konvensi standar relativitas umum & Cho 2003), tanda **koefisien Fock–Ivanenko** $\Gamma_c$ berubah menjadi positif:
+
+::: box-green
+$$\boxed{\Gamma_c = +\frac{1}{8}\gamma_{abc}\left[\gamma^a,\gamma^b\right]} \qquad \Longrightarrow \qquad \boxed{\left[\hbar\,\gamma^a\nabla_a + m_0c\right]\Psi(x) = 0}$$
+
+di mana $\nabla_c = \boldsymbol{e}_c - \Gamma_c = \mathrm{e}_c{}^\mu\partial_\mu - \frac{1}{8}\gamma_{abc}[\gamma^a,\gamma^b]$ merupakan turunan kovarian spinor lengkap.
+:::
+::::
+
+## 15. Aplikasi pada Ruangwaktu Schwarzschild: Tetrad & Basis Dual
+
+Untuk menguji formulasi ini pada riset lubang hitam, ditinjau metrik eksterior **Schwarzschild** statik simetri sferis dengan $f(r) = 1 - \frac{2M}{r}$ ($M = \frac{GM_0}{c^2}$) dalam *signature* $(-+++)$:
+
+$$\mathrm{d}s^2 = -f\,c^2\mathrm{d}t^2 + f^{-1}\mathrm{d}r^2 + r^2\left(\mathrm{d}\theta^2 + \sin^2\theta\,\mathrm{d}\phi^2\right) = -\left(\boldsymbol{\theta}^0\right)^2 + \left(\boldsymbol{\theta}^1\right)^2 + \left(\boldsymbol{\theta}^2\right)^2 + \left(\boldsymbol{\theta}^3\right)^2$$
+
+::::::: columns
+:::: {.column width="50%"}
+::: fragment
+**Basis *One-Form* Ortonormal (**$\boldsymbol{\theta}^a = \mathrm{e}^a{}_\mu\mathrm{d}x^\mu$):
+
+$$\begin{aligned}
+\boldsymbol{\theta}^0 &= c\sqrt{f}\,\mathrm{d}t, & \boldsymbol{\theta}^1 &= f^{-1/2}\,\mathrm{d}r \\
+\boldsymbol{\theta}^2 &= r\,\mathrm{d}\theta, & \boldsymbol{\theta}^3 &= r\sin\theta\,\mathrm{d}\phi
+\end{aligned}$$
+:::
+::::
+
+:::: {.column width="50%"}
+::: fragment
+**Basis Vektor Dual (**$\boldsymbol{e}_a = \mathrm{e}_a{}^\mu\partial_\mu$):
+
+$$\begin{aligned}
+\boldsymbol{e}_0 &= \frac{1}{c\sqrt{f}}\,\partial_t, & \boldsymbol{e}_1 &= \sqrt{f}\,\partial_r \\
+\boldsymbol{e}_2 &= \frac{1}{r}\,\partial_\theta, & \boldsymbol{e}_3 &= \frac{1}{r\sin\theta}\,\partial_\phi
+\end{aligned}$$
 :::
 ::::
 :::::::
 
 ::: fragment
-Perbandingan Persamaan (5.273) dan (5.274) memberikan elemen matriks generator untuk representasi vektor:
-
-$$\left(\Sigma_{c d}\right)^{a}{}_{b}=-\frac{\mathrm i}{2}\left(\delta^{a}{}_{c} \eta_{b d}-\delta^{a}{}_{d} \eta_{b c}\right)$$
+Komponen matriks gamma lengkungnya adalah $\gamma^\mu = \gamma^a\mathrm{e}_a{}^\mu = \left\{\frac{\gamma^0}{\sqrt{f}},\, \gamma^1\sqrt{f},\, \frac{\gamma^2}{r},\, \frac{\gamma^3}{r\sin\theta}\right\}$.
 :::
+
+## 15. Konstanta Struktur & Koefisien Rotasi Ricci Schwarzschild
+
+Menghitung komutator pasangan basis vektor dual $[\boldsymbol{e}_b, \boldsymbol{e}_c] = C^a{}_{bc}\boldsymbol{e}_a$ menghasilkan komponen tak-nol **konstanta struktur** $C_{abc}$ dan **koefisien rotasi Ricci** $\gamma_{abc} = -\frac{1}{2}(C_{abc}+C_{bac}-C_{cab})$:
+
+::::::::: columns
+::::: {.column width="50%"}
+:::: fragment
+::: box-blue
+**Konstanta Struktur Tak-Nol:**
+
+$$\begin{aligned}
+C_{010} &= -C_{001} = \frac{M}{r^2\sqrt{f}} \\
+C_{221} &= -C_{212} = \frac{\sqrt{f}}{r} \\
+C_{331} &= -C_{313} = \frac{\sqrt{f}}{r} \\
+C_{332} &= -C_{323} = \frac{\cot\theta}{r}
+\end{aligned}$$
+:::
+::::
+:::::
+
+::::: {.column width="50%"}
+:::: fragment
+::: box-green
+**Koefisien Rotasi Ricci (**$\gamma_{abc} = -\gamma_{bac}$):
+
+$$\begin{aligned}
+\gamma_{100} &= -\gamma_{010} = \frac{M}{r^2\sqrt{f}} \\
+\gamma_{212} &= -\gamma_{122} = \frac{\sqrt{f}}{r} \\
+\gamma_{313} &= -\gamma_{133} = \frac{\sqrt{f}}{r} \\
+\gamma_{323} &= -\gamma_{233} = \frac{\cot\theta}{r}
+\end{aligned}$$
+:::
+::::
+:::::
+:::::::::
+
+::: fragment
+Semua komponen lainnya bernilai nol akibat simetri statik dan sferis dari metrik Schwarzschild.
+:::
+
+## 15. Koefisien Fock–Ivanenko & Kontraksi $\gamma^c\Gamma_c$
+
+Dengan memanfaatkan sifat antisimetris $\gamma_{abc} = -\gamma_{bac}$ dan $[\gamma^a,\gamma^b] = -[\gamma^b,\gamma^a]$, ekspansi $\Gamma_c = \frac{1}{8}\gamma_{abc}[\gamma^a,\gamma^b]$ pada metrik Schwarzschild tereduksi menjadi:
+
+$$\Gamma_c = \frac{1}{4}\left\{\gamma_{10c}[\gamma^1,\gamma^0] + \gamma_{12c}[\gamma^1,\gamma^2] + \gamma_{32c}[\gamma^3,\gamma^2] + \gamma_{13c}[\gamma^1,\gamma^3]\right\}$$
+
+::: fragment
+**Komponen Eksplisit** $\Gamma_c$ ($c = 0,1,2,3$):
+
+$$\Gamma_0 = \frac{M}{4r^2\sqrt{f}}[\gamma^0,\gamma^1], \quad \Gamma_1 = 0, \quad \Gamma_2 = \frac{\sqrt{f}}{4r}[\gamma^1,\gamma^2], \quad \Gamma_3 = \frac{1}{4r}\left(\sqrt{f}[\gamma^1,\gamma^3] + \cot\theta[\gamma^2,\gamma^3]\right)$$
+:::
+
+:::: fragment
+::: box-amber
+**Hasil Kontraksi Total** $\gamma^c\Gamma_c$:
+
+$$\gamma^c\Gamma_c = \gamma^0\Gamma_0 + \gamma^2\Gamma_2 + \gamma^3\Gamma_3 = -\sqrt{f}\left(\frac{M}{2r^2 f} + \frac{1}{r}\right)\gamma^1 - \frac{\cot\theta}{2r}\gamma^2$$
+:::
+::::
+
+## 16. Persamaan Dirac Lengkap pada Metrik Schwarzschild
+
+Mensubstitusikan tetrad $\mathrm{e}_c{}^\mu$ dan kontraksi koneksi spinor $\gamma^c\Gamma_c$ ke dalam persamaan Dirac ruangwaktu melengkung $\left[\hbar\left(\gamma^c\mathrm{e}_c{}^\mu\partial_\mu - \gamma^c\Gamma_c\right) + m_0c\right]\Psi = 0$:
 
 :::: fragment
 ::: box-blue
-Substitusi (5.275) ke dalam (5.272) mereproduksi turunan kovarian anholonomik standar:
-
-$$\nabla_{\mu} \Psi^{a}=\partial_{\mu} \Psi^{a}+\omega_{\mu}{}^{a}{}_{b} \Psi^{b}$$
-:::
-::::
-
-## 13. Persamaan Dirac pada Ruangwaktu Melengkung
-
-Dalam ruangwaktu datar lokal dengan basis ortonormal (anholonomik) $\boldsymbol{e}_a = \mathrm{e}_a{}^\mu\partial_\mu$, persamaan Dirac berbentuk:
-
-$$\left[\mathrm i\hbar \gamma^{a} \boldsymbol{e}_{a}-m_0c\right] \Psi(x)=0, \qquad \{\gamma^a, \gamma^b\} = 2\eta^{ab}$$
-
-:::: fragment
-Generalisasi ke **ruangwaktu lengkung** dilakukan dengan mengganti $\partial_\mu \rightarrow \mathrm{e}_a{}^\mu \nabla_\mu$ (turunan kovarian spinor):
-
-::: box-amber
-$$\boxed{\left[\mathrm{i}\hbar \gamma^{a} \mathrm{e}_{a}{}^{\mu} \nabla_{\mu}-m_0c\right] \Psi(x)=0}$$
+$$\hbar\left[\gamma^0 f^{-1/2}\frac{\partial}{c\partial t} + \gamma^1 f^{1/2}\left(\frac{\partial}{\partial r} + \frac{1}{r} + \frac{M}{2r^2 f}\right) + \gamma^2\frac{1}{r}\left(\frac{\partial}{\partial\theta} + \frac{\cot\theta}{2}\right) + \gamma^3\frac{1}{r\sin\theta}\frac{\partial}{\partial\phi}\right]\Psi = m_0c\,\Psi$$
 :::
 ::::
 
 ::: fragment
-Dengan mendefinisikan matriks Dirac ruangwaktu lengkung yang bergantung pada metrik:
-
-$$\gamma^{\mu}=\mathrm e_{a}{}^{\mu} \gamma^{a}, \qquad \left\{\gamma^{\mu}, \gamma^{\nu}\right\}=2 g^{\mu \nu}(x)$$
-
-persamaan Dirac dalam ruangwaktu melengkung dapat ditulis secara ringkas sebagai:
-
-$$\left[\mathrm i\hbar \gamma^{\mu} \nabla_{\mu}-m_0c\right] \Psi(x)=0$$
+- **Suku Tambahan Koneksi:** Kehadiran $\left(\frac{1}{r} + \frac{M}{2r^2f}\right)$ pada komponen radial $\gamma^1$ dan $\frac{\cot\theta}{2}$ pada komponen polar $\gamma^2$ berasal langsung dari koefisien Fock–Ivanenko $\gamma^c\Gamma_c$.
+- Persamaan ini **kovarian umum** sekaligus **invarian Lorentz lokal** pada latar belakang medan gravitasi Schwarzschild.
 :::
 
-## 14. Bentuk Eksplisit $\Sigma^{cd}$ dari Kovariansi Dirac
+## 17. Separasi Variabel (1/3): Reduksi Faktor Skala $\tilde{\Psi}$
 
-Di bawah transformasi gabungan Lorentz lokal dan koordinat umum ($\Psi'(x') = \hat{S}(\Lambda(x))\Psi(x)$ dan $\mathrm{e}_b{}^{\prime\nu}(x') = \frac{\partial x^{\prime\nu}}{\partial x^\mu}\Lambda_b{}^a \mathrm{e}_a{}^\mu(x)$), Persamaan (5.278) menjadi:
+Untuk mengeliminasi suku koneksi tambahan pada bagian radial dan sudut, dilakukan transformasi faktor skala pada fungsi gelombang spinor:
 
-$$\left[\mathrm i \hbar\left(\hat{S}(\Lambda) \gamma^{a} S^{-1}(\Lambda) \right)\Lambda^{b}{}_{a}\mathrm e_{b}^{\prime \nu}\nabla_{\nu}^{\prime}-m_0c\right] \Psi^{\prime}\left(x^{\prime}\right)=0$$
+$$\Psi(t,r,\theta,\phi) = \frac{f^{-1/4}}{r\sqrt{\sin\theta}}\,\tilde{\Psi}(t,r,\theta,\phi), \qquad f = 1 - \frac{2M}{r}$$
 
+::::::: columns
+:::: {.column width="50%"}
 ::: fragment
-Demi kovariansi persamaan Dirac terhadap transformasi Lorentz lokal *(Greiner, 2000; Parker & Toms, 2009)*, disyaratkan:
+**Reduksi Bagian Radial:**
 
-$$\hat{S}(\Lambda) \gamma^{a} S^{-1}(\Lambda) \Lambda^{b}{}_{a}(x)=\gamma'^{b} \iff \boxed{\hat{S}(\Lambda)\gamma^b\hat{S}^{-1}(\Lambda)=\Lambda_{a}{}^{b}\gamma'^a}$$
+$$f^{1/2}\left(\frac{\partial}{\partial r}+\frac{1}{r}+\frac{M}{2r^2f}\right)\Psi = \frac{f^{1/4}}{r\sqrt{\sin\theta}}\frac{\partial\tilde{\Psi}}{\partial r}$$
 :::
+::::
 
+:::: {.column width="50%"}
 ::: fragment
-Substitusi bentuk infinitesimal $\hat{S}(\Lambda) = \mathbb{I} + \mathrm{i}\delta\varepsilon_{cd}\Sigma^{cd}$ dan $\Lambda_a{}^b = \delta_a{}^b + \delta\varepsilon_a{}^b$ (abaikan $\mathcal{O}(\delta\varepsilon^2)$) menghasilkan:
+**Reduksi Bagian Polar (**$\theta$):
 
-$$0=\delta \varepsilon^{a}{}_{b} \gamma^{b}+\mathrm i \delta \varepsilon_{c d}\left[\Sigma^{c d}, \gamma^{a}\right]$$
+$$\frac{1}{r}\left(\frac{\partial}{\partial\theta}+\frac{\cot\theta}{2}\right)\Psi = \frac{f^{-1/4}}{r^2\sqrt{\sin\theta}}\frac{\partial\tilde{\Psi}}{\partial\theta}$$
 :::
+::::
+:::::::
 
 :::: fragment
 ::: box-green
-Syarat (5.283) terpenuhi secara eksak oleh generator spinor Dirac:
+**Persamaan Dirac Tereduksi pada Kerangka Lokal Tetrad:**
 
-$$\boxed{\Sigma^{cd}=-\frac{\mathrm i}{8}\left[\gamma^{c}, \gamma^{d}\right]}$$
+$$\hbar\left[\gamma^0\frac{1}{\sqrt{f}}\frac{\partial}{c\partial t} + \gamma^1\sqrt{f}\frac{\partial}{\partial r} + \gamma^2\frac{1}{r}\frac{\partial}{\partial\theta} + \gamma^3\frac{1}{r\sin\theta}\frac{\partial}{\partial\phi}\right]\tilde{\Psi} = m_0c\,\tilde{\Psi}$$
+
+*(Saat* $f \to 1$, persamaan ini kembali tepat menjadi persamaan Dirac ruang datar dalam koordinat bola!)
 :::
 ::::
 
-## 14. Pembuktian Komutator $\left[\Sigma^{cd}, \gamma^a\right]$
+## 17. Separasi Variabel (2/3): Harmonik Spinor Bola $\Omega_{\pm\kappa m}(\theta,\phi)$
 
-Untuk membuktikan Persamaan (5.284) memenuhi (5.283), evaluasi $\left[\Sigma^{cd}, \gamma^{a}\right] = -\frac{\mathrm{i}}{8} \left[ [\gamma^c, \gamma^d], \gamma^a \right]$ menggunakan aljabar Clifford $\{\gamma^c, \gamma^d\} = 2\eta^{cd}$:
+Agar memiliki momentum sudut total $j$ dan paritas yang terdefinisi baik, bagian sudut $\Omega_{\pm\kappa m}(\theta,\phi) \equiv \Omega_{jlm}(\theta,\phi)$ dibangun melalui kopling $L\text{--}S$ antara harmonik bola $Y_l^{m_l}(\theta,\phi)$ dan spinor Pauli $\chi_{\frac{1}{2} m_s}$ ($\chi_{\frac{1}{2},\frac{1}{2}}=\binom{1}{0}$, $\chi_{\frac{1}{2},-\frac{1}{2}}=\binom{0}{1}$):
 
+$$\Omega_{jlm}(\theta,\phi) = \sum_{m_l, m_s} \left(l\,\tfrac{1}{2}\,j \,\middle|\, m_l\,m_s\,m\right) Y_l^{m_l}(\theta,\phi)\,\chi_{\frac{1}{2} m_s}$$
+
+::::::: columns
+:::: {.column width="50%"}
 ::: fragment
-$$\begin{aligned}
-\left[ [\gamma^c, \gamma^d], \gamma^a \right] &= 2 \left[ \gamma^c \gamma^d, \gamma^a \right] = 2 \left( \gamma^c \{\gamma^d, \gamma^a\} - \{\gamma^c, \gamma^a\} \gamma^d \right) = 4 \left( \eta^{da}\gamma^c - \eta^{ca}\gamma^d \right) \\
-\implies \left[\Sigma^{cd}, \gamma^{a}\right] &= -\frac{\mathrm{i}}{2} \left( \eta^{da}\gamma^c - \eta^{ca}\gamma^d \right)
-\end{aligned}$$
-:::
-
-::: fragment
-Substitusi ke suku kedua Persamaan (5.283) dan memanfaatkan sifat antisimetris $\delta\varepsilon_{b}{}^{a} = -\delta\varepsilon^{a}{}_{b}$:
-
-$$\begin{aligned}
-\mathrm{i} \delta \varepsilon_{c d}\left[\Sigma^{c d}, \gamma^{a}\right] &= \frac{1}{2} \left( \delta \varepsilon_{c d} \eta^{da}\gamma^c - \delta \varepsilon_{c d} \eta^{ca}\gamma^d \right) = \frac{1}{2} \left( \delta \varepsilon_{b}{}^{a}\gamma^b - \delta \varepsilon^{a}{}_{b}\gamma^b \right) = -\delta \varepsilon^{a}{}_{b}\gamma^b
-\end{aligned}$$
-:::
-
-:::: fragment
 ::: box-blue
-**Verifikasi Akhir:** $\delta \varepsilon^{a}{}_{b} \gamma^{b} + \left( -\delta \varepsilon^{a}{}_{b}\gamma^b \right) = 0 \quad \checkmark$
+**Untuk $j = l + \frac{1}{2}$ ($\kappa = -(j+\frac{1}{2}) < 0$):**
+
+$$\Omega_{l+\frac{1}{2},\,l,\,m} = \begin{pmatrix} \sqrt{\frac{j+m}{2j}}\, Y_l^{m-1/2}(\theta,\phi) \\ \sqrt{\frac{j-m}{2j}}\, Y_l^{m+1/2}(\theta,\phi) \end{pmatrix}$$
+:::
 :::
 ::::
 
-## 15. Koefisien Rotasi Ricci & Koneksi Fock–Ivanenko
+:::: {.column width="50%"}
+::: fragment
+::: box-green
+**Untuk $j = l - \frac{1}{2}$ ($\kappa = +(j+\frac{1}{2}) > 0$):**
 
-Substitusi $\Sigma^{cd} = -\frac{\mathrm{i}}{8}[\gamma^c, \gamma^d]$ ke dalam turunan kovarian spinor (5.270) menghasilkan:
-
-$$\boxed{\nabla_{\mu} \Psi=\partial_{\mu} \Psi+\frac{1}{8} \omega_{\mu ab}\left[\gamma^{a}, \gamma^{b}\right] \Psi}$$
+$$\Omega_{l-\frac{1}{2},\,l,\,m} = \begin{pmatrix} -\sqrt{\frac{j-m+1}{2j+2}}\, Y_l^{m-1/2}(\theta,\phi) \\ \sqrt{\frac{j+m+1}{2j+2}}\, Y_l^{m+1/2}(\theta,\phi) \end{pmatrix}$$
+:::
+:::
+::::
+:::::::
 
 ::: fragment
-Menggunakan **koefisien rotasi Ricci** $\gamma_{abc} = \mathrm{e}_c{}^\mu\omega_{\mu ab}$ dalam formalisme tetrad ($\nabla_c = \mathrm{e}_c{}^\mu\nabla_\mu$, $\boldsymbol{e}_c = \mathrm{e}_c{}^\mu\partial_\mu$):
-
-$$\nabla_c \Psi = \mathrm e_c{}^\mu\partial_{\mu} \Psi+\frac{1}{8} \mathrm e_c{}^\mu\omega_{\mu ab}\left[\gamma^{a},\gamma^{b}\right] \Psi = \left(\boldsymbol{e}_c +\frac{1}{8} \gamma_{abc}\left[\gamma^{a},\gamma^{b}\right]\right) \Psi$$
+*(Komponen atas $\Omega_{\kappa m}$ dan komponen bawah $\Omega_{-\kappa m}$ memiliki paritas berlawanan $l$ dan $l'$, sesuai sifat pembalikan paritas operator $\hat{\boldsymbol{\sigma}}\cdot\hat{\mathbf{p}}$.)*
 :::
 
+## 17. Separasi Variabel (3/3): *Ansatz* Spinor & Persamaan Radial
+
+Dengan *ansatz* separasi variabel menggunakan harmonik spinor bola $\Omega_{\pm\kappa m}(\theta,\phi)$ ($E = \hbar\omega$, bilangan momentum sudut total $|\kappa| = j + \frac{1}{2}$):
+
+$$\tilde{\Psi}(t,r,\theta,\phi) = e^{-\mathrm{i}\omega t}\begin{pmatrix} \mathrm{i}G(r)\,\Omega_{\kappa m}(\theta,\phi) \\ -F(r)\,\Omega_{-\kappa m}(\theta,\phi) \end{pmatrix}$$
+
 :::: fragment
+Menggunakan parameter tak-berdimensi $\epsilon = \frac{E}{m_0c^2}$, $\alpha' = \frac{M}{\lambda_c} = \frac{GM_0m_0}{\hbar c}$, dan $\rho = \frac{r}{\lambda_c}$ ($\lambda_c = \frac{\hbar}{m_0c}$, $\rho_S = 2\alpha'$), diperoleh **sistem persamaan radial terkopel**:
+
 ::: box-amber
-**Persamaan Dirac & Koefisien Fock–Ivanenko:**
-
-$$\boxed{\left[\mathrm i\hbar\gamma^a \nabla_{a}-m_0c\right] \Psi(x)=0} \qquad \text{dengan} \qquad \nabla_c = \boldsymbol{e}_c - \Gamma_c, \quad \boxed{\Gamma_c = -\frac{1}{8} \gamma_{abc}\left[\gamma^{a},\gamma^{b}\right]}$$
+$$\sqrt{f}\,\frac{\mathrm{d}G}{\mathrm{d}\rho} = -\frac{\kappa}{\rho}G + \left(1 + \frac{\epsilon}{\sqrt{f}}\right)F, \qquad \sqrt{f}\,\frac{\mathrm{d}F}{\mathrm{d}\rho} = +\frac{\kappa}{\rho}F + \left(1 - \frac{\epsilon}{\sqrt{f}}\right)G$$
 :::
 ::::
 
-## 16. Matriks $4 \times 4$ Eksplisit dalam Representasi Dirac (1/3): Basis Blok
+## 17. Kelanjutan Riset: Komputasi & Aproksimasi WKB Sekitar Lubang Hitam
 
-Dalam basis Dirac standar, matriks gamma ditulis dalam bentuk blok $2 \times 2$ menggunakan matriks identitas $I_2$ dan matriks Pauli $\sigma^1, \sigma^2, \sigma^3$:
+Sistem persamaan radial $(G(\rho), F(\rho))$ menjadi landasan utama untuk mencari **keadaan (kuasi-)terikat fermion** (*quasibound states*) di sekitar lubang hitam Schwarzschild:
 
-::: fragment
-$$\gamma^0 = \begin{pmatrix} I_2 & 0 \\ 0 & -I_2 \end{pmatrix}, \qquad \gamma^i = \begin{pmatrix} 0 & \sigma^i \\ -\sigma^i & 0 \end{pmatrix} \quad (i = 1, 2, 3)$$
-:::
-
-::: fragment
-dengan matriks Pauli eksplisit:
-
-$$\sigma^1 = \begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}, \qquad \sigma^2 = \begin{pmatrix} 0 & -\mathrm i \\ \mathrm i & 0 \end{pmatrix}, \qquad \sigma^3 = \begin{pmatrix} 1 & 0 \\ 0 & -1 \end{pmatrix}$$
-:::
-
+::::::::: columns
+::::: {.column width="50%"}
 :::: fragment
 ::: box-blue
-Dengan konvensi normalisasi $\Sigma^{ab} = -\frac{\mathrm i}{8}[\gamma^a, \gamma^b]$ untuk parameterisasi $\exp(-\mathrm i\boldsymbol{\theta}\cdot\mathbf{J} + \mathrm i\boldsymbol{\zeta}\cdot\mathbf{K})$, diperoleh enam generator eksplisit: tiga generator rotasi $J^i = -\epsilon^{ijk}\Sigma^{jk}$ dan tiga generator *boost* $K^i = -2\Sigma^{0i}$.
+**1. Aproksimasi WKB (Analitik–Semiklasik):**
+
+- Mengubah sistem orde-1 $(G,F)$ menjadi persamaan gelombang orde-2 tipe Schrödinger dengan potensial efektif $V_{\text{eff}}(\rho)$.
+- Syarat kuantisasi WKB menghasilkan spektrum energi kuasi-terikat $\operatorname{Re}(\epsilon)$ serta laju peluruhan $\operatorname{Im}(\epsilon)$ akibat penerowongan ke horizon peristiwa $\rho_S = 2\alpha'$.
 :::
 ::::
+:::::
 
-## 16. Matriks $4 \times 4$ Eksplisit (2/3): Generator Rotasi ($J^i$)
+::::: {.column width="50%"}
+:::: fragment
+::: box-green
+**2. Pendekatan Komputasi Numerik:**
 
-Generator rotasi spasial $J^i = -\epsilon^{ijk}\Sigma^{jk}$ (operator spin fisis $\mathbf{S}_{\text{phys}} = \hbar \mathbf{J}$):
+- Menyelesaikan sistem diferensial terkopel secara langsung (metode *shooting* / matriks diferensial hingga) dengan syarat batas masuk murni (*ingoing*) di horizon $\rho \to \rho_S$.
+- Memvalidasi profil fungsi gelombang radial $G(\rho), F(\rho)$ dan akurasi spektrum WKB pada rezim gravitasi kuat.
+:::
+::::
+:::::
+:::::::::
 
 ::: fragment
-$$\Sigma^{jk} = -\frac{\mathrm i}{8}[\gamma^j, \gamma^k] = -\frac{\mathrm i}{8}\begin{pmatrix} -[\sigma^j, \sigma^k] & 0 \\ 0 & -[\sigma^j, \sigma^k] \end{pmatrix} = -\frac{1}{4}\epsilon^{jkl}\begin{pmatrix} \sigma^l & 0 \\ 0 & \sigma^l \end{pmatrix} \implies J^i = \frac{1}{2}\begin{pmatrix} \sigma^i & 0 \\ 0 & \sigma^i \end{pmatrix}$$
+**Alur Utuh:** Invariansi Lorentz $SO^+(1,3)$ (Jackson Bab 11) $\longrightarrow$ Tetrad & Koneksi Fock–Ivanenko $\longrightarrow$ Dirac Ruang Lengkung $\longrightarrow$ Spektrum Kuasi-Terikat Fermion!
 :::
-
-:::: fragment
-Secara eksplisit ($\epsilon^{ijk}\epsilon^{jkl} = 2\delta^i_l$):
-
-::: small-math
-$$J^1 = \frac{1}{2}\begin{pmatrix} 0 & 1 & 0 & 0 \\ 1 & 0 & 0 & 0 \\ 0 & 0 & 0 & 1 \\ 0 & 0 & 1 & 0 \end{pmatrix}, \qquad J^2 = \frac{1}{2}\begin{pmatrix} 0 & -\mathrm i & 0 & 0 \\ \mathrm i & 0 & 0 & 0 \\ 0 & 0 & 0 & -\mathrm i \\ 0 & 0 & \mathrm i & 0 \end{pmatrix}, \qquad J^3 = \frac{1}{2}\begin{pmatrix} 1 & 0 & 0 & 0 \\ 0 & -1 & 0 & 0 \\ 0 & 0 & 1 & 0 \\ 0 & 0 & 0 & -1 \end{pmatrix}$$
-:::
-::::
-
-## 16. Matriks $4 \times 4$ Eksplisit (3/3): Generator *Boost* ($K^i$)
-
-Generator *boost* Lorentz $K^i = -2\Sigma^{0i}$ (diparameterisasi oleh *rapidity* $\zeta = \operatorname{arctanh}(v/c)$ melalui $\exp(\mathrm i\boldsymbol{\zeta}\cdot\mathbf{K})$):
-
-::: fragment
-$$K^i = -2\Sigma^{0i} = \frac{\mathrm i}{4}[\gamma^0, \gamma^i] = \frac{\mathrm i}{4}\left[ \begin{pmatrix} I_2 & 0 \\ 0 & -I_2 \end{pmatrix}, \begin{pmatrix} 0 & \sigma^i \\ -\sigma^i & 0 \end{pmatrix} \right] = \frac{\mathrm i}{2}\begin{pmatrix} 0 & \sigma^i \\ \sigma^i & 0 \end{pmatrix}$$
-:::
-
-:::: fragment
-Secara eksplisit:
-
-::: small-math
-$$K^1 = \frac{\mathrm i}{2}\begin{pmatrix} 0 & 0 & 0 & 1 \\ 0 & 0 & 1 & 0 \\ 0 & 1 & 0 & 0 \\ 1 & 0 & 0 & 0 \end{pmatrix}, \qquad K^2 = \frac{\mathrm i}{2}\begin{pmatrix} 0 & 0 & 0 & -\mathrm i \\ 0 & 0 & \mathrm i & 0 \\ 0 & -\mathrm i & 0 & 0 \\ \mathrm i & 0 & 0 & 0 \end{pmatrix}, \qquad K^3 = \frac{\mathrm i}{2}\begin{pmatrix} 0 & 0 & 1 & 0 \\ 0 & 0 & 0 & -1 \\ 1 & 0 & 0 & 0 \\ 0 & -1 & 0 & 0 \end{pmatrix}$$
-:::
-::::
-
-:::: fragment
-::: box-red
-**Sifat Hermitisitas:** $J^{i\dagger} = J^i$ (**Hermitian**, membangkitkan rotasi uniter), sedangkan $K^{i\dagger} = -K^i$ (**anti-Hermitian**, mencerminkan sifat non-kompak *boost* Lorentz dan ketiadaan representasi uniter berdimensi hingga bagi grup Lorentz).
-:::
-::::
-
-## 17. Verifikasi Relasi Komutasi Aljabar Lorentz
-
-Mengekspansi $[\Sigma^{ab}, \Sigma^{cd}] = -\frac{\mathrm i}{8}[\Sigma^{ab}, \gamma^c\gamma^d - \gamma^d\gamma^c]$ dengan $[\Sigma^{ab}, \gamma^c] = -\frac{\mathrm i}{2}(\eta^{bc}\gamma^a - \eta^{ac}\gamma^b)$ memverifikasi aljabar Lie $\mathfrak{so}(1,3)$ kovarian:
-
-$$[\Sigma^{ab}, \Sigma^{cd}] = \frac{\mathrm i}{2}\left(\eta^{ac}\Sigma^{bd} - \eta^{ad}\Sigma^{bc} - \eta^{bc}\Sigma^{ad} + \eta^{bd}\Sigma^{ac}\right)$$
-
-:::: fragment
-Verifikasi langsung ketiga kurung $3$-vektor dari matriks blok $2\times 2$ menggunakan $[\sigma^i, \sigma^j] = 2\mathrm i\epsilon^{ijk}\sigma^k$:
-
-::: small-math
-1.  **Rotasi–Rotasi:** $$[J^i, J^j] = \frac{1}{4}\begin{pmatrix} [\sigma^i, \sigma^j] & 0 \\ 0 & [\sigma^i, \sigma^j] \end{pmatrix} = \frac{1}{4}\left(2\mathrm i\epsilon^{ijk}\right)\begin{pmatrix} \sigma^k & 0 \\ 0 & \sigma^k \end{pmatrix} = \mathrm i\epsilon^{ijk} J^k$$
-2.  **Rotasi–*Boost*:** $$[J^i, K^j] = \frac{\mathrm i}{4}\begin{pmatrix} 0 & [\sigma^i, \sigma^j] \\ [\sigma^i, \sigma^j] & 0 \end{pmatrix} = \frac{\mathrm i}{4}\left(2\mathrm i\epsilon^{ijk}\right)\begin{pmatrix} 0 & \sigma^k \\ \sigma^k & 0 \end{pmatrix} = \mathrm i\epsilon^{ijk} K^k$$
-3.  ***Boost*****–*Boost*:** $$[K^i, K^j] = -\frac{1}{4}\begin{pmatrix} [\sigma^i, \sigma^j] & 0 \\ 0 & [\sigma^i, \sigma^j] \end{pmatrix} = -\frac{1}{4}\left(2\mathrm i\epsilon^{ijk}\right)\begin{pmatrix} \sigma^k & 0 \\ 0 & \sigma^k \end{pmatrix} = -\mathrm i\epsilon^{ijk} J^k$$
-:::
-::::
 
 ## 18. Tugas Akhir (1/2): Pembangkitan Keterbelitan 3-Qubit via $SU(2)$ & $SU(4)$
 
